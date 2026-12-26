@@ -1,0 +1,2602 @@
+[
+  {
+    "q_num": 1,
+    "question_id": "M-Q001",
+    "module": 1,
+    "topic": "Safety Awareness and Introduction to Mechanical Safety",
+    "difficulty": "Core",
+    "question_text": "What does safety mean? | सुरक्षा का क्या अर्थ है?",
+    "options": [
+      {
+        "text": "Only wearing uniform / केवल यूनिफॉर्म पहनना",
+        "is_correct": false
+      },
+      {
+        "text": "Ignoring hazards / खतरों को अनदेखा करना",
+        "is_correct": false
+      },
+      {
+        "text": "Working fast / जल्दी काम करना",
+        "is_correct": false
+      },
+      {
+        "text": "Protection from injury, damage, loss or harm / चोट, नुकसान, हानि या खतरे से संरक्षण",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 2,
+    "question_id": "M-Q002",
+    "module": 1,
+    "topic": "Safety Awareness and Introduction to Mechanical Safety",
+    "difficulty": "Core",
+    "question_text": "Who is responsible for safety? | सुरक्षा की जिम्मेदारी किसकी है?",
+    "options": [
+      {
+        "text": "Only workers / केवल कर्मचारी",
+        "is_correct": false
+      },
+      {
+        "text": "Only visitors / केवल आगंतुक",
+        "is_correct": false
+      },
+      {
+        "text": "Everyone involved / शामिल सभी लोग",
+        "is_correct": true
+      },
+      {
+        "text": "Only safety officer / केवल सुरक्षा अधिकारी",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 3,
+    "question_id": "M-Q003",
+    "module": 1,
+    "topic": "Safety Awareness and Introduction to Mechanical Safety",
+    "difficulty": "Core",
+    "question_text": "What is the first step before mechanical work? | mechanical work से पहले पहला step क्या है?",
+    "options": [
+      {
+        "text": "Start quickly / जल्दी काम शुरू करना",
+        "is_correct": false
+      },
+      {
+        "text": "Identify hazards and check safety / खतरे पहचानें और सुरक्षा जाँचें",
+        "is_correct": true
+      },
+      {
+        "text": "Remove PPE / PPE उतारना",
+        "is_correct": false
+      },
+      {
+        "text": "Ignore guards / गार्ड को अनदेखा करना",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 4,
+    "question_id": "M-Q004",
+    "module": 1,
+    "topic": "Safety Awareness and Introduction to Mechanical Safety",
+    "difficulty": "Applied",
+    "question_text": "You notice a hazard in another team's work area. What is your responsibility? | आपको दूसरी टीम के कार्यक्षेत्र में खतरा दिखा। आपकी जिम्मेदारी क्या है?",
+    "options": [
+      {
+        "text": "Report the hazard through the correct channel / उचित माध्यम से खतरे की सूचना दें",
+        "is_correct": true
+      },
+      {
+        "text": "Wait until someone is injured / किसी के घायल होने तक प्रतीक्षा करें",
+        "is_correct": false
+      },
+      {
+        "text": "Remove all warning signs / सारे चेतावनी चिन्ह हटा दें",
+        "is_correct": false
+      },
+      {
+        "text": "Ignore it because it is not your team / दूसरी टीम होने से अनदेखा करें",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 5,
+    "question_id": "M-Q005",
+    "module": 1,
+    "topic": "Safety Awareness and Introduction to Mechanical Safety",
+    "difficulty": "Core",
+    "question_text": "What should you do if you are unsure about a task? | यदि task के बारे में sure नहीं हैं तो क्या करें?",
+    "options": [
+      {
+        "text": "Stop and ask / रुकें और पूछें",
+        "is_correct": true
+      },
+      {
+        "text": "Remove PPE / PPE उतारना",
+        "is_correct": false
+      },
+      {
+        "text": "Bypass guard / गार्ड को बायपास करना",
+        "is_correct": false
+      },
+      {
+        "text": "Guess and continue / अनुमान लगाकर आगे बढ़ें",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 6,
+    "question_id": "M-Q006",
+    "module": 1,
+    "topic": "Safety Awareness and Introduction to Mechanical Safety",
+    "difficulty": "Applied",
+    "question_text": "What should a worker consider before starting a mechanical task? | यांत्रिक कार्य शुरू करने से पहले कर्मचारी को क्या सोचना चाहिए?",
+    "options": [
+      {
+        "text": "How fast the machine can run / मशीन कितनी तेज चल सकती है",
+        "is_correct": false
+      },
+      {
+        "text": "How to bypass a guard / गार्ड कैसे बायपास करें",
+        "is_correct": false
+      },
+      {
+        "text": "What can go wrong and how to control it / क्या गलत हो सकता है और उसे कैसे नियंत्रित करें",
+        "is_correct": true
+      },
+      {
+        "text": "How to avoid telling the supervisor / सुपरवाइजर को बताने से कैसे बचें",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 7,
+    "question_id": "M-Q007",
+    "module": 1,
+    "topic": "Safety Awareness and Introduction to Mechanical Safety",
+    "difficulty": "Applied",
+    "question_text": "Who should operate an unfamiliar machine? | अपरिचित मशीन कौन चला सकता है?",
+    "options": [
+      {
+        "text": "Anyone in a hurry / जल्दी में कोई भी व्यक्ति",
+        "is_correct": false
+      },
+      {
+        "text": "Any visitor / कोई भी आगंतुक",
+        "is_correct": false
+      },
+      {
+        "text": "A trained and authorised person / प्रशिक्षित और अधिकृत व्यक्ति",
+        "is_correct": true
+      },
+      {
+        "text": "Anyone wearing a uniform / वर्दी पहने कोई भी व्यक्ति",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 8,
+    "question_id": "M-Q008",
+    "module": 1,
+    "topic": "Safety Awareness and Introduction to Mechanical Safety",
+    "difficulty": "Applied",
+    "question_text": "A machine guard is missing during pre-start checks. What is the safe response? | प्री-स्टार्ट जांच में मशीन गार्ड गायब है। क्या करें?",
+    "options": [
+      {
+        "text": "Do not operate and report the hazard / मशीन न चलाएं और खतरा रिपोर्ट करें",
+        "is_correct": true
+      },
+      {
+        "text": "Ask someone to stand nearby / किसी को पास खड़ा कर दें",
+        "is_correct": false
+      },
+      {
+        "text": "Use gloves instead of the guard / गार्ड के बदले दस्ताने पहनें",
+        "is_correct": false
+      },
+      {
+        "text": "Run at half speed / आधी गति से चलाएं",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 9,
+    "question_id": "M-Q009",
+    "module": 1,
+    "topic": "Safety Awareness and Introduction to Mechanical Safety",
+    "difficulty": "Applied",
+    "question_text": "Which event is a possible mechanical injury mechanism? | यांत्रिक चोट लगने का संभावित तरीका कौन सा है?",
+    "options": [
+      {
+        "text": "Using a designated walkway / निर्धारित रास्ता उपयोग करना",
+        "is_correct": false
+      },
+      {
+        "text": "Following a safe procedure / सुरक्षित प्रक्रिया का पालन करना",
+        "is_correct": false
+      },
+      {
+        "text": "Reading a clear safety sign / स्पष्ट सुरक्षा चिन्ह पढ़ना",
+        "is_correct": false
+      },
+      {
+        "text": "A hand caught between moving parts / चलते हिस्सों के बीच हाथ फंसना",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 10,
+    "question_id": "M-Q010",
+    "module": 1,
+    "topic": "Safety Awareness and Introduction to Mechanical Safety",
+    "difficulty": "Applied",
+    "question_text": "What should follow hazard identification before mechanical work starts? | यांत्रिक कार्य से पहले खतरा पहचानने के बाद क्या करें?",
+    "options": [
+      {
+        "text": "Ignore the hazard if work is urgent / जल्दी हो तो खतरा अनदेखा करें",
+        "is_correct": false
+      },
+      {
+        "text": "Remove warning signs / चेतावनी चिन्ह हटा दें",
+        "is_correct": false
+      },
+      {
+        "text": "Apply suitable controls and safe work methods / उचित नियंत्रण और सुरक्षित कार्य विधि अपनाएं",
+        "is_correct": true
+      },
+      {
+        "text": "Wait for an injury / चोट लगने का इंतजार करें",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 11,
+    "question_id": "M-Q011",
+    "module": 2,
+    "topic": "Mechanical Hazards in Detail",
+    "difficulty": "Core",
+    "question_text": "What is a nip point? | निप पॉइंट क्या है?",
+    "options": [
+      {
+        "text": "Storage area / भंडारण क्षेत्र",
+        "is_correct": false
+      },
+      {
+        "text": "Office point / कार्यालय का स्थान",
+        "is_correct": false
+      },
+      {
+        "text": "Point where parts can trap body parts / वह स्थान जहाँ पुर्जे शरीर के अंग फँसा सकते हैं",
+        "is_correct": true
+      },
+      {
+        "text": "Rest area / आराम का क्षेत्र",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 12,
+    "question_id": "M-Q012",
+    "module": 2,
+    "topic": "Mechanical Hazards in Detail",
+    "difficulty": "Core",
+    "question_text": "Does switched off always mean safe? | क्या बंद होने का अर्थ हमेशा सुरक्षित होता है?",
+    "options": [
+      {
+        "text": "No / नहीं",
+        "is_correct": true
+      },
+      {
+        "text": "Yes / हाँ",
+        "is_correct": false
+      },
+      {
+        "text": "Only day shift / केवल दिन की शिफ्ट में",
+        "is_correct": false
+      },
+      {
+        "text": "Only small machines / केवल छोटी मशीनों पर",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 13,
+    "question_id": "M-Q013",
+    "module": 2,
+    "topic": "Mechanical Hazards in Detail",
+    "difficulty": "Core",
+    "question_text": "Which hazard can pull loose clothing? | कौन सा hazard loose clothing खींच सकता है?",
+    "options": [
+      {
+        "text": "Rotating part / घूमता हुआ पुर्जा",
+        "is_correct": true
+      },
+      {
+        "text": "Office chair / कार्यालय की कुर्सी",
+        "is_correct": false
+      },
+      {
+        "text": "Water bottle / पानी की बोतल",
+        "is_correct": false
+      },
+      {
+        "text": "Notice board / नोटिस बोर्ड",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 14,
+    "question_id": "M-Q014",
+    "module": 2,
+    "topic": "Mechanical Hazards in Detail",
+    "difficulty": "Applied",
+    "question_text": "Which group contains examples of stored mechanical energy? | किस समूह में संचित यांत्रिक ऊर्जा के उदाहरण हैं?",
+    "options": [
+      {
+        "text": "Labels and attendance sheets / लेबल और उपस्थिति पत्रक",
+        "is_correct": false
+      },
+      {
+        "text": "Empty toolboxes and chairs / खाली टूलबॉक्स और कुर्सियां",
+        "is_correct": false
+      },
+      {
+        "text": "Safety posters and checklists / सुरक्षा पोस्टर और चेकलिस्ट",
+        "is_correct": false
+      },
+      {
+        "text": "Compressed air, raised loads and spring tension / संपीड़ित हवा, उठा हुआ लोड और स्प्रिंग तनाव",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 15,
+    "question_id": "M-Q015",
+    "module": 2,
+    "topic": "Mechanical Hazards in Detail",
+    "difficulty": "Applied",
+    "question_text": "Loose long hair near a rotating shaft creates which risk? | घूमते शाफ्ट के पास खुले लंबे बाल किस जोखिम का कारण हैं?",
+    "options": [
+      {
+        "text": "Entanglement / उलझकर फंस जाना",
+        "is_correct": true
+      },
+      {
+        "text": "Only eye strain / केवल आंखों का तनाव",
+        "is_correct": false
+      },
+      {
+        "text": "Chemical poisoning / रासायनिक विषाक्तता",
+        "is_correct": false
+      },
+      {
+        "text": "Only noise exposure / केवल शोर संपर्क",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 16,
+    "question_id": "M-Q016",
+    "module": 2,
+    "topic": "Mechanical Hazards in Detail",
+    "difficulty": "Applied",
+    "question_text": "Two conveyor rollers draw material between them. What hazard exists at the meeting point? | दो कन्वेयर रोलर बीच में सामग्री खींचते हैं। वहां कौन सा खतरा है?",
+    "options": [
+      {
+        "text": "Emergency assembly point / आपात एकत्रीकरण स्थान",
+        "is_correct": false
+      },
+      {
+        "text": "Nip or trapping point / निप या फंसने का स्थान",
+        "is_correct": true
+      },
+      {
+        "text": "Safe resting point / सुरक्षित आराम स्थान",
+        "is_correct": false
+      },
+      {
+        "text": "Ventilation opening / वेंटिलेशन छिद्र",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 17,
+    "question_id": "M-Q017",
+    "module": 2,
+    "topic": "Mechanical Hazards in Detail",
+    "difficulty": "Applied",
+    "question_text": "An exposed cutting blade can cause which injury? | खुला कटिंग ब्लेड कौन सी चोट पहुंचा सकता है?",
+    "options": [
+      {
+        "text": "No injury at low speed / कम गति पर कोई चोट नहीं",
+        "is_correct": false
+      },
+      {
+        "text": "Only dehydration / केवल पानी की कमी",
+        "is_correct": false
+      },
+      {
+        "text": "Severe cut or amputation / गंभीर कट या अंग-विच्छेदन",
+        "is_correct": true
+      },
+      {
+        "text": "Only hearing loss / केवल सुनने में कमी",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 18,
+    "question_id": "M-Q018",
+    "module": 2,
+    "topic": "Mechanical Hazards in Detail",
+    "difficulty": "Applied",
+    "question_text": "A heavy part swings unexpectedly during movement. Which hazard is present? | भारी पार्ट चलते समय अचानक झूलता है। कौन सा खतरा है?",
+    "options": [
+      {
+        "text": "Infection hazard only / केवल संक्रमण खतरा",
+        "is_correct": false
+      },
+      {
+        "text": "Impact or struck-by hazard / टक्कर या वस्तु से लगने का खतरा",
+        "is_correct": true
+      },
+      {
+        "text": "Ingestion hazard only / केवल निगलने का खतरा",
+        "is_correct": false
+      },
+      {
+        "text": "No hazard if the load is painted / लोड रंगा हो तो कोई खतरा नहीं",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 19,
+    "question_id": "M-Q019",
+    "module": 2,
+    "topic": "Mechanical Hazards in Detail",
+    "difficulty": "Applied",
+    "question_text": "Why should hot machine surfaces be treated carefully? | गर्म मशीन सतहों से सावधानी क्यों बरतनी चाहिए?",
+    "options": [
+      {
+        "text": "They cannot retain heat / वे गर्मी रोक नहीं सकतीं",
+        "is_correct": false
+      },
+      {
+        "text": "They remove electrical risks / वे विद्युत जोखिम हटा देती हैं",
+        "is_correct": false
+      },
+      {
+        "text": "They are always safe after shutdown / बंद होने के बाद हमेशा सुरक्षित होती हैं",
+        "is_correct": false
+      },
+      {
+        "text": "They can cause burns even if they look ordinary / सामान्य दिखने पर भी जलन/जलने की चोट दे सकती हैं",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 20,
+    "question_id": "M-Q020",
+    "module": 2,
+    "topic": "Mechanical Hazards in Detail",
+    "difficulty": "Applied",
+    "question_text": "Which item may still hold hazardous stored energy after shutdown? | बंद होने के बाद किसमें खतरनाक संचित ऊर्जा रह सकती है?",
+    "options": [
+      {
+        "text": "A disconnected empty box / अलग किया खाली बॉक्स",
+        "is_correct": false
+      },
+      {
+        "text": "A clean uniform / साफ वर्दी",
+        "is_correct": false
+      },
+      {
+        "text": "A paper checklist / कागज की चेकलिस्ट",
+        "is_correct": false
+      },
+      {
+        "text": "A compressed spring / दबा हुआ स्प्रिंग",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 21,
+    "question_id": "M-Q021",
+    "module": 3,
+    "topic": "Machine Guarding",
+    "difficulty": "Core",
+    "question_text": "What is the key guarding rule? | मुख्य guarding rule क्या है?",
+    "options": [
+      {
+        "text": "Cover with cloth / कपड़े से ढक देना",
+        "is_correct": false
+      },
+      {
+        "text": "No guard, no operation / गार्ड नहीं, तो संचालन नहीं",
+        "is_correct": true
+      },
+      {
+        "text": "Ignore / अनदेखा करना",
+        "is_correct": false
+      },
+      {
+        "text": "Operate slowly / धीरे संचालन करना",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 22,
+    "question_id": "M-Q022",
+    "module": 3,
+    "topic": "Machine Guarding",
+    "difficulty": "Core",
+    "question_text": "Is bypassing an interlock safe? | क्या interlock bypass करना safe है?",
+    "options": [
+      {
+        "text": "No / नहीं",
+        "is_correct": true
+      },
+      {
+        "text": "Only experienced workers / केवल अनुभवी कर्मचारी",
+        "is_correct": false
+      },
+      {
+        "text": "Only short jobs / केवल छोटे कामों में",
+        "is_correct": false
+      },
+      {
+        "text": "Yes / हाँ",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 23,
+    "question_id": "M-Q023",
+    "module": 3,
+    "topic": "Machine Guarding",
+    "difficulty": "Core",
+    "question_text": "What is the rule if guard is missing? | guard missing हो तो rule क्या है?",
+    "options": [
+      {
+        "text": "Ignore / अनदेखा करना",
+        "is_correct": false
+      },
+      {
+        "text": "No guard, no operation / गार्ड नहीं, तो संचालन नहीं",
+        "is_correct": true
+      },
+      {
+        "text": "Use cloth cover / कपड़े से ढकना",
+        "is_correct": false
+      },
+      {
+        "text": "Operate slowly / धीरे संचालन करना",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 24,
+    "question_id": "M-Q024",
+    "module": 3,
+    "topic": "Machine Guarding",
+    "difficulty": "Applied",
+    "question_text": "What is the main purpose of a fixed machine guard? | फिक्स्ड मशीन गार्ड का मुख्य उद्देश्य क्या है?",
+    "options": [
+      {
+        "text": "Prevent access to dangerous moving parts / खतरनाक चलते हिस्सों तक पहुंच रोकना",
+        "is_correct": true
+      },
+      {
+        "text": "Make cleaning possible while running / चलते समय सफाई कराना",
+        "is_correct": false
+      },
+      {
+        "text": "Replace all training / सारा प्रशिक्षण बदल देना",
+        "is_correct": false
+      },
+      {
+        "text": "Increase operating speed only / केवल संचालन गति बढ़ाना",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 25,
+    "question_id": "M-Q025",
+    "module": 3,
+    "topic": "Machine Guarding",
+    "difficulty": "Applied",
+    "question_text": "What should happen if a machine interlock has been deliberately bypassed? | मशीन इंटरलॉक जानबूझकर बायपास किया गया है। क्या करें?",
+    "options": [
+      {
+        "text": "Treat the machine as safer / मशीन को अधिक सुरक्षित मानें",
+        "is_correct": false
+      },
+      {
+        "text": "Tie the guard open / गार्ड खुला बांध दें",
+        "is_correct": false
+      },
+      {
+        "text": "Ignore it when busy / व्यस्त हों तो अनदेखा करें",
+        "is_correct": false
+      },
+      {
+        "text": "Stop use and report the bypass / उपयोग रोकें और बायपास रिपोर्ट करें",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 26,
+    "question_id": "M-Q026",
+    "module": 3,
+    "topic": "Machine Guarding",
+    "difficulty": "Applied",
+    "question_text": "How should an adjustable guard be used? | एडजस्टेबल गार्ड का उपयोग कैसे करें?",
+    "options": [
+      {
+        "text": "Replace it with PPE alone / केवल PPE से बदल दें",
+        "is_correct": false
+      },
+      {
+        "text": "Remove it for visibility / बेहतर दिखने के लिए हटा दें",
+        "is_correct": false
+      },
+      {
+        "text": "Leave it permanently wide open / हमेशा पूरा खुला छोड़ें",
+        "is_correct": false
+      },
+      {
+        "text": "Set it correctly for the task and keep it effective / कार्य के अनुसार सही सेट करें और प्रभावी रखें",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 27,
+    "question_id": "M-Q027",
+    "module": 3,
+    "topic": "Machine Guarding",
+    "difficulty": "Applied",
+    "question_text": "Is pressing an emergency stop enough to isolate machinery for servicing? | क्या सर्विसिंग के लिए केवल इमरजेंसी स्टॉप दबाना पर्याप्त आइसोलेशन है?",
+    "options": [
+      {
+        "text": "Yes if the machine is quiet / हां यदि मशीन शांत है",
+        "is_correct": false
+      },
+      {
+        "text": "Yes; always / हां; हमेशा",
+        "is_correct": false
+      },
+      {
+        "text": "Yes if a coworker watches / हां यदि सहकर्मी देख रहा हो",
+        "is_correct": false
+      },
+      {
+        "text": "No; follow the required energy-isolation process / नहीं; आवश्यक ऊर्जा आइसोलेशन प्रक्रिया अपनाएं",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 28,
+    "question_id": "M-Q028",
+    "module": 3,
+    "topic": "Machine Guarding",
+    "difficulty": "Applied",
+    "question_text": "A guard is cracked and no longer securely attached. What should the operator do? | गार्ड फटा है और ठीक से जुड़ा नहीं है। ऑपरेटर क्या करे?",
+    "options": [
+      {
+        "text": "Hold it by hand during operation / संचालन में हाथ से पकड़े",
+        "is_correct": false
+      },
+      {
+        "text": "Cover it with paper / कागज से ढक दें",
+        "is_correct": false
+      },
+      {
+        "text": "Increase machine speed / मशीन की गति बढ़ाएं",
+        "is_correct": false
+      },
+      {
+        "text": "Stop and report the defective guard / रुकें और दोषपूर्ण गार्ड रिपोर्ट करें",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 29,
+    "question_id": "M-Q029",
+    "module": 3,
+    "topic": "Machine Guarding",
+    "difficulty": "Applied",
+    "question_text": "Why are barrier guards used around hazardous machine zones? | खतरनाक मशीन क्षेत्र के आसपास बैरियर गार्ड क्यों लगाते हैं?",
+    "options": [
+      {
+        "text": "To permit riding machinery / मशीन पर सवारी के लिए",
+        "is_correct": false
+      },
+      {
+        "text": "To hide emergency controls / आपात नियंत्रण छिपाने के लिए",
+        "is_correct": false
+      },
+      {
+        "text": "To restrict unsafe access / असुरक्षित प्रवेश रोकने के लिए",
+        "is_correct": true
+      },
+      {
+        "text": "To encourage reaching in / अंदर हाथ डालने के लिए",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 30,
+    "question_id": "M-Q030",
+    "module": 3,
+    "topic": "Machine Guarding",
+    "difficulty": "Applied",
+    "question_text": "Before restarting equipment after guard removal for maintenance, what is required? | रखरखाव में गार्ड हटाने के बाद मशीन चालू करने से पहले क्या जरूरी है?",
+    "options": [
+      {
+        "text": "Allow people into danger zones / लोगों को खतरनाक क्षेत्र में रहने दें",
+        "is_correct": false
+      },
+      {
+        "text": "Start first and refit later / पहले चालू करें, बाद में गार्ड लगाएं",
+        "is_correct": false
+      },
+      {
+        "text": "Refit guards and complete safe restart checks / गार्ड फिर लगाएं और सुरक्षित पुनःचालू जांच करें",
+        "is_correct": true
+      },
+      {
+        "text": "Leave tools inside the machine / औजार मशीन में छोड़ दें",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 31,
+    "question_id": "M-Q031",
+    "module": 4,
+    "topic": "Hand Tools and Power Tools Safety",
+    "difficulty": "Core",
+    "question_text": "Who should use power tools? | power tools किसे use करने चाहिए?",
+    "options": [
+      {
+        "text": "Children / बच्चे",
+        "is_correct": false
+      },
+      {
+        "text": "Visitors / आगंतुक",
+        "is_correct": false
+      },
+      {
+        "text": "Anyone / कोई भी व्यक्ति",
+        "is_correct": false
+      },
+      {
+        "text": "Trained and authorised persons / प्रशिक्षित और अधिकृत व्यक्ति",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 32,
+    "question_id": "M-Q032",
+    "module": 4,
+    "topic": "Hand Tools and Power Tools Safety",
+    "difficulty": "Core",
+    "question_text": "Before changing a disc or bit, what should be done? | disc या bit बदलने से पहले क्या करना चाहिए?",
+    "options": [
+      {
+        "text": "Increase speed / गति बढ़ाना",
+        "is_correct": false
+      },
+      {
+        "text": "Remove PPE / PPE उतारना",
+        "is_correct": false
+      },
+      {
+        "text": "Hold by cable / केबल से पकड़ना",
+        "is_correct": false
+      },
+      {
+        "text": "Disconnect power / बिजली की आपूर्ति अलग करें",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 33,
+    "question_id": "M-Q033",
+    "module": 4,
+    "topic": "Hand Tools and Power Tools Safety",
+    "difficulty": "Applied",
+    "question_text": "A chisel head is badly mushroomed. What should be done? | छेनी का सिरा बुरी तरह फैल गया है। क्या करें?",
+    "options": [
+      {
+        "text": "Remove the damaged chisel from use / क्षतिग्रस्त छेनी का उपयोग बंद करें",
+        "is_correct": true
+      },
+      {
+        "text": "Continue without eye protection / आंखों की सुरक्षा बिना जारी रखें",
+        "is_correct": false
+      },
+      {
+        "text": "Share it without warning / बिना बताए दूसरों को दें",
+        "is_correct": false
+      },
+      {
+        "text": "Strike it harder / अधिक जोर से मारें",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 34,
+    "question_id": "M-Q034",
+    "module": 4,
+    "topic": "Hand Tools and Power Tools Safety",
+    "difficulty": "Applied",
+    "question_text": "The handle of a hammer has a visible crack. Which action is safe? | हथौड़े के हत्थे में दरार है। सुरक्षित कदम क्या है?",
+    "options": [
+      {
+        "text": "Use it overhead / सिर के ऊपर उपयोग करें",
+        "is_correct": false
+      },
+      {
+        "text": "Give it to a trainee / प्रशिक्षु को दे दें",
+        "is_correct": false
+      },
+      {
+        "text": "Do not use; report or replace it / उपयोग न करें; रिपोर्ट या बदलें",
+        "is_correct": true
+      },
+      {
+        "text": "Wrap it loosely and continue / ढीला लपेटकर जारी रखें",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 35,
+    "question_id": "M-Q035",
+    "module": 4,
+    "topic": "Hand Tools and Power Tools Safety",
+    "difficulty": "Applied",
+    "question_text": "Why should the correct size of spanner be selected? | सही आकार का स्पैनर क्यों चुनना चाहिए?",
+    "options": [
+      {
+        "text": "To avoid inspection / निरीक्षण से बचने के लिए",
+        "is_correct": false
+      },
+      {
+        "text": "To prevent slipping and hand injury / फिसलने और हाथ की चोट से बचने के लिए",
+        "is_correct": true
+      },
+      {
+        "text": "To increase striking force / मारने का बल बढ़ाने के लिए",
+        "is_correct": false
+      },
+      {
+        "text": "To damage the nut faster / नट जल्दी खराब करने के लिए",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 36,
+    "question_id": "M-Q036",
+    "module": 4,
+    "topic": "Hand Tools and Power Tools Safety",
+    "difficulty": "Applied",
+    "question_text": "A grinder's wheel guard is missing. What should the user do? | ग्राइंडर का व्हील गार्ड गायब है। क्या करें?",
+    "options": [
+      {
+        "text": "Work faster to finish early / जल्दी पूरा करने के लिए तेज काम करें",
+        "is_correct": false
+      },
+      {
+        "text": "Wear only ordinary glasses / केवल सामान्य चश्मा पहनें",
+        "is_correct": false
+      },
+      {
+        "text": "Use the grinder with one hand / एक हाथ से ग्राइंडर चलाएं",
+        "is_correct": false
+      },
+      {
+        "text": "Do not operate until properly guarded / सही गार्ड लगने तक न चलाएं",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 37,
+    "question_id": "M-Q037",
+    "module": 4,
+    "topic": "Hand Tools and Power Tools Safety",
+    "difficulty": "Applied",
+    "question_text": "A power-tool cable has exposed conductors. What is the correct response? | पावर टूल की केबल में तार खुले हैं। क्या करें?",
+    "options": [
+      {
+        "text": "Remove it from service and report / उपयोग बंद करें और रिपोर्ट करें",
+        "is_correct": true
+      },
+      {
+        "text": "Cover it with a wet cloth / गीले कपड़े से ढकें",
+        "is_correct": false
+      },
+      {
+        "text": "Plug it in to test / जांचने के लिए प्लग लगाएं",
+        "is_correct": false
+      },
+      {
+        "text": "Ignore the damage / नुकसान अनदेखा करें",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 38,
+    "question_id": "M-Q038",
+    "module": 4,
+    "topic": "Hand Tools and Power Tools Safety",
+    "difficulty": "Applied",
+    "question_text": "What should happen before changing a drill bit? | ड्रिल बिट बदलने से पहले क्या करना चाहिए?",
+    "options": [
+      {
+        "text": "Disconnect or isolate the power source / बिजली स्रोत अलग या आइसोलेट करें",
+        "is_correct": true
+      },
+      {
+        "text": "Ask someone to hold the rotating bit / किसी को घूमता बिट पकड़ने कहें",
+        "is_correct": false
+      },
+      {
+        "text": "Hold the trigger down / ट्रिगर दबाए रखें",
+        "is_correct": false
+      },
+      {
+        "text": "Change it during rotation / घूमते समय बदलें",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 39,
+    "question_id": "M-Q039",
+    "module": 4,
+    "topic": "Hand Tools and Power Tools Safety",
+    "difficulty": "Applied",
+    "question_text": "Which drill bit is appropriate for a task? | कार्य के लिए कौन सा ड्रिल बिट उचित है?",
+    "options": [
+      {
+        "text": "Any damaged bit / कोई भी खराब बिट",
+        "is_correct": false
+      },
+      {
+        "text": "The first loose bit found / पहला ढीला मिला बिट",
+        "is_correct": false
+      },
+      {
+        "text": "A bit with visible cracks / दरार वाला बिट",
+        "is_correct": false
+      },
+      {
+        "text": "The correct type and size in good condition / सही प्रकार और आकार का ठीक बिट",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 40,
+    "question_id": "M-Q040",
+    "module": 4,
+    "topic": "Hand Tools and Power Tools Safety",
+    "difficulty": "Applied",
+    "question_text": "Where should hand tools be kept after work? | काम के बाद हैंड टूल कहां रखने चाहिए?",
+    "options": [
+      {
+        "text": "Inside a running machine / चलती मशीन के अंदर",
+        "is_correct": false
+      },
+      {
+        "text": "On the edge of a platform / प्लेटफॉर्म के किनारे",
+        "is_correct": false
+      },
+      {
+        "text": "In designated safe storage / निर्धारित सुरक्षित स्थान पर",
+        "is_correct": true
+      },
+      {
+        "text": "Scattered across walkways / रास्तों में बिखेरकर",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 41,
+    "question_id": "M-Q041",
+    "module": 5,
+    "topic": "Conveyor Safety",
+    "difficulty": "Core",
+    "question_text": "Can workers ride on conveyors? | क्या workers conveyors पर ride कर सकते हैं?",
+    "options": [
+      {
+        "text": "Only slow speed / केवल धीमी गति पर",
+        "is_correct": false
+      },
+      {
+        "text": "No / नहीं",
+        "is_correct": true
+      },
+      {
+        "text": "Only break time / केवल ब्रेक के समय",
+        "is_correct": false
+      },
+      {
+        "text": "Yes / हाँ",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 42,
+    "question_id": "M-Q042",
+    "module": 5,
+    "topic": "Conveyor Safety",
+    "difficulty": "Core",
+    "question_text": "What should remain accessible? | क्या accessible रहना चाहिए?",
+    "options": [
+      {
+        "text": "Emergency stops and pull cords / इमरजेंसी स्टॉप और पुल कॉर्ड",
+        "is_correct": true
+      },
+      {
+        "text": "Only fan / केवल पंखा",
+        "is_correct": false
+      },
+      {
+        "text": "Only office door / केवल कार्यालय का दरवाजा",
+        "is_correct": false
+      },
+      {
+        "text": "Only toolbox / केवल टूलबॉक्स",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 43,
+    "question_id": "M-Q043",
+    "module": 5,
+    "topic": "Conveyor Safety",
+    "difficulty": "Applied",
+    "question_text": "Material is jammed on a conveyor. How should it be cleared? | कन्वेयर पर सामग्री अटक गई है। उसे कैसे हटाना चाहिए?",
+    "options": [
+      {
+        "text": "Stand on the moving belt / चलती बेल्ट पर खड़े हों",
+        "is_correct": false
+      },
+      {
+        "text": "Stop and isolate before authorised jam-clearing / अधिकृत जाम हटाने से पहले रोकें और आइसोलेट करें",
+        "is_correct": true
+      },
+      {
+        "text": "Reach in while the belt is moving / बेल्ट चलते समय हाथ डालें",
+        "is_correct": false
+      },
+      {
+        "text": "Disable the nip-point guard / निप पॉइंट गार्ड निष्क्रिय करें",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 44,
+    "question_id": "M-Q044",
+    "module": 5,
+    "topic": "Conveyor Safety",
+    "difficulty": "Core",
+    "question_text": "What should be done if an emergency stop is blocked? | यदि emergency stop blocked है तो क्या करना चाहिए?",
+    "options": [
+      {
+        "text": "Cover it / उसे ढक देना",
+        "is_correct": false
+      },
+      {
+        "text": "Ignore / अनदेखा करना",
+        "is_correct": false
+      },
+      {
+        "text": "Clear/report immediately / तुरंत रास्ता साफ करें या रिपोर्ट करें",
+        "is_correct": true
+      },
+      {
+        "text": "Tie it / उसे बाँध देना",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 45,
+    "question_id": "M-Q045",
+    "module": 5,
+    "topic": "Conveyor Safety",
+    "difficulty": "Core",
+    "question_text": "What should be used for crossing conveyor routes? | conveyor route cross करने के लिए क्या use करना चाहिए?",
+    "options": [
+      {
+        "text": "Jump over belt / बेल्ट के ऊपर से कूदना",
+        "is_correct": false
+      },
+      {
+        "text": "Crawl under belt / बेल्ट के नीचे रेंगना",
+        "is_correct": false
+      },
+      {
+        "text": "Designated crossing point / निर्धारित क्रॉसिंग पॉइंट",
+        "is_correct": true
+      },
+      {
+        "text": "Walk on conveyor / कन्वेयर पर चलना",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 46,
+    "question_id": "M-Q046",
+    "module": 5,
+    "topic": "Conveyor Safety",
+    "difficulty": "Applied",
+    "question_text": "What is required before clearing a jam in a conveyor? | कन्वेयर का जाम हटाने से पहले क्या जरूरी है?",
+    "options": [
+      {
+        "text": "Bypass the nip-point guard / निप-पॉइंट गार्ड बायपास करें",
+        "is_correct": false
+      },
+      {
+        "text": "Stop and isolate hazardous energy under the procedure / प्रक्रिया अनुसार रोकें और खतरनाक ऊर्जा आइसोलेट करें",
+        "is_correct": true
+      },
+      {
+        "text": "Pull material with bare hands / नंगे हाथ से सामग्री खींचें",
+        "is_correct": false
+      },
+      {
+        "text": "Reach in while it runs / चलते समय अंदर हाथ डालें",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 47,
+    "question_id": "M-Q047",
+    "module": 5,
+    "topic": "Conveyor Safety",
+    "difficulty": "Applied",
+    "question_text": "Which action is unsafe around a moving conveyor? | चलते कन्वेयर के पास कौन सा कार्य असुरक्षित है?",
+    "options": [
+      {
+        "text": "Cleaning the moving belt by hand / चलते बेल्ट को हाथ से साफ करना",
+        "is_correct": true
+      },
+      {
+        "text": "Keeping guards in position / गार्ड जगह पर रखना",
+        "is_correct": false
+      },
+      {
+        "text": "Checking warning signs / चेतावनी चिन्ह जांचना",
+        "is_correct": false
+      },
+      {
+        "text": "Using designated walkways / निर्धारित रास्ते उपयोग करना",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 48,
+    "question_id": "M-Q048",
+    "module": 5,
+    "topic": "Conveyor Safety",
+    "difficulty": "Applied",
+    "question_text": "Which area of a conveyor is especially likely to trap fingers? | कन्वेयर के किस स्थान पर उंगलियां फंसने का खतरा अधिक है?",
+    "options": [
+      {
+        "text": "Empty office desk / खाली कार्यालय मेज",
+        "is_correct": false
+      },
+      {
+        "text": "Break room entrance / विश्राम कक्ष का प्रवेश",
+        "is_correct": false
+      },
+      {
+        "text": "Marked muster area / चिन्हित एकत्रीकरण क्षेत्र",
+        "is_correct": false
+      },
+      {
+        "text": "Belt-to-pulley nip point / बेल्ट और पुली का निप पॉइंट",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 49,
+    "question_id": "M-Q049",
+    "module": 5,
+    "topic": "Conveyor Safety",
+    "difficulty": "Applied",
+    "question_text": "Loose material is spilled beside a conveyor. What should be done? | कन्वेयर के पास सामग्री बिखरी है। क्या करें?",
+    "options": [
+      {
+        "text": "Climb over the conveyor / कन्वेयर के ऊपर चढ़ जाएं",
+        "is_correct": false
+      },
+      {
+        "text": "Arrange safe clean-up under the site procedure / साइट प्रक्रिया के अनुसार सुरक्षित सफाई कराएं",
+        "is_correct": true
+      },
+      {
+        "text": "Ignore slip and trip risks / फिसलने और ठोकर के खतरे अनदेखे करें",
+        "is_correct": false
+      },
+      {
+        "text": "Push it into moving rollers / चलते रोलरों में धकेल दें",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 50,
+    "question_id": "M-Q050",
+    "module": 5,
+    "topic": "Conveyor Safety",
+    "difficulty": "Applied",
+    "question_text": "An emergency pull cord is obstructed by boxes. What is required? | इमरजेंसी पुल कॉर्ड बक्सों से ढका है। क्या जरूरी है?",
+    "options": [
+      {
+        "text": "Operate without emergency access / आपात पहुंच बिना चलाएं",
+        "is_correct": false
+      },
+      {
+        "text": "Restore access and report the obstruction / पहुंच बहाल करें और बाधा रिपोर्ट करें",
+        "is_correct": true
+      },
+      {
+        "text": "Hide the pull cord / पुल कॉर्ड छिपा दें",
+        "is_correct": false
+      },
+      {
+        "text": "Leave boxes until next week / अगले सप्ताह तक बक्से रहने दें",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 51,
+    "question_id": "M-Q051",
+    "module": 6,
+    "topic": "Lifting Equipment and Material Handling",
+    "difficulty": "Core",
+    "question_text": "Is it safe to stand under suspended load? | क्या suspended load के नीचे खड़ा होना safe है?",
+    "options": [
+      {
+        "text": "Only short time / केवल थोड़े समय के लिए",
+        "is_correct": false
+      },
+      {
+        "text": "Yes / हाँ",
+        "is_correct": false
+      },
+      {
+        "text": "No / नहीं",
+        "is_correct": true
+      },
+      {
+        "text": "Only with helmet / केवल हेलमेट पहनकर",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 52,
+    "question_id": "M-Q052",
+    "module": 6,
+    "topic": "Lifting Equipment and Material Handling",
+    "difficulty": "Core",
+    "question_text": "What should be checked before lifting? | lifting से पहले क्या check करना चाहिए?",
+    "options": [
+      {
+        "text": "Only time / केवल समय",
+        "is_correct": false
+      },
+      {
+        "text": "Only colour / केवल रंग",
+        "is_correct": false
+      },
+      {
+        "text": "Load weight, capacity and accessory condition / लोड का वजन, क्षमता और लिफ्टिंग एक्सेसरी की स्थिति",
+        "is_correct": true
+      },
+      {
+        "text": "Only weather / केवल मौसम",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 53,
+    "question_id": "M-Q053",
+    "module": 6,
+    "topic": "Lifting Equipment and Material Handling",
+    "difficulty": "Core",
+    "question_text": "What should be done with a damaged sling? | damaged sling के साथ क्या करना चाहिए?",
+    "options": [
+      {
+        "text": "Paint it / रंग कर दें",
+        "is_correct": false
+      },
+      {
+        "text": "Tie a knot / गाँठ बाँध दें",
+        "is_correct": false
+      },
+      {
+        "text": "Do not use and report / उपयोग न करें और रिपोर्ट करें",
+        "is_correct": true
+      },
+      {
+        "text": "Use for light load / हल्के लोड के लिए उपयोग करें",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 54,
+    "question_id": "M-Q054",
+    "module": 6,
+    "topic": "Lifting Equipment and Material Handling",
+    "difficulty": "Core",
+    "question_text": "What is correct manual handling behaviour? | सही manual handling behaviour क्या है?",
+    "options": [
+      {
+        "text": "Lift far from body / लोड शरीर से दूर उठाएँ",
+        "is_correct": false
+      },
+      {
+        "text": "Keep load close and avoid twisting / लोड पास रखें और शरीर न मोड़ें",
+        "is_correct": true
+      },
+      {
+        "text": "Twist while lifting / उठाते समय शरीर मोड़ें",
+        "is_correct": false
+      },
+      {
+        "text": "Run with load / लोड लेकर दौड़ें",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 55,
+    "question_id": "M-Q055",
+    "module": 6,
+    "topic": "Lifting Equipment and Material Handling",
+    "difficulty": "Applied",
+    "question_text": "Why is load weight checked before a crane lift? | क्रेन से उठाने से पहले लोड का वजन क्यों जांचते हैं?",
+    "options": [
+      {
+        "text": "To decide the paint colour / पेंट का रंग तय करने के लिए",
+        "is_correct": false
+      },
+      {
+        "text": "To speed up blindly / बिना सोचे गति बढ़ाने के लिए",
+        "is_correct": false
+      },
+      {
+        "text": "To avoid inspecting slings / स्लिंग जांच से बचने के लिए",
+        "is_correct": false
+      },
+      {
+        "text": "To ensure the equipment can lift it safely / उपकरण की सुरक्षित क्षमता जांचने के लिए",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 56,
+    "question_id": "M-Q056",
+    "module": 6,
+    "topic": "Lifting Equipment and Material Handling",
+    "difficulty": "Applied",
+    "question_text": "What should be compared with the load weight when planning a lift? | लिफ्ट योजना में लोड के वजन की तुलना किससे करनी चाहिए?",
+    "options": [
+      {
+        "text": "Equipment's rated capacity / उपकरण की निर्धारित क्षमता",
+        "is_correct": true
+      },
+      {
+        "text": "Distance to canteen / कैंटीन की दूरी",
+        "is_correct": false
+      },
+      {
+        "text": "Operator's shoe size / ऑपरेटर के जूते के आकार",
+        "is_correct": false
+      },
+      {
+        "text": "Building's age alone / केवल भवन की उम्र",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 57,
+    "question_id": "M-Q057",
+    "module": 6,
+    "topic": "Lifting Equipment and Material Handling",
+    "difficulty": "Applied",
+    "question_text": "A lifting hook is visibly deformed. What should the team do? | लिफ्टिंग हुक मुड़ा हुआ दिखता है। टीम क्या करे?",
+    "options": [
+      {
+        "text": "Remove it from use and report / उपयोग बंद करें और रिपोर्ट करें",
+        "is_correct": true
+      },
+      {
+        "text": "Use it without inspection / बिना जांचे उपयोग करें",
+        "is_correct": false
+      },
+      {
+        "text": "Straighten it by lifting heavier loads / भारी लोड से सीधा करें",
+        "is_correct": false
+      },
+      {
+        "text": "Hide the damage / नुकसान छिपाएं",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 58,
+    "question_id": "M-Q058",
+    "module": 6,
+    "topic": "Lifting Equipment and Material Handling",
+    "difficulty": "Applied",
+    "question_text": "How should a suspended load be moved? | लटके हुए लोड को कैसे चलाना चाहिए?",
+    "options": [
+      {
+        "text": "Over workers' heads / कर्मचारियों के सिर के ऊपर से",
+        "is_correct": false
+      },
+      {
+        "text": "Smoothly and under control / धीरे, सहज और नियंत्रण में",
+        "is_correct": true
+      },
+      {
+        "text": "With sudden jerks / अचानक झटकों से",
+        "is_correct": false
+      },
+      {
+        "text": "Without checking balance / संतुलन जांचे बिना",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 59,
+    "question_id": "M-Q059",
+    "module": 6,
+    "topic": "Lifting Equipment and Material Handling",
+    "difficulty": "Applied",
+    "question_text": "Why must the lifting area be kept clear of people? | लिफ्टिंग क्षेत्र को लोगों से खाली क्यों रखना चाहिए?",
+    "options": [
+      {
+        "text": "To reduce struck-by and falling-load risk / टक्कर और गिरते लोड के जोखिम को घटाने के लिए",
+        "is_correct": true
+      },
+      {
+        "text": "To improve lighting colour / प्रकाश का रंग सुधारने के लिए",
+        "is_correct": false
+      },
+      {
+        "text": "To increase noise / शोर बढ़ाने के लिए",
+        "is_correct": false
+      },
+      {
+        "text": "To avoid all communication / संवाद से बचने के लिए",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 60,
+    "question_id": "M-Q060",
+    "module": 6,
+    "topic": "Lifting Equipment and Material Handling",
+    "difficulty": "Applied",
+    "question_text": "When a manual load is too heavy for one worker, what is safer? | एक व्यक्ति के लिए भार बहुत भारी है। बेहतर उपाय क्या है?",
+    "options": [
+      {
+        "text": "Rush without a plan / बिना योजना जल्दी करें",
+        "is_correct": false
+      },
+      {
+        "text": "Carry it above eye level / आंखों से ऊपर उठाकर ले जाएं",
+        "is_correct": false
+      },
+      {
+        "text": "Use a suitable lifting aid or team lift / उचित लिफ्टिंग सहायता या टीम लिफ्ट उपयोग करें",
+        "is_correct": true
+      },
+      {
+        "text": "Twist while carrying / उठाते समय शरीर मरोड़ें",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 61,
+    "question_id": "M-Q061",
+    "module": 7,
+    "topic": "Compressed Air Safety",
+    "difficulty": "Core",
+    "question_text": "Can compressed air be used for body cleaning? | क्या compressed air body cleaning के लिए use हो सकती है?",
+    "options": [
+      {
+        "text": "Only shoes / केवल जूतों पर",
+        "is_correct": false
+      },
+      {
+        "text": "No / नहीं",
+        "is_correct": true
+      },
+      {
+        "text": "Only low pressure / केवल कम दबाव पर",
+        "is_correct": false
+      },
+      {
+        "text": "Yes / हाँ",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 62,
+    "question_id": "M-Q062",
+    "module": 7,
+    "topic": "Compressed Air Safety",
+    "difficulty": "Core",
+    "question_text": "Before disconnecting an air hose, what should be done? | air hose disconnect करने से पहले क्या करना चाहिए?",
+    "options": [
+      {
+        "text": "Shut off and release pressure / आपूर्ति बंद करके दबाव निकालें",
+        "is_correct": true
+      },
+      {
+        "text": "Cut hose / होज काटना",
+        "is_correct": false
+      },
+      {
+        "text": "Pull quickly / जल्दी से खींचना",
+        "is_correct": false
+      },
+      {
+        "text": "Increase pressure / दबाव बढ़ाना",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 63,
+    "question_id": "M-Q063",
+    "module": 7,
+    "topic": "Compressed Air Safety",
+    "difficulty": "Applied",
+    "question_text": "What kind of hazard can remain in compressed-air lines after shutdown? | बंद करने के बाद भी कम्प्रेस्ड-एयर लाइन में कौन सा खतरा रह सकता है?",
+    "options": [
+      {
+        "text": "Only floor wetness / केवल फर्श की नमी",
+        "is_correct": false
+      },
+      {
+        "text": "Stored pneumatic pressure / संचित न्यूमेटिक दबाव",
+        "is_correct": true
+      },
+      {
+        "text": "Only paint colour / केवल पेंट का रंग",
+        "is_correct": false
+      },
+      {
+        "text": "Only office noise / केवल कार्यालय का शोर",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 64,
+    "question_id": "M-Q064",
+    "module": 7,
+    "topic": "Compressed Air Safety",
+    "difficulty": "Applied",
+    "question_text": "A pneumatic hose coupling is visibly damaged. What is the safe action? | न्यूमेटिक होज़ का कपलिंग खराब दिखाई देता है। सुरक्षित कदम क्या है?",
+    "options": [
+      {
+        "text": "Ignore it if the tool still runs / टूल चलता हो तो अनदेखा करें",
+        "is_correct": false
+      },
+      {
+        "text": "Secure it with loose wire / ढीले तार से बांध दें",
+        "is_correct": false
+      },
+      {
+        "text": "Increase the supply pressure / सप्लाई दबाव बढ़ाएं",
+        "is_correct": false
+      },
+      {
+        "text": "Stop use and report for proper repair / उपयोग रोकें और उचित मरम्मत हेतु रिपोर्ट करें",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 65,
+    "question_id": "M-Q065",
+    "module": 7,
+    "topic": "Compressed Air Safety",
+    "difficulty": "Applied",
+    "question_text": "What can happen if a pressurised hose connection fails? | दबाव वाले होज़ का कनेक्शन टूटे तो क्या हो सकता है?",
+    "options": [
+      {
+        "text": "The hose may whip violently / होज़ खतरनाक ढंग से फटकार सकता है",
+        "is_correct": true
+      },
+      {
+        "text": "All noise disappears / सारा शोर खत्म हो जाता है",
+        "is_correct": false
+      },
+      {
+        "text": "The air automatically becomes harmless / हवा स्वतः हानिरहित हो जाती है",
+        "is_correct": false
+      },
+      {
+        "text": "The hazard is only cosmetic / खतरा केवल दिखावटी है",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 66,
+    "question_id": "M-Q066",
+    "module": 7,
+    "topic": "Compressed Air Safety",
+    "difficulty": "Applied",
+    "question_text": "A compressed-air hose is leaking and wrapped with tape. What is correct? | कम्प्रेस्ड-एयर होज़ रिस रहा और टेप से लिपटा है। सही क्या है?",
+    "options": [
+      {
+        "text": "Raise the air pressure / वायु दबाव बढ़ाएं",
+        "is_correct": false
+      },
+      {
+        "text": "Aim the leak at a coworker / रिसाव सहकर्मी की ओर करें",
+        "is_correct": false
+      },
+      {
+        "text": "Remove from service and arrange proper repair / उपयोग बंद करके सही मरम्मत कराएं",
+        "is_correct": true
+      },
+      {
+        "text": "Continue because tape is enough / टेप पर्याप्त है इसलिए जारी रखें",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 67,
+    "question_id": "M-Q067",
+    "module": 7,
+    "topic": "Compressed Air Safety",
+    "difficulty": "Applied",
+    "question_text": "Why should pneumatic-tool pressure regulators not be bypassed? | न्यूमेटिक टूल के प्रेशर रेगुलेटर बायपास क्यों नहीं करने चाहिए?",
+    "options": [
+      {
+        "text": "They eliminate all stored energy automatically / संचित ऊर्जा स्वतः खत्म करते हैं",
+        "is_correct": false
+      },
+      {
+        "text": "They help control pressure within approved limits / वे दबाव स्वीकृत सीमा में नियंत्रित करते हैं",
+        "is_correct": true
+      },
+      {
+        "text": "They make eye protection unnecessary / आंखों की सुरक्षा अनावश्यक करते हैं",
+        "is_correct": false
+      },
+      {
+        "text": "They replace hose inspections / होज़ निरीक्षण बदल देते हैं",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 68,
+    "question_id": "M-Q068",
+    "module": 7,
+    "topic": "Compressed Air Safety",
+    "difficulty": "Applied",
+    "question_text": "Where should compressed-air hoses be routed? | कम्प्रेस्ड-एयर होज़ कहां बिछाने चाहिए?",
+    "options": [
+      {
+        "text": "Against sharp cutting edges / तेज धार वाले किनारों पर",
+        "is_correct": false
+      },
+      {
+        "text": "Away from walkways, heat, edges and moving parts / रास्तों, गर्मी, किनारों और चलते हिस्सों से दूर",
+        "is_correct": true
+      },
+      {
+        "text": "Through rotating machinery / घूमती मशीनरी के बीच",
+        "is_correct": false
+      },
+      {
+        "text": "Across busy walkways without protection / व्यस्त रास्तों के बीच बिना सुरक्षा",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 69,
+    "question_id": "M-Q069",
+    "module": 7,
+    "topic": "Compressed Air Safety",
+    "difficulty": "Applied",
+    "question_text": "Which risk is created by blowing dust with compressed air? | कम्प्रेस्ड एयर से धूल उड़ाने पर कौन सा जोखिम होता है?",
+    "options": [
+      {
+        "text": "It guarantees no exposure / यह बिना संपर्क की गारंटी देता है",
+        "is_correct": false
+      },
+      {
+        "text": "It always prevents inhalation / यह हमेशा श्वसन संपर्क रोकता है",
+        "is_correct": false
+      },
+      {
+        "text": "Flying particles may injure eyes / उड़ते कण आंखों को चोट दे सकते हैं",
+        "is_correct": true
+      },
+      {
+        "text": "It removes all noise / यह सारा शोर हटाता है",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 70,
+    "question_id": "M-Q070",
+    "module": 7,
+    "topic": "Compressed Air Safety",
+    "difficulty": "Applied",
+    "question_text": "What should be done about unusual air-tool noise or vibration? | एयर टूल में असामान्य शोर या कंपन हो तो क्या करें?",
+    "options": [
+      {
+        "text": "Increase supply pressure / सप्लाई दबाव बढ़ाएं",
+        "is_correct": false
+      },
+      {
+        "text": "Stop and report for inspection / रोकें और जांच हेतु रिपोर्ट करें",
+        "is_correct": true
+      },
+      {
+        "text": "Hide the abnormal condition / असामान्य स्थिति छिपाएं",
+        "is_correct": false
+      },
+      {
+        "text": "Keep using until failure / खराब होने तक चलाते रहें",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 71,
+    "question_id": "M-Q071",
+    "module": 8,
+    "topic": "Maintenance Safety and LOTO Basics",
+    "difficulty": "Core",
+    "question_text": "What does LOTO mean? | LOTO का क्या अर्थ है?",
+    "options": [
+      {
+        "text": "Load Out Turn Off / Load Out Turn Off",
+        "is_correct": false
+      },
+      {
+        "text": "Lift Only Test Once / Lift Only Test Once",
+        "is_correct": false
+      },
+      {
+        "text": "Lockout Tagout / लॉकआउट टैगआउट (LOTO)",
+        "is_correct": true
+      },
+      {
+        "text": "Light On Tool Off / Light On Tool Off",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 72,
+    "question_id": "M-Q072",
+    "module": 8,
+    "topic": "Maintenance Safety and LOTO Basics",
+    "difficulty": "Core",
+    "question_text": "What must be verified before maintenance work? | maintenance work से पहले क्या verify करना चाहिए?",
+    "options": [
+      {
+        "text": "Visitor pass / आगंतुक पास",
+        "is_correct": false
+      },
+      {
+        "text": "Zero energy / शून्य ऊर्जा की पुष्टि",
+        "is_correct": true
+      },
+      {
+        "text": "Colour code / रंग कोड",
+        "is_correct": false
+      },
+      {
+        "text": "Lunch break / दोपहर के भोजन का ब्रेक",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 73,
+    "question_id": "M-Q073",
+    "module": 8,
+    "topic": "Maintenance Safety and LOTO Basics",
+    "difficulty": "Core",
+    "question_text": "What does LOTO protect against? | LOTO किससे protect करता है?",
+    "options": [
+      {
+        "text": "Food waste / खाद्य अपशिष्ट",
+        "is_correct": false
+      },
+      {
+        "text": "Office delay / कार्यालय में देरी",
+        "is_correct": false
+      },
+      {
+        "text": "Rain / बारिश",
+        "is_correct": false
+      },
+      {
+        "text": "Unexpected start-up and hazardous energy release / अचानक मशीन चालू होना और खतरनाक ऊर्जा का निकलना",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 74,
+    "question_id": "M-Q074",
+    "module": 8,
+    "topic": "Maintenance Safety and LOTO Basics",
+    "difficulty": "Core",
+    "question_text": "What should be done before restarting after maintenance? | maintenance के बाद restart से पहले क्या करना चाहिए?",
+    "options": [
+      {
+        "text": "Start immediately / तुरंत मशीन चालू करना",
+        "is_correct": false
+      },
+      {
+        "text": "Ignore tools / औज़ारों को अनदेखा करना",
+        "is_correct": false
+      },
+      {
+        "text": "Refit guards and clear people / गार्ड दोबारा लगाएँ और लोगों को हटाएँ",
+        "is_correct": true
+      },
+      {
+        "text": "Remove warning signs only / केवल चेतावनी संकेत हटाना",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 75,
+    "question_id": "M-Q075",
+    "module": 8,
+    "topic": "Maintenance Safety and LOTO Basics",
+    "difficulty": "Applied",
+    "question_text": "Why is a machine's stop button not a substitute for energy isolation? | मशीन का स्टॉप बटन ऊर्जा आइसोलेशन का विकल्प क्यों नहीं है?",
+    "options": [
+      {
+        "text": "Hazardous or stored energy may remain / खतरनाक या संचित ऊर्जा बाकी रह सकती है",
+        "is_correct": true
+      },
+      {
+        "text": "It verifies zero energy automatically / यह शून्य ऊर्जा स्वतः सत्यापित करता है",
+        "is_correct": false
+      },
+      {
+        "text": "It acts as a personal lock / यह व्यक्तिगत लॉक बन जाता है",
+        "is_correct": false
+      },
+      {
+        "text": "It removes every energy source / यह हर ऊर्जा स्रोत हटाता है",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 76,
+    "question_id": "M-Q076",
+    "module": 8,
+    "topic": "Maintenance Safety and LOTO Basics",
+    "difficulty": "Applied",
+    "question_text": "What should an authorised worker do after isolation and stored-energy release? | आइसोलेशन और संचित ऊर्जा छोड़ने के बाद अधिकृत कर्मी क्या करे?",
+    "options": [
+      {
+        "text": "Remove all locks immediately / सभी लॉक तुरंत हटा दे",
+        "is_correct": false
+      },
+      {
+        "text": "Verify zero-energy condition by the procedure / प्रक्रिया अनुसार शून्य ऊर्जा सत्यापित करे",
+        "is_correct": true
+      },
+      {
+        "text": "Assume it is safe without testing / बिना जांच सुरक्षित मान ले",
+        "is_correct": false
+      },
+      {
+        "text": "Invite workers into the hazard zone / कर्मचारियों को खतरे के क्षेत्र में बुलाए",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 77,
+    "question_id": "M-Q077",
+    "module": 8,
+    "topic": "Maintenance Safety and LOTO Basics",
+    "difficulty": "Applied",
+    "question_text": "Which source of mechanical energy may need to be secured during maintenance? | रखरखाव में यांत्रिक ऊर्जा का कौन सा स्रोत सुरक्षित करना पड़ सकता है?",
+    "options": [
+      {
+        "text": "A blank paper form / खाली कागज फॉर्म",
+        "is_correct": false
+      },
+      {
+        "text": "An empty stationery tray / खाली स्टेशनरी ट्रे",
+        "is_correct": false
+      },
+      {
+        "text": "A raised load or tensioned spring / ऊपर उठा लोड या तनाव वाला स्प्रिंग",
+        "is_correct": true
+      },
+      {
+        "text": "A signboard away from the machine / मशीन से दूर साइनबोर्ड",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 78,
+    "question_id": "M-Q078",
+    "module": 8,
+    "topic": "Maintenance Safety and LOTO Basics",
+    "difficulty": "Applied",
+    "question_text": "What should be removed from a machine before controlled restart? | नियंत्रित पुनःचालू से पहले मशीन से क्या हटाएं?",
+    "options": [
+      {
+        "text": "Installed emergency controls / लगे हुए आपात नियंत्रण",
+        "is_correct": false
+      },
+      {
+        "text": "Permanent warning signs / स्थायी चेतावनी चिन्ह",
+        "is_correct": false
+      },
+      {
+        "text": "Loose tools and maintenance materials / खुले औजार और रखरखाव सामग्री",
+        "is_correct": true
+      },
+      {
+        "text": "Required safety guards / आवश्यक सुरक्षा गार्ड",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 79,
+    "question_id": "M-Q079",
+    "module": 8,
+    "topic": "Maintenance Safety and LOTO Basics",
+    "difficulty": "Applied",
+    "question_text": "How should the maintenance area be controlled while repair work is underway? | मरम्मत के दौरान रखरखाव क्षेत्र को कैसे नियंत्रित करना चाहिए?",
+    "options": [
+      {
+        "text": "Restrict unauthorised entry and communicate hazards / अनधिकृत प्रवेश रोकें और खतरे की जानकारी दें",
+        "is_correct": true
+      },
+      {
+        "text": "Ignore workers in adjacent areas / पास के कर्मचारियों को अनदेखा करें",
+        "is_correct": false
+      },
+      {
+        "text": "Remove barriers without assessment / आकलन बिना बैरियर हटा दें",
+        "is_correct": false
+      },
+      {
+        "text": "Invite visitors inside moving parts / आगंतुकों को चलते हिस्सों के बीच बुलाएं",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 80,
+    "question_id": "M-Q080",
+    "module": 8,
+    "topic": "Maintenance Safety and LOTO Basics",
+    "difficulty": "Applied",
+    "question_text": "Who should be informed before energy is restored after maintenance? | रखरखाव बाद ऊर्जा बहाल करने से पहले किसे सूचित करें?",
+    "options": [
+      {
+        "text": "Only the cleaning contractor / केवल सफाई ठेकेदार को",
+        "is_correct": false
+      },
+      {
+        "text": "Affected persons under the site procedure / साइट प्रक्रिया अनुसार प्रभावित व्यक्तियों को",
+        "is_correct": true
+      },
+      {
+        "text": "Only the equipment supplier / केवल उपकरण आपूर्तिकर्ता को",
+        "is_correct": false
+      },
+      {
+        "text": "Nobody if work finished early / जल्दी खत्म हो तो किसी को नहीं",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 81,
+    "question_id": "M-Q081",
+    "module": 9,
+    "topic": "PPE for Mechanical Work",
+    "difficulty": "Core",
+    "question_text": "What does PPE mean? | PPE का क्या अर्थ है?",
+    "options": [
+      {
+        "text": "Personal Production Equipment / Personal Production Equipment",
+        "is_correct": false
+      },
+      {
+        "text": "Personal Protective Equipment / व्यक्तिगत सुरक्षा उपकरण (PPE)",
+        "is_correct": true
+      },
+      {
+        "text": "Power Process Equipment / Power Process Equipment",
+        "is_correct": false
+      },
+      {
+        "text": "Plant Protection Energy / Plant Protection Energy",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 82,
+    "question_id": "M-Q082",
+    "module": 9,
+    "topic": "PPE for Mechanical Work",
+    "difficulty": "Core",
+    "question_text": "PPE is which line of defence? | PPE कौन सी line of defence है?",
+    "options": [
+      {
+        "text": "Decoration / सजावट",
+        "is_correct": false
+      },
+      {
+        "text": "No control / कोई नियंत्रण नहीं",
+        "is_correct": false
+      },
+      {
+        "text": "Only control / एकमात्र नियंत्रण",
+        "is_correct": false
+      },
+      {
+        "text": "Last line of defence / सुरक्षा की अंतिम परत",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 83,
+    "question_id": "M-Q083",
+    "module": 9,
+    "topic": "PPE for Mechanical Work",
+    "difficulty": "Applied",
+    "question_text": "A rotating machine has an exposed nip point. Can PPE alone make the work safe? | घूमती मशीन में खुला निप पॉइंट है। क्या केवल PPE से कार्य सुरक्षित हो जाएगा?",
+    "options": [
+      {
+        "text": "Yes; if the operator is experienced / हां; यदि ऑपरेटर अनुभवी है",
+        "is_correct": false
+      },
+      {
+        "text": "Yes; PPE removes every machine hazard / हां; PPE सभी मशीन खतरे हटाता है",
+        "is_correct": false
+      },
+      {
+        "text": "Yes; if the machine runs slowly / हां; यदि मशीन धीमी चले",
+        "is_correct": false
+      },
+      {
+        "text": "No; effective guarding and safe controls are required / नहीं; प्रभावी गार्ड और सुरक्षित नियंत्रण जरूरी हैं",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 84,
+    "question_id": "M-Q084",
+    "module": 9,
+    "topic": "PPE for Mechanical Work",
+    "difficulty": "Core",
+    "question_text": "Which PPE protects eyes from flying particles? | उड़ते कणों से आंखों की सुरक्षा कौन सा PPE करता है?",
+    "options": [
+      {
+        "text": "Ear plugs / इयर प्लग",
+        "is_correct": false
+      },
+      {
+        "text": "Safety shoes / सुरक्षा जूते",
+        "is_correct": false
+      },
+      {
+        "text": "Helmet only / केवल हेलमेट",
+        "is_correct": false
+      },
+      {
+        "text": "Safety goggles / सुरक्षा चश्मे",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 85,
+    "question_id": "M-Q085",
+    "module": 9,
+    "topic": "PPE for Mechanical Work",
+    "difficulty": "Core",
+    "question_text": "Can a face shield always replace goggles? | क्या face shield हमेशा goggles को replace कर सकता है?",
+    "options": [
+      {
+        "text": "Only for small jobs / केवल छोटे कामों में",
+        "is_correct": false
+      },
+      {
+        "text": "Yes / हाँ",
+        "is_correct": false
+      },
+      {
+        "text": "Only at night / केवल रात में",
+        "is_correct": false
+      },
+      {
+        "text": "No / नहीं",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 86,
+    "question_id": "M-Q086",
+    "module": 9,
+    "topic": "PPE for Mechanical Work",
+    "difficulty": "Core",
+    "question_text": "What should be done if required PPE is not available? | required PPE available न हो तो क्या करना चाहिए?",
+    "options": [
+      {
+        "text": "Stop and arrange PPE / काम रोकें और PPE उपलब्ध कराएँ",
+        "is_correct": true
+      },
+      {
+        "text": "Work without PPE / PPE के बिना काम करना",
+        "is_correct": false
+      },
+      {
+        "text": "Ignore hazard / खतरे को अनदेखा करना",
+        "is_correct": false
+      },
+      {
+        "text": "Use damaged PPE / क्षतिग्रस्त PPE उपयोग करना",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 87,
+    "question_id": "M-Q087",
+    "module": 9,
+    "topic": "PPE for Mechanical Work",
+    "difficulty": "Applied",
+    "question_text": "What should be selected when a mechanical task creates a respiratory exposure hazard? | यांत्रिक कार्य में श्वसन संपर्क का खतरा हो तो क्या चुनना चाहिए?",
+    "options": [
+      {
+        "text": "Ordinary sunglasses only / केवल सामान्य धूप का चश्मा",
+        "is_correct": false
+      },
+      {
+        "text": "Suitable respiratory PPE based on the task risk / कार्य जोखिम के अनुसार उपयुक्त श्वसन PPE",
+        "is_correct": true
+      },
+      {
+        "text": "Safety shoes instead of breathing protection / श्वसन सुरक्षा के बदले सुरक्षा जूते",
+        "is_correct": false
+      },
+      {
+        "text": "No protection because the hazard is airborne / हवा में खतरा होने से कोई सुरक्षा नहीं",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 88,
+    "question_id": "M-Q088",
+    "module": 9,
+    "topic": "PPE for Mechanical Work",
+    "difficulty": "Applied",
+    "question_text": "What is a glove-related hazard near rotating machinery? | घूमती मशीन के पास दस्ताने से जुड़ा खतरा क्या है?",
+    "options": [
+      {
+        "text": "Gloves make LOTO unnecessary / दस्ताने LOTO अनावश्यक करते हैं",
+        "is_correct": false
+      },
+      {
+        "text": "Gloves replace machine guards / दस्ताने मशीन गार्ड का विकल्प हैं",
+        "is_correct": false
+      },
+      {
+        "text": "Loose gloves can become entangled / ढीले दस्ताने फंस सकते हैं",
+        "is_correct": true
+      },
+      {
+        "text": "Gloves always remove all hazards / दस्ताने सभी खतरे हटा देते हैं",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 89,
+    "question_id": "M-Q089",
+    "module": 9,
+    "topic": "PPE for Mechanical Work",
+    "difficulty": "Applied",
+    "question_text": "What should be done with damaged protective equipment? | क्षतिग्रस्त सुरक्षा उपकरण का क्या करना चाहिए?",
+    "options": [
+      {
+        "text": "Replace it before use / उपयोग से पहले बदलें",
+        "is_correct": true
+      },
+      {
+        "text": "Continue using it indefinitely / अनिश्चित समय तक उपयोग करें",
+        "is_correct": false
+      },
+      {
+        "text": "Give it to another worker unreported / बिना बताए दूसरे को दे दें",
+        "is_correct": false
+      },
+      {
+        "text": "Hide the damage / नुकसान छिपाएं",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 90,
+    "question_id": "M-Q090",
+    "module": 9,
+    "topic": "PPE for Mechanical Work",
+    "difficulty": "Applied",
+    "question_text": "Which PPE reduces noise exposure when required by the task? | कार्य में आवश्यकता होने पर शोर संपर्क कौन सा PPE कम करता है?",
+    "options": [
+      {
+        "text": "A face shield alone / केवल फेस शील्ड",
+        "is_correct": false
+      },
+      {
+        "text": "Safety shoes alone / केवल सुरक्षा जूते",
+        "is_correct": false
+      },
+      {
+        "text": "Suitable hearing protection / उपयुक्त श्रवण सुरक्षा",
+        "is_correct": true
+      },
+      {
+        "text": "Ordinary cotton clothing / सामान्य सूती कपड़े",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 91,
+    "question_id": "M-Q091",
+    "module": 10,
+    "topic": "Safe Behaviour and Incident Prevention",
+    "difficulty": "Core",
+    "question_text": "What is a near miss? | near miss क्या है?",
+    "options": [
+      {
+        "text": "Normal work / सामान्य काम",
+        "is_correct": false
+      },
+      {
+        "text": "A tool / एक औज़ार",
+        "is_correct": false
+      },
+      {
+        "text": "A meeting / एक बैठक",
+        "is_correct": false
+      },
+      {
+        "text": "An event that could have caused harm but did not / ऐसी घटना जिससे नुकसान हो सकता था लेकिन हुआ नहीं",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 92,
+    "question_id": "M-Q092",
+    "module": 10,
+    "topic": "Safe Behaviour and Incident Prevention",
+    "difficulty": "Core",
+    "question_text": "When should work be stopped? | काम कब रोकना चाहिए?",
+    "options": [
+      {
+        "text": "Never / कभी नहीं",
+        "is_correct": false
+      },
+      {
+        "text": "Only lunch time / केवल भोजन अवकाश के समय",
+        "is_correct": false
+      },
+      {
+        "text": "Only after injury / केवल चोट लगने के बाद",
+        "is_correct": false
+      },
+      {
+        "text": "When serious or immediate danger exists / जब गंभीर या तत्काल खतरा हो",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 93,
+    "question_id": "M-Q093",
+    "module": 10,
+    "topic": "Safe Behaviour and Incident Prevention",
+    "difficulty": "Applied",
+    "question_text": "Why should a mechanical near miss be reviewed even when nobody is injured? | यांत्रिक निकट-दुर्घटना में चोट न हो तब भी समीक्षा क्यों जरूरी है?",
+    "options": [
+      {
+        "text": "It warns of a hazard that could cause future injury / यह भविष्य की चोट का कारण बन सकने वाले खतरे की चेतावनी है",
+        "is_correct": true
+      },
+      {
+        "text": "Near misses need to be hidden / निकट-दुर्घटनाएं छिपानी चाहिए",
+        "is_correct": false
+      },
+      {
+        "text": "No injury means the task was safe / चोट न होना मतलब कार्य सुरक्षित था",
+        "is_correct": false
+      },
+      {
+        "text": "Only equipment damage matters / केवल उपकरण क्षति महत्वपूर्ण है",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 94,
+    "question_id": "M-Q094",
+    "module": 10,
+    "topic": "Safe Behaviour and Incident Prevention",
+    "difficulty": "Applied",
+    "question_text": "After stopping work because of serious danger, what should the worker do? | गंभीर खतरे में काम रोकने के बाद कर्मचारी को क्या करना चाहिए?",
+    "options": [
+      {
+        "text": "Restart without telling anyone / बिना बताए फिर शुरू करें",
+        "is_correct": false
+      },
+      {
+        "text": "Report it and resume only when the danger is controlled / रिपोर्ट करें और खतरा नियंत्रित होने पर ही कार्य शुरू करें",
+        "is_correct": true
+      },
+      {
+        "text": "Ask others to ignore the hazard / दूसरों से खतरा अनदेखा करने को कहें",
+        "is_correct": false
+      },
+      {
+        "text": "Remove warning signs / चेतावनी चिन्ह हटा दें",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 95,
+    "question_id": "M-Q095",
+    "module": 10,
+    "topic": "Safe Behaviour and Incident Prevention",
+    "difficulty": "Core",
+    "question_text": "Which is an unsafe condition? | कौन सी unsafe condition है?",
+    "options": [
+      {
+        "text": "Proper lighting / उचित रोशनी",
+        "is_correct": false
+      },
+      {
+        "text": "Clean walkway / साफ रास्ता",
+        "is_correct": false
+      },
+      {
+        "text": "Correct guard / सही गार्ड",
+        "is_correct": false
+      },
+      {
+        "text": "Oil spill on floor / फर्श पर तेल गिरना",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 96,
+    "question_id": "M-Q096",
+    "module": 10,
+    "topic": "Safe Behaviour and Incident Prevention",
+    "difficulty": "Core",
+    "question_text": "Which is an unsafe act? | कौन सा unsafe act है?",
+    "options": [
+      {
+        "text": "Cleaning a running machine by hand / चलती मशीन को हाथ से साफ करना",
+        "is_correct": true
+      },
+      {
+        "text": "Wearing PPE / PPE पहनना",
+        "is_correct": false
+      },
+      {
+        "text": "Reporting hazards / खतरों की रिपोर्ट करना",
+        "is_correct": false
+      },
+      {
+        "text": "Using crossing point / निर्धारित क्रॉसिंग का उपयोग करना",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 97,
+    "question_id": "M-Q097",
+    "module": 10,
+    "topic": "Safe Behaviour and Incident Prevention",
+    "difficulty": "Core",
+    "question_text": "What is the safe action for a near miss? | near miss के लिए safe action क्या है?",
+    "options": [
+      {
+        "text": "Blame others / दूसरों को दोष दें",
+        "is_correct": false
+      },
+      {
+        "text": "Report and learn from it / रिपोर्ट करें और उससे सीखें",
+        "is_correct": true
+      },
+      {
+        "text": "Wait for accident / दुर्घटना होने तक इंतजार करें",
+        "is_correct": false
+      },
+      {
+        "text": "Hide it / उसे छिपाना",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 98,
+    "question_id": "M-Q098",
+    "module": 10,
+    "topic": "Safe Behaviour and Incident Prevention",
+    "difficulty": "Core",
+    "question_text": "Which statement is correct? | कौन सा statement सही है?",
+    "options": [
+      {
+        "text": "Shortcuts are safe / शॉर्टकट सुरक्षित होते हैं",
+        "is_correct": false
+      },
+      {
+        "text": "Reporting is waste of time / रिपोर्ट करना समय की बर्बादी है",
+        "is_correct": false
+      },
+      {
+        "text": "Safety is only safety officer’s job / सुरक्षा केवल सुरक्षा अधिकारी का काम है",
+        "is_correct": false
+      },
+      {
+        "text": "Safety is everyone’s responsibility / सुरक्षा सभी की जिम्मेदारी है",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 99,
+    "question_id": "M-Q099",
+    "module": 10,
+    "topic": "Safe Behaviour and Incident Prevention",
+    "difficulty": "Applied",
+    "question_text": "A worker knowingly cleans a running machine by hand. How should this be classified? | कर्मचारी जानबूझकर चलती मशीन को हाथ से साफ करता है। यह क्या है?",
+    "options": [
+      {
+        "text": "An engineering control / इंजीनियरिंग नियंत्रण",
+        "is_correct": false
+      },
+      {
+        "text": "A safe shortcut / सुरक्षित शॉर्टकट",
+        "is_correct": false
+      },
+      {
+        "text": "An unsafe act / असुरक्षित कार्य",
+        "is_correct": true
+      },
+      {
+        "text": "An approved maintenance step / स्वीकृत रखरखाव चरण",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 100,
+    "question_id": "M-Q100",
+    "module": 10,
+    "topic": "Safe Behaviour and Incident Prevention",
+    "difficulty": "Applied",
+    "question_text": "What should follow a reported mechanical near miss? | रिपोर्ट की गई यांत्रिक निकट-दुर्घटना के बाद क्या होना चाहिए?",
+    "options": [
+      {
+        "text": "Review causes and take preventive action / कारणों की समीक्षा और रोकथाम कार्रवाई",
+        "is_correct": true
+      },
+      {
+        "text": "Hide the report / रिपोर्ट छिपाएं",
+        "is_correct": false
+      },
+      {
+        "text": "Ignore it because no one was hurt / चोट नहीं आई इसलिए अनदेखा करें",
+        "is_correct": false
+      },
+      {
+        "text": "Wait for a serious injury / गंभीर चोट का इंतजार करें",
+        "is_correct": false
+      }
+    ]
+  }
+]

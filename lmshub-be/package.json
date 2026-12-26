@@ -22,6 +22,7 @@
     "seed:chemical-safety": "tsx src/scripts/seed-chemical-safety.ts",
     "seed:hira": "tsx src/scripts/seed-hira.ts",
     "seed:electrical": "tsx src/scripts/seed-electrical.ts",
+    "seed:mechanical-questions": "tsx src/scripts/seed-mechanical-questions.ts",
     "seed:loto": "tsx src/scripts/seed-loto.ts",
     "seed:all-safety": "tsx src/scripts/seed-all-safety.ts",
     "seed:blogs": "tsx src/scripts/seed-blogs.ts",

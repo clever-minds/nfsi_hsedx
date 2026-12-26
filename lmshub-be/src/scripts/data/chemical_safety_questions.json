@@ -1,660 +1,2600 @@
 [
   {
     "q_num": 1,
-    "question_text": "What is the primary objective of chemical safety? | रासायनिक सुरक्षा का मुख्य उद्देश्य क्या है?",
+    "question_id": "C-Q001",
+    "module": 1,
+    "topic": "Safety Awareness and Introduction to Chemical Safety",
+    "difficulty": "Core",
+    "question_text": "What does chemical safety mainly mean? | Chemical safety का मुख्य अर्थ क्या है?",
     "options": [
       {
-        "text": "Prevent harm to people, property and the environment / लोगों, संपत्ति और पर्यावरण को नुकसान से बचाना",
+        "text": "Ignoring labels / लेबल को अनदेखा करना",
+        "is_correct": false
+      },
+      {
+        "text": "Mixing chemicals freely / रसायनों को बिना रोक-टोक मिलाना",
+        "is_correct": false
+      },
+      {
+        "text": "Safe use, storage, handling and disposal of chemicals / रसायनों का सुरक्षित उपयोग, भंडारण, हैंडलिंग और निपटान",
         "is_correct": true
       },
       {
-        "text": "Increase chemical production speed only / केवल उत्पादन की गति बढ़ाना",
-        "is_correct": false
-      },
-      {
-        "text": "Ignore minor chemical hazards / छोटे रासायनिक खतरों को नजरअंदाज करना",
-        "is_correct": false
-      },
-      {
-        "text": "Reduce safety training hours / सुरक्षा प्रशिक्षण का समय कम करना",
+        "text": "Working fast / जल्दी काम करना",
         "is_correct": false
       }
     ]
   },
   {
     "q_num": 2,
-    "question_text": "What does SDS stand for? | SDS का पूरा नाम क्या है?",
+    "question_id": "C-Q002",
+    "module": 1,
+    "topic": "Safety Awareness and Introduction to Chemical Safety",
+    "difficulty": "Core",
+    "question_text": "What should be done with an unlabelled chemical? | Unlabelled chemical के साथ क्या करना चाहिए?",
     "options": [
       {
-        "text": "Safety Data Sheet / सेफ्टी डेटा शीट",
+        "text": "Store in a bottle / बोतल में रख देना",
+        "is_correct": false
+      },
+      {
+        "text": "Smell it / उसे सूँघना",
+        "is_correct": false
+      },
+      {
+        "text": "Mix with water / पानी में मिलाना",
+        "is_correct": false
+      },
+      {
+        "text": "Do not use and report it / उपयोग न करें और रिपोर्ट करें",
         "is_correct": true
-      },
-      {
-        "text": "Safe Daily System / सेफ डेली सिस्टम",
-        "is_correct": false
-      },
-      {
-        "text": "Storage Detail Sheet / स्टोरेज डिटेल शीट",
-        "is_correct": false
-      },
-      {
-        "text": "Site Duty Sheet / साइट ड्यूटी शीट",
-        "is_correct": false
       }
     ]
   },
   {
     "q_num": 3,
-    "question_text": "How many standard sections are contained in a Safety Data Sheet (SDS)? | एक सेफ्टी डेटा शीट (SDS) में कुल कितने मानक खंड होते हैं?",
+    "question_id": "C-Q003",
+    "module": 1,
+    "topic": "Safety Awareness and Introduction to Chemical Safety",
+    "difficulty": "Core",
+    "question_text": "What is the primary objective of chemical safety? | Chemical Safety का मुख्य उद्देश्य क्या है?",
     "options": [
       {
-        "text": "16 Sections / 16 मानक खंड",
+        "text": "Prevent harm to people, property and environment / लोगों, संपत्ति और पर्यावरण को नुकसान से बचाना",
         "is_correct": true
       },
       {
-        "text": "8 Sections / 8 खंड",
+        "text": "Reduce training / प्रशिक्षण कम करना",
         "is_correct": false
       },
       {
-        "text": "4 Sections / 4 खंड",
+        "text": "Ignore hazards / खतरों को अनदेखा करना",
         "is_correct": false
       },
       {
-        "text": "30 Sections / 30 खंड",
+        "text": "Increase production only / केवल उत्पादन बढ़ाना",
         "is_correct": false
       }
     ]
   },
   {
     "q_num": 4,
-    "question_text": "What should be done before using any chemical? | किसी भी रसायन का उपयोग करने से पहले क्या करना अनिवार्य है?",
+    "question_id": "C-Q004",
+    "module": 1,
+    "topic": "Safety Awareness and Introduction to Chemical Safety",
+    "difficulty": "Core",
+    "question_text": "What should workers wear when required? | Required होने पर workers को क्या पहनना चाहिए?",
     "options": [
       {
-        "text": "Read the container label and SDS / कंटेनर का लेबल और SDS ध्यानपूर्वक पढ़ना",
+        "text": "Correct PPE / सही PPE",
         "is_correct": true
       },
       {
-        "text": "Smell the chemical to test its strength / तीखेपन की जांच के लिए रसायन को सूंघना",
+        "text": "Damaged PPE / क्षतिग्रस्त PPE",
         "is_correct": false
       },
       {
-        "text": "Mix it with water immediately / बिना जांचे तुरंत पानी मिला देना",
+        "text": "No PPE / PPE नहीं",
         "is_correct": false
       },
       {
-        "text": "Ignore personal protective equipment (PPE) / सुरक्षा उपकरणों को नजरअंदाज करना",
+        "text": "Casual shoes / साधारण जूते",
         "is_correct": false
       }
     ]
   },
   {
     "q_num": 5,
-    "question_text": "What is the primary safety rule for unlabelled chemicals? | बिना लेबल वाले रसायनों के लिए प्राथमिक सुरक्षा नियम क्या है?",
+    "question_id": "C-Q005",
+    "module": 1,
+    "topic": "Safety Awareness and Introduction to Chemical Safety",
+    "difficulty": "Applied",
+    "question_text": "What should be identified before starting a task involving an unfamiliar chemical? | किसी अपरिचित रसायन से काम शुरू करने से पहले क्या पहचानना चाहिए?",
     "options": [
       {
-        "text": "No label, no use — report immediately / बिना लेबल, कोई उपयोग नहीं — तुरंत रिपोर्ट करें",
+        "text": "Only its colour / केवल उसका रंग",
+        "is_correct": false
+      },
+      {
+        "text": "Its identity and hazards / उसकी पहचान और खतरे",
         "is_correct": true
       },
       {
-        "text": "Use carefully in small quantities / थोड़ी मात्रा में सावधानी से उपयोग करें",
+        "text": "The nearest exit only / केवल निकटतम निकास",
         "is_correct": false
       },
       {
-        "text": "Store it in an empty drinking water bottle / खाली पानी की बोतल में रख दें",
-        "is_correct": false
-      },
-      {
-        "text": "Pour it down the nearest floor drain / पास की नाली में बहा दें",
+        "text": "The fastest method / सबसे तेज तरीका",
         "is_correct": false
       }
     ]
   },
   {
     "q_num": 6,
-    "question_text": "Which of the following is considered a physical chemical hazard? | निम्नलिखित में से कौन सा एक भौतिक रासायनिक खतरा है?",
+    "question_id": "C-Q006",
+    "module": 1,
+    "topic": "Safety Awareness and Introduction to Chemical Safety",
+    "difficulty": "Applied",
+    "question_text": "A cleaning chemical is useful for work. What does this mean about its safety? | सफाई का रसायन उपयोगी है। उसकी सुरक्षा के बारे में क्या सही है?",
     "options": [
       {
-        "text": "Fire or explosion / आग लगना या रासायनिक विस्फोट",
+        "text": "It may still be hazardous if handled incorrectly / गलत तरीके से संभालने पर वह खतरनाक हो सकता है",
         "is_correct": true
       },
       {
-        "text": "Worker attendance record / कर्मचारी उपस्थिति",
+        "text": "It can always be mixed / उसे हमेशा मिलाया जा सकता है",
         "is_correct": false
       },
       {
-        "text": "Workplace background noise / कार्यस्थल का सामान्य शोर",
+        "text": "It is always harmless / वह हमेशा हानिरहित है",
         "is_correct": false
       },
       {
-        "text": "Documentation paperwork / कागजी दस्तावेजी कार्य",
+        "text": "Its label is unnecessary / उसके लेबल की आवश्यकता नहीं",
         "is_correct": false
       }
     ]
   },
   {
     "q_num": 7,
-    "question_text": "Which of the following is considered a chemical health hazard? | निम्नलिखित में से कौन सा रासायनिक स्वास्थ्य खतरा है?",
+    "question_id": "C-Q007",
+    "module": 1,
+    "topic": "Safety Awareness and Introduction to Chemical Safety",
+    "difficulty": "Applied",
+    "question_text": "You notice an unknown liquid leaking from a container. What is the safe action? | किसी कंटेनर से अपरिचित तरल रिस रहा है। सुरक्षित कदम क्या है?",
     "options": [
       {
-        "text": "Skin burn or acute poisoning / त्वचा का जलना या गंभीर विषाक्तता",
+        "text": "Touch it to identify it / पहचानने के लिए छुएं",
+        "is_correct": false
+      },
+      {
+        "text": "Hide the container / कंटेनर छिपा दें",
+        "is_correct": false
+      },
+      {
+        "text": "Smell it closely / पास जाकर सूंघें",
+        "is_correct": false
+      },
+      {
+        "text": "Keep clear and report the leak / दूर रहें और रिसाव की सूचना दें",
         "is_correct": true
-      },
-      {
-        "text": "Clean and dry storage floor / साफ और सूखा फर्श",
-        "is_correct": false
-      },
-      {
-        "text": "Properly legible container label / सही और स्पष्ट लेबल",
-        "is_correct": false
-      },
-      {
-        "text": "Annual training log / वार्षिक प्रशिक्षण लॉग",
-        "is_correct": false
       }
     ]
   },
   {
     "q_num": 8,
-    "question_text": "Through which primary route can chemicals enter the human body at work? | कार्यस्थल पर रसायन मुख्य रूप से किस मार्ग से शरीर में प्रवेश कर सकते हैं?",
+    "question_id": "C-Q008",
+    "module": 1,
+    "topic": "Safety Awareness and Introduction to Chemical Safety",
+    "difficulty": "Applied",
+    "question_text": "What should workers do with chemical containers when not actively using them? | उपयोग न होने पर रसायन के कंटेनरों का क्या करना चाहिए?",
     "options": [
       {
-        "text": "Inhalation (breathing in gases, dust or vapours) / श्वास द्वारा (गैस, वाष्प या धूल सांस में जाना)",
+        "text": "Keep them properly closed / उन्हें ठीक से बंद रखें",
         "is_correct": true
       },
       {
-        "text": "Listening to workplace sounds / कार्यस्थल की आवाजें सुनकर",
+        "text": "Remove the labels / लेबल हटा दें",
         "is_correct": false
       },
       {
-        "text": "Looking at chemical colours / रसायन के रंग को देखकर",
+        "text": "Place them beside food / भोजन के पास रखें",
         "is_correct": false
       },
       {
-        "text": "Reading the chemical brand name / रसायन का नाम पढ़कर",
+        "text": "Leave every lid open / सभी ढक्कन खुले रखें",
         "is_correct": false
       }
     ]
   },
   {
     "q_num": 9,
-    "question_text": "What must workers wear when handling hazardous chemicals? | खतरनाक रसायनों को संभालते समय श्रमिकों को क्या पहनना अनिवार्य है?",
+    "question_id": "C-Q009",
+    "module": 1,
+    "topic": "Safety Awareness and Introduction to Chemical Safety",
+    "difficulty": "Applied",
+    "question_text": "A worker is about to use a new solvent. What should happen first? | कर्मचारी नया सॉल्वेंट उपयोग करने वाला है। पहले क्या करना चाहिए?",
     "options": [
       {
-        "text": "Correct, chemical-resistant PPE as specified by the SDS / SDS में निर्धारित सही रासायनिक प्रतिरोधी सुरक्षा किट (PPE)",
+        "text": "Ignore its vapour / उसकी वाष्प अनदेखी करें",
+        "is_correct": false
+      },
+      {
+        "text": "Try it on bare skin / नंगी त्वचा पर आजमाएं",
+        "is_correct": false
+      },
+      {
+        "text": "Review its label and SDS / उसका लेबल और SDS देखें",
         "is_correct": true
       },
       {
-        "text": "Torn or damaged gloves / फटे या पुराने दस्ताने",
-        "is_correct": false
-      },
-      {
-        "text": "No PPE if working fast / यदि जल्दी में हों तो कोई सुरक्षा उपकरण नहीं",
-        "is_correct": false
-      },
-      {
-        "text": "Casual slippers or sandals / साधारण चप्पल या सैंडल",
+        "text": "Mix it with another solvent / दूसरे सॉल्वेंट से मिलाएं",
         "is_correct": false
       }
     ]
   },
   {
     "q_num": 10,
-    "question_text": "Why should chemicals be properly segregated in storage? | भंडारण में रसायनों का पृथक्करण क्यों आवश्यक है?",
+    "question_id": "C-Q010",
+    "module": 1,
+    "topic": "Safety Awareness and Introduction to Chemical Safety",
+    "difficulty": "Applied",
+    "question_text": "A damaged chemical container is found during a shift. Who should raise the concern? | शिफ्ट में रसायन का क्षतिग्रस्त कंटेनर मिला। सूचना किसे देनी चाहिए?",
     "options": [
       {
-        "text": "To prevent dangerous and violent chemical reactions / खतरनाक व हिंसक रासायनिक प्रतिक्रियाओं को रोकने के लिए",
+        "text": "Nobody until an accident / दुर्घटना होने तक किसी को नहीं",
+        "is_correct": false
+      },
+      {
+        "text": "Only a visiting auditor / केवल बाहरी ऑडिटर को",
+        "is_correct": false
+      },
+      {
+        "text": "Only the next shift / केवल अगली शिफ्ट को",
+        "is_correct": false
+      },
+      {
+        "text": "The person who notices it / उसे देखने वाले व्यक्ति को",
         "is_correct": true
-      },
-      {
-        "text": "To reduce the number of container labels / कंटेनर लेबलों की संख्या घटाने के लिए",
-        "is_correct": false
-      },
-      {
-        "text": "To hide hazardous chemicals from view / खतरनाक रसायनों को नजरों से छिपाने के लिए",
-        "is_correct": false
-      },
-      {
-        "text": "To fill up storage shelves faster / अलमारियों को जल्दी भरने के लिए",
-        "is_correct": false
       }
     ]
   },
   {
     "q_num": 11,
-    "question_text": "Which chemical classes must NEVER be stored together on the same shelf? | किन रासायनिक श्रेणियों को कभी भी एक ही शेल्फ पर एक साथ नहीं रखना चाहिए?",
+    "question_id": "C-Q011",
+    "module": 2,
+    "topic": "Understanding Chemicals and Chemical Hazards",
+    "difficulty": "Core",
+    "question_text": "Chemical risk depends on which two main factors? | Chemical risk मुख्य रूप से किन दो factors पर depend करता है?",
     "options": [
       {
-        "text": "Acids and Alkalis (or Flammables and Oxidisers) / अम्ल और क्षार (या ज्वलनशील और ऑक्सीकारक)",
+        "text": "Time and date / समय और तारीख",
+        "is_correct": false
+      },
+      {
+        "text": "Colour and smell / रंग और गंध",
+        "is_correct": false
+      },
+      {
+        "text": "Hazard and exposure / खतरा और एक्सपोज़र",
         "is_correct": true
       },
       {
-        "text": "Identically labelled water testing bottles / समान लेबल वाली पानी परीक्षण बोतलें",
-        "is_correct": false
-      },
-      {
-        "text": "Clean and empty plastic storage trays / खाली साफ प्लास्टिक ट्रे",
-        "is_correct": false
-      },
-      {
-        "text": "Unopened packages of paper towels / पेपर टॉवल के नए पैकेट",
+        "text": "Price and supplier / कीमत और सप्लायर",
         "is_correct": false
       }
     ]
   },
   {
     "q_num": 12,
-    "question_text": "Where should chemicals NEVER be transferred or stored under any circumstances? | रसायनों को किसी भी परिस्थिति में किसमें स्थानांतरित या संग्रहित नहीं करना चाहिए?",
+    "question_id": "C-Q012",
+    "module": 2,
+    "topic": "Understanding Chemicals and Chemical Hazards",
+    "difficulty": "Core",
+    "question_text": "Which is a route of chemical exposure? | Chemical exposure का route कौन सा है?",
     "options": [
       {
-        "text": "Drinking water, soft drink or food containers / पीने के पानी, कोल्ड ड्रिंक या खाने-पीने के बर्तनों में",
+        "text": "Sound / आवाज़",
+        "is_correct": false
+      },
+      {
+        "text": "Colour / रंग",
+        "is_correct": false
+      },
+      {
+        "text": "Light / रोशनी",
+        "is_correct": false
+      },
+      {
+        "text": "Inhalation / साँस के जरिए शरीर में प्रवेश",
         "is_correct": true
-      },
-      {
-        "text": "Approved dedicated chemical containers / अधिकृत रासायनिक कंटेनरों में",
-        "is_correct": false
-      },
-      {
-        "text": "Properly labelled secondary drums / सही लेबल लगे सेकेंडरी ड्रमों में",
-        "is_correct": false
-      },
-      {
-        "text": "Compatible chemical containers / अनुकूल केमिकल बर्तनों में",
-        "is_correct": false
       }
     ]
   },
   {
     "q_num": 13,
-    "question_text": "When is it permissible to mix two or more chemicals together? | दो या दो से अधिक रसायनों को आपस में मिलाने की अनुमति कब होती है?",
+    "question_id": "C-Q013",
+    "module": 2,
+    "topic": "Understanding Chemicals and Chemical Hazards",
+    "difficulty": "Core",
+    "question_text": "Which is a physical chemical hazard? | Physical chemical hazard कौन सा है?",
     "options": [
       {
-        "text": "Only when permitted by an approved Standard Operating Procedure (SOP) / केवल तभी जब स्वीकृत मानक कार्यप्रणाली (SOP) द्वारा अनुमोदित हो",
+        "text": "Attendance / उपस्थिति",
+        "is_correct": false
+      },
+      {
+        "text": "Paperwork / कागजी काम",
+        "is_correct": false
+      },
+      {
+        "text": "Fire or explosion / आग या विस्फोट",
         "is_correct": true
       },
       {
-        "text": "Whenever their colours look similar / जब भी उनके रंग एक जैसे दिखाई दें",
-        "is_correct": false
-      },
-      {
-        "text": "Whenever their smell is pleasant / जब उनकी गंध अच्छी लगे",
-        "is_correct": false
-      },
-      {
-        "text": "Whenever you are in a hurry to finish work / जब काम जल्दी खत्म करने की हड़बड़ी हो",
+        "text": "Noise only / केवल शोर",
         "is_correct": false
       }
     ]
   },
   {
     "q_num": 14,
-    "question_text": "What is the very first action to take when a chemical spill occurs? | रासायनिक रिसाव होने पर सबसे पहली कार्रवाई क्या होनी चाहिए?",
+    "question_id": "C-Q014",
+    "module": 2,
+    "topic": "Understanding Chemicals and Chemical Hazards",
+    "difficulty": "Core",
+    "question_text": "Which is a health hazard? | Health hazard कौन सा है?",
     "options": [
       {
-        "text": "Stop the task, alert nearby workers, and assess the risk / काम तुरंत रोकें, साथियों को सतर्क करें और खतरे का आकलन करें",
+        "text": "Skin burn or poisoning / त्वचा का जलना या विषाक्तता",
         "is_correct": true
       },
       {
-        "text": "Panic and run away without telling anyone / बिना किसी को बताए घबराकर भाग जाएं",
+        "text": "Training record / प्रशिक्षण रिकॉर्ड",
         "is_correct": false
       },
       {
-        "text": "Touch the spilled liquid with bare hands / गिरे हुए तरल को नंगे हाथों से छूकर देखें",
+        "text": "Clean floor / साफ फर्श",
         "is_correct": false
       },
       {
-        "text": "Ignore it and continue regular work / इसे नजरअंदाज कर अपना सामान्य काम जारी रखें",
+        "text": "Good label / सही लेबल",
         "is_correct": false
       }
     ]
   },
   {
     "q_num": 15,
-    "question_text": "Who is authorised to clean up major or highly hazardous chemical spills? | बड़े या अत्यधिक खतरनाक रासायनिक रिसावों को साफ करने का अधिकार किसे है?",
+    "question_id": "C-Q015",
+    "module": 2,
+    "topic": "Understanding Chemicals and Chemical Hazards",
+    "difficulty": "Applied",
+    "question_text": "Which form of chemical may create an inhalation hazard? | रसायन का कौन सा रूप सांस से शरीर में जा सकता है?",
     "options": [
       {
-        "text": "Trained emergency spill responders with proper equipment / उचित उपकरणों से लैस प्रशिक्षित आपातकालीन स्पिल रिस्पॉन्स टीम",
+        "text": "A printed work schedule / छपा कार्य कार्यक्रम",
+        "is_correct": false
+      },
+      {
+        "text": "A painted floor marking / फर्श का पेंट निशान",
+        "is_correct": false
+      },
+      {
+        "text": "Vapour or mist / वाष्प या मिस्ट",
         "is_correct": true
       },
       {
-        "text": "Any workplace visitor walking nearby / पास से गुजर रहा कोई भी आगंतुक",
-        "is_correct": false
-      },
-      {
-        "text": "Untrained new workers without PPE / बिना PPE वाले नए अप्रशिक्षित श्रमिक",
-        "is_correct": false
-      },
-      {
-        "text": "Office administrative staff / कार्यालय प्रशासनिक कर्मचारी",
+        "text": "A closed empty cabinet / बंद खाली अलमारी",
         "is_correct": false
       }
     ]
   },
   {
     "q_num": 16,
-    "question_text": "What emergency equipment must be used immediately if a chemical splashes into the eyes? | आंखों में रासायनिक छींटे पड़ने पर तुरंत किस आपातकालीन उपकरण का उपयोग करना चाहिए?",
+    "question_id": "C-Q016",
+    "module": 2,
+    "topic": "Understanding Chemicals and Chemical Hazards",
+    "difficulty": "Applied",
+    "question_text": "What type of hazard is illustrated by a flammable solvent? | ज्वलनशील सॉल्वेंट किस प्रकार का खतरा दिखाता है?",
     "options": [
       {
-        "text": "Emergency eyewash station (flush eyes for 15-20 minutes) / आपातकालीन आईवॉश स्टेशन (15-20 मिनट लगातार धोएं)",
+        "text": "Only an ergonomic hazard / केवल एर्गोनॉमिक खतरा",
+        "is_correct": false
+      },
+      {
+        "text": "No chemical hazard / कोई रासायनिक खतरा नहीं",
+        "is_correct": false
+      },
+      {
+        "text": "Physical fire hazard / भौतिक अग्नि खतरा",
         "is_correct": true
       },
       {
-        "text": "CO2 fire extinguisher / अग्निशामक यंत्र",
-        "is_correct": false
-      },
-      {
-        "text": "Mineral oil or grease / खनिज तेल या ग्रीस",
-        "is_correct": false
-      },
-      {
-        "text": "Dry cloth only without water / बिना पानी के केवल सूखा कपड़ा",
+        "text": "Only a noise hazard / केवल शोर का खतरा",
         "is_correct": false
       }
     ]
   },
   {
     "q_num": 17,
-    "question_text": "What should be done immediately if hazardous chemical contacts the skin? | त्वचा पर खतरनाक रसायन गिरने पर तुरंत क्या किया जाना चाहिए?",
+    "question_id": "C-Q017",
+    "module": 2,
+    "topic": "Understanding Chemicals and Chemical Hazards",
+    "difficulty": "Applied",
+    "question_text": "A chemical reaches a stream through a drain. Which hazard category is involved? | नाली से रसायन जलधारा में पहुंचता है। यह कौन सा खतरा है?",
     "options": [
       {
-        "text": "Flush with clean water under safety shower as per SDS (15-20 mins) / SDS अनुसार सेफ्टी शावर के नीचे 15-20 मिनट प्रचुर पानी से धोएं",
+        "text": "Only a trip hazard / केवल ठोकर का खतरा",
+        "is_correct": false
+      },
+      {
+        "text": "Only a lifting hazard / केवल लिफ्टिंग खतरा",
+        "is_correct": false
+      },
+      {
+        "text": "Environmental hazard / पर्यावरणीय खतरा",
         "is_correct": true
       },
       {
-        "text": "Apply another unknown solvent to neutralise it / बेअसर करने के लिए कोई अज्ञात रसायन लगाना",
-        "is_correct": false
-      },
-      {
-        "text": "Ignore it if there is no immediate pain / यदि तुरंत दर्द न हो तो नजरअंदाज कर देना",
-        "is_correct": false
-      },
-      {
-        "text": "Rub vigorously with dry paper / सूखे कागज से जोर-जोर से रगड़ना",
+        "text": "No hazard outside the plant / प्लांट के बाहर कोई खतरा नहीं",
         "is_correct": false
       }
     ]
   },
   {
     "q_num": 18,
-    "question_text": "If a hazardous chemical is accidentally swallowed, what is the crucial first aid instruction? | यदि गलती से खतरनाक रसायन निगल लिया जाए, तो सबसे महत्वपूर्ण प्राथमिक चिकित्सा नियम क्या है?",
+    "question_id": "C-Q018",
+    "module": 2,
+    "topic": "Understanding Chemicals and Chemical Hazards",
+    "difficulty": "Applied",
+    "question_text": "Which is an example of an engineering control for chemical vapour? | रासायनिक वाष्प के लिए इंजीनियरिंग नियंत्रण का उदाहरण क्या है?",
     "options": [
       {
-        "text": "Seek immediate medical help, provide SDS, and do NOT induce vomiting / तुरंत डॉक्टर बुलाएं, SDS दें और उल्टी करवाने की कोशिश न करें",
+        "text": "A warning poster alone / केवल चेतावनी पोस्टर",
+        "is_correct": false
+      },
+      {
+        "text": "Working faster / तेजी से काम करना",
+        "is_correct": false
+      },
+      {
+        "text": "Effective local ventilation / प्रभावी स्थानीय वेंटिलेशन",
         "is_correct": true
       },
       {
-        "text": "Always force the victim to vomit immediately / पीड़ित को तुरंत जबरन उल्टी करवाएं",
-        "is_correct": false
-      },
-      {
-        "text": "Give the victim alcohol or vinegar / पीड़ित को शराब या सिरका पिलाएं",
-        "is_correct": false
-      },
-      {
-        "text": "Hide the incident and tell no one / घटना को छिपाएं और किसी को न बताएं",
+        "text": "Removing the label / लेबल हटाना",
         "is_correct": false
       }
     ]
   },
   {
     "q_num": 19,
-    "question_text": "How should hazardous chemical waste be stored while awaiting disposal? | निपटान की प्रतीक्षा में खतरनाक रासायनिक अपशिष्ट को किसमें संग्रहित करना चाहिए?",
+    "question_id": "C-Q019",
+    "module": 2,
+    "topic": "Understanding Chemicals and Chemical Hazards",
+    "difficulty": "Applied",
+    "question_text": "Which approach can reduce a chemical hazard before relying on PPE? | PPE पर निर्भर होने से पहले रासायनिक खतरा कैसे घटाया जा सकता है?",
     "options": [
       {
-        "text": "In approved, closed, compatible containers with hazardous waste labels / लेबल लगे स्वीकृत, सीलबंद और अनुकूल अपशिष्ट ड्रमों में",
+        "text": "Use a safer substitute where feasible / संभव हो तो अधिक सुरक्षित विकल्प अपनाएं",
         "is_correct": true
       },
       {
-        "text": "In open plastic buckets on the walkway / रास्ते में रखी खुली बाल्टियों में",
+        "text": "Increase exposure time / संपर्क का समय बढ़ाएं",
         "is_correct": false
       },
       {
-        "text": "In empty beverage cans / खाली पेय पदार्थों के कैन में",
+        "text": "Use a damaged glove / क्षतिग्रस्त दस्ताना पहनें",
         "is_correct": false
       },
       {
-        "text": "Directly on the open floor without containers / बिना बर्तन के खुले फर्श पर",
+        "text": "Ignore the SDS / SDS अनदेखा करें",
         "is_correct": false
       }
     ]
   },
   {
     "q_num": 20,
-    "question_text": "Where should chemical waste NEVER be disposed of under any circumstances? | रासायनिक अपशिष्ट को कभी भी कहाँ नहीं बहाया जाना चाहिए?",
+    "question_id": "C-Q020",
+    "module": 2,
+    "topic": "Understanding Chemicals and Chemical Hazards",
+    "difficulty": "Applied",
+    "question_text": "What may happen when both a chemical's hazard and exposure increase? | रसायन का खतरा और संपर्क दोनों बढ़ें तो क्या हो सकता है?",
     "options": [
       {
-        "text": "Sinks, stormwater drains, or open soil / सिंक, बरसाती नालियों, सीवर या खुली जमीन में",
+        "text": "Ventilation becomes harmful / वेंटिलेशन हानिकारक हो जाता है",
+        "is_correct": false
+      },
+      {
+        "text": "The level of risk can increase / जोखिम का स्तर बढ़ सकता है",
         "is_correct": true
       },
       {
-        "text": "Approved hazardous waste collection drums / स्वीकृत खतरनाक अपशिष्ट संग्रह ड्रमों में",
+        "text": "A label is no longer needed / लेबल की आवश्यकता नहीं रहती",
         "is_correct": false
       },
       {
-        "text": "Licensed hazardous waste treatment facilities / अधिकृत खतरनाक अपशिष्ट शोधन केंद्रों में",
-        "is_correct": false
-      },
-      {
-        "text": "Secondary containment sump units / सेकेंडरी रोकथाम सम्प इकाइयों में",
+        "text": "Risk always becomes zero / जोखिम हमेशा शून्य हो जाता है",
         "is_correct": false
       }
     ]
   },
   {
     "q_num": 21,
-    "question_text": "What is the topmost, most effective step in the Waste Management Hierarchy? | अपशिष्ट प्रबंधन पदानुक्रम में सर्वोच्च और सबसे प्रभावी स्तर कौन सा है?",
+    "question_id": "C-Q021",
+    "module": 3,
+    "topic": "Routes of Chemical Exposure and Health Effects",
+    "difficulty": "Core",
+    "question_text": "Which is NOT a common exposure route? | कौन सा common exposure route नहीं है?",
     "options": [
       {
-        "text": "Reduction and prevention at source / स्रोत पर ही अपशिष्ट का निवारण और कमी करना",
+        "text": "Inhalation / साँस के जरिए शरीर में प्रवेश",
+        "is_correct": false
+      },
+      {
+        "text": "Eye contact / आँखों से संपर्क",
+        "is_correct": false
+      },
+      {
+        "text": "Skin contact / त्वचा से संपर्क",
+        "is_correct": false
+      },
+      {
+        "text": "Sound / आवाज़",
         "is_correct": true
-      },
-      {
-        "text": "Open burning of waste on site / कार्यस्थल पर खुले में आग लगाना",
-        "is_correct": false
-      },
-      {
-        "text": "Burial in an unlined landfill / खुली जमीन में कचरा गाड़ना",
-        "is_correct": false
-      },
-      {
-        "text": "Disposing into local waterways / स्थानीय जलस्रोतों में बहाना",
-        "is_correct": false
       }
     ]
   },
   {
     "q_num": 22,
-    "question_text": "Who is responsible for environmental protection and spill prevention at the facility? | कार्यस्थल पर पर्यावरण संरक्षण और रिसाव की रोकथाम किसकी जिम्मेदारी है?",
+    "question_id": "C-Q022",
+    "module": 3,
+    "topic": "Routes of Chemical Exposure and Health Effects",
+    "difficulty": "Core",
+    "question_text": "What should workers do after chemical handling? | Chemical handling के बाद workers को क्या करना चाहिए?",
     "options": [
       {
-        "text": "Everyone working at the workplace / कार्यस्थल पर काम करने वाले प्रत्येक व्यक्ति की",
+        "text": "Wash hands / हाथ धोना",
         "is_correct": true
       },
       {
-        "text": "Only the designated environmental officer / केवल पर्यावरण अधिकारी की",
+        "text": "Smell gloves / दस्ताने सूँघना",
         "is_correct": false
       },
       {
-        "text": "Only external regulatory visitors / केवल बाहरी सरकारी निरीक्षकों की",
+        "text": "Eat without washing / हाथ धोए बिना खाना खाना",
         "is_correct": false
       },
       {
-        "text": "Nobody — pollution is completely unavoidable / किसी की नहीं — प्रदूषण रोका नहीं जा सकता",
+        "text": "Ignore symptoms / लक्षणों को अनदेखा करना",
         "is_correct": false
       }
     ]
   },
   {
     "q_num": 23,
-    "question_text": "What do routine chemical safety inspections help identify proactively? | नियमित रासायनिक सुरक्षा निरीक्षण क्या पहचानने में मदद करते हैं?",
+    "question_id": "C-Q023",
+    "module": 3,
+    "topic": "Routes of Chemical Exposure and Health Effects",
+    "difficulty": "Core",
+    "question_text": "Which route can chemicals enter the body? | Chemical body में किस route से enter कर सकते हैं?",
     "options": [
       {
-        "text": "Hazards, leaks, damaged containers, and unsafe practices / खतरों, रिसावों, क्षतिग्रस्त कंटेनरों और असुरक्षित तौर-तरीकों की",
+        "text": "Name / नाम",
+        "is_correct": false
+      },
+      {
+        "text": "Inhalation / साँस के जरिए शरीर में प्रवेश",
         "is_correct": true
       },
       {
-        "text": "Canteen daily lunch menu / कैंटीन के भोजन के मेनू की",
+        "text": "Colour / रंग",
         "is_correct": false
       },
       {
-        "text": "Worker holiday schedules / श्रमिकों की छुट्टियों के कार्यक्रम की",
-        "is_correct": false
-      },
-      {
-        "text": "Company financial quarterly profit / कंपनी के तिमाही वित्तीय मुनाफे की",
+        "text": "Sound / आवाज़",
         "is_correct": false
       }
     ]
   },
   {
     "q_num": 24,
-    "question_text": "What does a formal chemical safety audit evaluate? | एक औपचारिक रासायनिक सुरक्षा ऑडिट किसका मूल्यांकन करता है?",
+    "question_id": "C-Q024",
+    "module": 3,
+    "topic": "Routes of Chemical Exposure and Health Effects",
+    "difficulty": "Applied",
+    "question_text": "Breathing chemical fumes represents which exposure route? | रासायनिक धुएं को सांस से लेना किस संपर्क मार्ग का उदाहरण है?",
     "options": [
       {
-        "text": "Effectiveness and compliance of the complete safety management system / संपूर्ण सुरक्षा प्रबंधन प्रणाली की प्रभावशीलता और कानूनी अनुपालन का",
+        "text": "Inhalation / श्वसन द्वारा संपर्क",
         "is_correct": true
       },
       {
-        "text": "Only whether a single drum has a clean label / केवल यह कि किसी एक ड्रम पर साफ लेबल है या नहीं",
+        "text": "Skin contact only / केवल त्वचा संपर्क",
         "is_correct": false
       },
       {
-        "text": "Individual worker monthly salary / व्यक्तिगत कर्मचारी के मासिक वेतन का",
+        "text": "Injection / इंजेक्शन द्वारा संपर्क",
         "is_correct": false
       },
       {
-        "text": "The brand of office furniture / कार्यालय के फर्नीचर के ब्रांड का",
+        "text": "Ingestion / निगलना",
         "is_correct": false
       }
     ]
   },
   {
     "q_num": 25,
-    "question_text": "What is a 'near miss' in chemical safety management? | रासायनिक सुरक्षा में 'नियर मिस' (संभावित दुर्घटना) का क्या अर्थ है?",
+    "question_id": "C-Q025",
+    "module": 3,
+    "topic": "Routes of Chemical Exposure and Health Effects",
+    "difficulty": "Applied",
+    "question_text": "A splash lands on a worker's uncovered arm. Which exposure route applies? | कर्मचारी की खुली बांह पर छींटा पड़ा। यह कौन सा संपर्क मार्ग है?",
     "options": [
       {
-        "text": "An unplanned event that could have caused harm, but did not / ऐसी घटना जिससे नुकसान हो सकता था, लेकिन बाल-बाल बच गए",
+        "text": "Hearing / सुनना",
+        "is_correct": false
+      },
+      {
+        "text": "Skin contact / त्वचा संपर्क",
         "is_correct": true
       },
       {
-        "text": "A standard daily toolbox meeting / दैनिक टूलबॉक्स बैठक",
+        "text": "Vibration / कंपन",
         "is_correct": false
       },
       {
-        "text": "A scheduled safety training session / निर्धारित सुरक्षा प्रशिक्षण सत्र",
-        "is_correct": false
-      },
-      {
-        "text": "A clean chemical storage rack / साफ-सुथरा भंडारण रैक",
+        "text": "Radiation only / केवल विकिरण",
         "is_correct": false
       }
     ]
   },
   {
     "q_num": 26,
-    "question_text": "What should a corrective and preventive action (CAPA) primarily eliminate? | सुधारात्मक और निवारक कार्रवाई (CAPA) को मुख्य रूप से किसे समाप्त करना चाहिए?",
+    "question_id": "C-Q026",
+    "module": 3,
+    "topic": "Routes of Chemical Exposure and Health Effects",
+    "difficulty": "Applied",
+    "question_text": "Why must food and drinks be kept out of chemical handling areas? | रसायन हैंडलिंग क्षेत्र में भोजन और पेय क्यों नहीं रखने चाहिए?",
     "options": [
       {
-        "text": "The fundamental root cause of the incident / घटना या खतरे के मूल कारण को",
+        "text": "To increase chemical use / रसायन उपयोग बढ़ाने के लिए",
+        "is_correct": false
+      },
+      {
+        "text": "To reduce equipment noise / उपकरण का शोर घटाने के लिए",
+        "is_correct": false
+      },
+      {
+        "text": "To improve paint colour / पेंट का रंग बेहतर करने के लिए",
+        "is_correct": false
+      },
+      {
+        "text": "To prevent accidental ingestion of contamination / संदूषण गलती से निगलने से बचाने के लिए",
         "is_correct": true
-      },
-      {
-        "text": "Physical evidence of the accident / दुर्घटना के भौतिक सबूतों को",
-        "is_correct": false
-      },
-      {
-        "text": "Container hazard warning labels / चेतावनी लेबलों को",
-        "is_correct": false
-      },
-      {
-        "text": "Personal protective equipment stocks / सुरक्षा उपकरणों के स्टॉक को",
-        "is_correct": false
       }
     ]
   },
   {
     "q_num": 27,
-    "question_text": "What is the true objective of conducting an incident investigation? | किसी दुर्घटना या रिसाव की निष्पक्ष जांच का सच्चा उद्देश्य क्या है?",
+    "question_id": "C-Q027",
+    "module": 3,
+    "topic": "Routes of Chemical Exposure and Health Effects",
+    "difficulty": "Applied",
+    "question_text": "Which may be a long-term effect of certain chemical exposures? | कुछ रसायनों के संपर्क का दीर्घकालीन प्रभाव क्या हो सकता है?",
     "options": [
       {
-        "text": "To identify root causes, learn lessons, and prevent recurrence / मूल कारणों की पहचान कर सीख लेना और भविष्य में पुनरावृत्ति रोकना",
+        "text": "Better eyesight / बेहतर दृष्टि",
+        "is_correct": false
+      },
+      {
+        "text": "Guaranteed immunity / निश्चित रोग-प्रतिरोधकता",
+        "is_correct": false
+      },
+      {
+        "text": "Immediate tool breakage only / केवल औजार का तुरंत टूटना",
+        "is_correct": false
+      },
+      {
+        "text": "Occupational asthma or dermatitis / व्यावसायिक अस्थमा या डर्मेटाइटिस",
         "is_correct": true
-      },
-      {
-        "text": "To find someone to blame and punish / किसी व्यक्ति पर दोष मढ़ना और सजा देना",
-        "is_correct": false
-      },
-      {
-        "text": "To conceal hazardous findings from authorities / अधिकारियों से खतरों को छिपाना",
-        "is_correct": false
-      },
-      {
-        "text": "To increase insurance premiums / बीमा प्रीमियम बढ़ाना",
-        "is_correct": false
       }
     ]
   },
   {
     "q_num": 28,
-    "question_text": "What does the continuous improvement cycle 'PDCA' stand for? | सतत सुधार प्रणाली में PDCA चक्र का क्या अर्थ है?",
+    "question_id": "C-Q028",
+    "module": 3,
+    "topic": "Routes of Chemical Exposure and Health Effects",
+    "difficulty": "Applied",
+    "question_text": "Why should a worker report exposure even if there is no immediate pain? | तुरंत दर्द न होने पर भी कर्मचारी को संपर्क की सूचना क्यों देनी चाहिए?",
     "options": [
       {
-        "text": "Plan - Do - Check - Act / प्लान - डू - चेक - एक्ट (योजना बनाएं, करें, जांचें, सुधारें)",
+        "text": "Exposure disappears if ignored / अनदेखा करने से संपर्क मिट जाता है",
+        "is_correct": false
+      },
+      {
+        "text": "Some effects may be delayed / कुछ प्रभाव देर से दिख सकते हैं",
         "is_correct": true
       },
       {
-        "text": "Push - Drive - Cut - Act / Push - Drive - Cut - Act",
+        "text": "Reporting is only for fires / रिपोर्ट केवल आग के लिए होती है",
         "is_correct": false
       },
       {
-        "text": "Plan - Delay - Cancel - Approve / Plan - Delay - Cancel - Approve",
-        "is_correct": false
-      },
-      {
-        "text": "PPE - Dust - Control - Audit / PPE - Dust - Control - Audit",
+        "text": "All chemicals are harmless without pain / दर्द न हो तो सभी रसायन सुरक्षित हैं",
         "is_correct": false
       }
     ]
   },
   {
     "q_num": 29,
-    "question_text": "What characterizes a truly strong workplace chemical safety culture? | कार्यस्थल पर एक सच्ची और मजबूत रासायनिक सुरक्षा संस्कृति की क्या पहचान है?",
+    "question_id": "C-Q029",
+    "module": 3,
+    "topic": "Routes of Chemical Exposure and Health Effects",
+    "difficulty": "Applied",
+    "question_text": "What is a safe hygiene step after chemical handling? | रसायन हैंडलिंग के बाद स्वच्छता का सुरक्षित कदम क्या है?",
     "options": [
       {
-        "text": "Everyone follows procedures, speaks up, and reports hazards freely / जहां सभी नियमों का पालन करते हैं और खतरों की बेझिझक सूचना देते हैं",
+        "text": "Eat with contaminated gloves / दूषित दस्ताने पहनकर खाएं",
+        "is_correct": false
+      },
+      {
+        "text": "Wipe hands on work clothing / कार्य-वस्त्र पर हाथ पोंछें",
+        "is_correct": false
+      },
+      {
+        "text": "Wash hands before eating or drinking / खाने-पीने से पहले हाथ धोएं",
         "is_correct": true
       },
       {
-        "text": "Chemical hazards are hidden to protect production targets / जहां उत्पादन के लिए खतरों को छिपाया जाता है",
-        "is_correct": false
-      },
-      {
-        "text": "PPE requirements are routinely bypassed / जहां PPE की अनदेखी करना सामान्य माना जाता है",
-        "is_correct": false
-      },
-      {
-        "text": "Workers receive no chemical safety training / जहां कर्मचारियों को कोई सुरक्षा प्रशिक्षण नहीं दिया जाता",
+        "text": "Keep residue on skin / त्वचा पर अवशेष रहने दें",
         "is_correct": false
       }
     ]
   },
   {
     "q_num": 30,
-    "question_text": "What is the overarching final safety message of this course? | इस केमिकल सेफ्टी अवेयरनेस कोर्स का सर्वोच्च अंतिम सुरक्षा संदेश क्या है?",
+    "question_id": "C-Q030",
+    "module": 3,
+    "topic": "Routes of Chemical Exposure and Health Effects",
+    "difficulty": "Applied",
+    "question_text": "What should be done with contaminated PPE after chemical work? | रासायनिक काम के बाद दूषित PPE का क्या करना चाहिए?",
     "options": [
       {
-        "text": "Stay safe, work safely, and return home safely to your family every day / सुरक्षित रहें, सुरक्षित काम करें और हर शाम सकुशल अपने परिवार के पास लौटें",
+        "text": "Share it without cleaning / बिना साफ किए साझा करें",
+        "is_correct": false
+      },
+      {
+        "text": "Remove and handle it by the approved method / स्वीकृत विधि से उतारें और संभालें",
         "is_correct": true
       },
       {
-        "text": "Rush tasks and take shortcuts whenever possible / काम में जल्दबाजी करें और जहां संभव हो शॉर्टकट अपनाएं",
+        "text": "Take it home unwrapped / बिना पैक किए घर ले जाएं",
         "is_correct": false
       },
       {
-        "text": "Ignore container labels when time is limited / समय कम होने पर लेबलों को नजरअंदाज करें",
+        "text": "Wear it in the lunchroom / भोजन कक्ष में पहनें",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 31,
+    "question_id": "C-Q031",
+    "module": 4,
+    "topic": "Chemical Classification, Labels and Safety Data Sheets",
+    "difficulty": "Core",
+    "question_text": "How many standard sections are in an SDS? | SDS में कितने standard sections होते हैं?",
+    "options": [
+      {
+        "text": "5 / 5",
         "is_correct": false
       },
       {
-        "text": "Bypass standard operating procedures for convenience / सुविधा के लिए सुरक्षा प्रक्रियाओं को छोड़ दें",
+        "text": "16 / 16",
+        "is_correct": true
+      },
+      {
+        "text": "10 / 10",
+        "is_correct": false
+      },
+      {
+        "text": "30 / 30",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 32,
+    "question_id": "C-Q032",
+    "module": 4,
+    "topic": "Chemical Classification, Labels and Safety Data Sheets",
+    "difficulty": "Core",
+    "question_text": "What is the rule for an unlabelled chemical? | Unlabelled chemical के लिए rule क्या है?",
+    "options": [
+      {
+        "text": "Mix it / उसे मिला देना",
+        "is_correct": false
+      },
+      {
+        "text": "Smell it / उसे सूँघना",
+        "is_correct": false
+      },
+      {
+        "text": "No label, no use / लेबल नहीं, तो उपयोग नहीं",
+        "is_correct": true
+      },
+      {
+        "text": "Use quickly / जल्दी उपयोग करना",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 33,
+    "question_id": "C-Q033",
+    "module": 4,
+    "topic": "Chemical Classification, Labels and Safety Data Sheets",
+    "difficulty": "Core",
+    "question_text": "What does SDS stand for? | SDS का अर्थ क्या है?",
+    "options": [
+      {
+        "text": "Safety Data Sheet / सुरक्षा डेटा शीट (Safety Data Sheet)",
+        "is_correct": true
+      },
+      {
+        "text": "Storage Detail Sheet / भंडारण विवरण शीट",
+        "is_correct": false
+      },
+      {
+        "text": "Site Duty Sheet / साइट ड्यूटी शीट",
+        "is_correct": false
+      },
+      {
+        "text": "Safe Daily System / सुरक्षित दैनिक प्रणाली",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 34,
+    "question_id": "C-Q034",
+    "module": 4,
+    "topic": "Chemical Classification, Labels and Safety Data Sheets",
+    "difficulty": "Applied",
+    "question_text": "Where can emergency spill-response guidance for a chemical be found? | किसी रसायन के स्पिल की आपात प्रतिक्रिया संबंधी जानकारी कहां मिलती है?",
+    "options": [
+      {
+        "text": "In its Safety Data Sheet / उसकी सुरक्षा डेटा शीट (SDS) में",
+        "is_correct": true
+      },
+      {
+        "text": "On an attendance register / उपस्थिति रजिस्टर में",
+        "is_correct": false
+      },
+      {
+        "text": "Only on the purchase invoice / केवल खरीद बिल पर",
+        "is_correct": false
+      },
+      {
+        "text": "On a machine speed plate / मशीन की गति प्लेट पर",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 35,
+    "question_id": "C-Q035",
+    "module": 4,
+    "topic": "Chemical Classification, Labels and Safety Data Sheets",
+    "difficulty": "Core",
+    "question_text": "What should be done before using a chemical? | Chemical use करने से पहले क्या करना चाहिए?",
+    "options": [
+      {
+        "text": "Mix with water / पानी में मिलाना",
+        "is_correct": false
+      },
+      {
+        "text": "Ignore PPE / PPE को अनदेखा करना",
+        "is_correct": false
+      },
+      {
+        "text": "Read label and SDS / लेबल और SDS पढ़ना",
+        "is_correct": true
+      },
+      {
+        "text": "Smell chemical / रसायन को सूँघना",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 36,
+    "question_id": "C-Q036",
+    "module": 4,
+    "topic": "Chemical Classification, Labels and Safety Data Sheets",
+    "difficulty": "Applied",
+    "question_text": "Which label element identifies the chemical product? | रासायनिक उत्पाद की पहचान लेबल के किस तत्व से होती है?",
+    "options": [
+      {
+        "text": "Random colour code only / केवल कोई रंग कोड",
+        "is_correct": false
+      },
+      {
+        "text": "Worker attendance number / कर्मचारी उपस्थिति संख्या",
+        "is_correct": false
+      },
+      {
+        "text": "Product identifier / उत्पाद पहचान विवरण",
+        "is_correct": true
+      },
+      {
+        "text": "Shift meal schedule / शिफ्ट भोजन कार्यक्रम",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 37,
+    "question_id": "C-Q037",
+    "module": 4,
+    "topic": "Chemical Classification, Labels and Safety Data Sheets",
+    "difficulty": "Applied",
+    "question_text": "What helps workers quickly recognise chemical hazards on a container? | कंटेनर पर रासायनिक खतरे जल्दी पहचानने में क्या मदद करता है?",
+    "options": [
+      {
+        "text": "The purchase date alone / केवल खरीद की तारीख",
+        "is_correct": false
+      },
+      {
+        "text": "GHS pictograms and hazard information / GHS पिक्टोग्राम और खतरे की जानकारी",
+        "is_correct": true
+      },
+      {
+        "text": "Container colour alone / केवल कंटेनर का रंग",
+        "is_correct": false
+      },
+      {
+        "text": "A random handwritten nickname / कोई भी हाथ से लिखा उपनाम",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 38,
+    "question_id": "C-Q038",
+    "module": 4,
+    "topic": "Chemical Classification, Labels and Safety Data Sheets",
+    "difficulty": "Applied",
+    "question_text": "What is the role of a signal word on a chemical label? | रासायनिक लेबल पर संकेत शब्द का उद्देश्य क्या है?",
+    "options": [
+      {
+        "text": "Approve mixing automatically / मिलाने की स्वतः अनुमति देना",
+        "is_correct": false
+      },
+      {
+        "text": "Communicate the relative severity of a hazard / खतरे की सापेक्ष गंभीरता बताना",
+        "is_correct": true
+      },
+      {
+        "text": "Show the worker's name / कर्मचारी का नाम दिखाना",
+        "is_correct": false
+      },
+      {
+        "text": "Replace every precaution / सभी सावधानियां हटाना",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 39,
+    "question_id": "C-Q039",
+    "module": 4,
+    "topic": "Chemical Classification, Labels and Safety Data Sheets",
+    "difficulty": "Applied",
+    "question_text": "Where should a worker check recommended first aid for a particular chemical? | किसी विशेष रसायन की प्राथमिक सहायता कहां देखें?",
+    "options": [
+      {
+        "text": "A general attendance sheet / सामान्य उपस्थिति पत्रक से",
+        "is_correct": false
+      },
+      {
+        "text": "A blank container / खाली कंटेनर से",
+        "is_correct": false
+      },
+      {
+        "text": "A coworker's guess / सहकर्मी के अनुमान से",
+        "is_correct": false
+      },
+      {
+        "text": "The chemical's SDS / उस रसायन की SDS में",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 40,
+    "question_id": "C-Q040",
+    "module": 4,
+    "topic": "Chemical Classification, Labels and Safety Data Sheets",
+    "difficulty": "Applied",
+    "question_text": "A label is unreadable after a spill. What should happen before further use? | स्पिल के बाद लेबल पढ़ा नहीं जा रहा। आगे उपयोग से पहले क्या करें?",
+    "options": [
+      {
+        "text": "Stop use and arrange correct identification / उपयोग रोकें और सही पहचान सुनिश्चित करें",
+        "is_correct": true
+      },
+      {
+        "text": "Use it without checking / बिना जांचे उपयोग करें",
+        "is_correct": false
+      },
+      {
+        "text": "Write any name on it / कोई भी नाम लिख दें",
+        "is_correct": false
+      },
+      {
+        "text": "Guess from its smell / गंध से अनुमान लगाएं",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 41,
+    "question_id": "C-Q041",
+    "module": 5,
+    "topic": "Chemical Storage and Segregation",
+    "difficulty": "Core",
+    "question_text": "Why should incompatible chemicals be segregated? | Incompatible chemicals को segregate क्यों करना चाहिए?",
+    "options": [
+      {
+        "text": "To reduce storage / भंडारण कम करने के लिए",
+        "is_correct": false
+      },
+      {
+        "text": "To prevent dangerous reactions / खतरनाक प्रतिक्रियाओं को रोकने के लिए",
+        "is_correct": true
+      },
+      {
+        "text": "To increase smell / गंध बढ़ाने के लिए",
+        "is_correct": false
+      },
+      {
+        "text": "To save labels / लेबल बचाने के लिए",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 42,
+    "question_id": "C-Q042",
+    "module": 5,
+    "topic": "Chemical Storage and Segregation",
+    "difficulty": "Core",
+    "question_text": "What should remain accessible in storage areas? | Storage areas में क्या accessible रहना चाहिए?",
+    "options": [
+      {
+        "text": "Waste only / केवल अपशिष्ट",
+        "is_correct": false
+      },
+      {
+        "text": "Personal bags / निजी बैग",
+        "is_correct": false
+      },
+      {
+        "text": "Food / भोजन",
+        "is_correct": false
+      },
+      {
+        "text": "Emergency equipment / आपातकालीन उपकरण",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 43,
+    "question_id": "C-Q043",
+    "module": 5,
+    "topic": "Chemical Storage and Segregation",
+    "difficulty": "Applied",
+    "question_text": "A storage inspection finds a leaking drum. What should happen? | भंडारण निरीक्षण में ड्रम से रिसाव मिला। क्या करें?",
+    "options": [
+      {
+        "text": "Hide the inspection record / निरीक्षण रिकॉर्ड छिपाएं",
+        "is_correct": false
+      },
+      {
+        "text": "Ignore the damage until the drum is empty / ड्रम खाली होने तक नुकसान अनदेखा करें",
+        "is_correct": false
+      },
+      {
+        "text": "Move the leak toward a drain / रिसाव को नाली की ओर मोड़ें",
+        "is_correct": false
+      },
+      {
+        "text": "Report and arrange safe control of the leak / रिपोर्ट करें और रिसाव का सुरक्षित नियंत्रण कराएं",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 44,
+    "question_id": "C-Q044",
+    "module": 5,
+    "topic": "Chemical Storage and Segregation",
+    "difficulty": "Core",
+    "question_text": "Which chemicals should not be stored together? | कौन से chemicals साथ store नहीं करने चाहिए?",
+    "options": [
+      {
+        "text": "Water bottles / पानी की बोतलें",
+        "is_correct": false
+      },
+      {
+        "text": "Acids and alkalis / अम्ल और क्षार",
+        "is_correct": true
+      },
+      {
+        "text": "Empty clean trays / खाली साफ ट्रे",
+        "is_correct": false
+      },
+      {
+        "text": "Same labelled containers / एक जैसे लेबल वाले कंटेनर",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 45,
+    "question_id": "C-Q045",
+    "module": 5,
+    "topic": "Chemical Storage and Segregation",
+    "difficulty": "Applied",
+    "question_text": "Why should chemical storage areas be adequately ventilated where required? | जहां आवश्यक हो, रसायन भंडारण क्षेत्र में उचित वेंटिलेशन क्यों जरूरी है?",
+    "options": [
+      {
+        "text": "To remove all labels / सारे लेबल हटाने के लिए",
+        "is_correct": false
+      },
+      {
+        "text": "To replace all emergency equipment / सभी आपात उपकरण हटाने के लिए",
+        "is_correct": false
+      },
+      {
+        "text": "To limit build-up of hazardous vapours / खतरनाक वाष्प के जमाव को कम करने के लिए",
+        "is_correct": true
+      },
+      {
+        "text": "To speed up mixing / मिश्रण तेज करने के लिए",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 46,
+    "question_id": "C-Q046",
+    "module": 5,
+    "topic": "Chemical Storage and Segregation",
+    "difficulty": "Applied",
+    "question_text": "Where should flammable materials be kept relative to ignition sources? | ज्वलनशील पदार्थों को प्रज्वलन स्रोतों से कैसे रखना चाहिए?",
+    "options": [
+      {
+        "text": "Under sparking work / चिंगारी वाले काम के नीचे",
+        "is_correct": false
+      },
+      {
+        "text": "Away from ignition sources as required / आवश्यकतानुसार प्रज्वलन स्रोतों से दूर",
+        "is_correct": true
+      },
+      {
+        "text": "Beside open flames / खुली आग के पास",
+        "is_correct": false
+      },
+      {
+        "text": "Against hot equipment / गर्म उपकरण से सटाकर",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 47,
+    "question_id": "C-Q047",
+    "module": 5,
+    "topic": "Chemical Storage and Segregation",
+    "difficulty": "Applied",
+    "question_text": "Why must bleach and acids be kept segregated? | ब्लीच और अम्ल अलग-अलग क्यों रखने चाहिए?",
+    "options": [
+      {
+        "text": "They always neutralise safely / वे हमेशा सुरक्षित रूप से निष्प्रभावी होते हैं",
+        "is_correct": false
+      },
+      {
+        "text": "They have no compatibility issue / उनमें अनुकूलता की समस्या नहीं",
+        "is_correct": false
+      },
+      {
+        "text": "Their labels are identical / उनके लेबल समान हैं",
+        "is_correct": false
+      },
+      {
+        "text": "Mixing can cause a dangerous reaction / मिलने पर खतरनाक प्रतिक्रिया हो सकती है",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 48,
+    "question_id": "C-Q048",
+    "module": 5,
+    "topic": "Chemical Storage and Segregation",
+    "difficulty": "Applied",
+    "question_text": "What should guide chemical storage compatibility decisions? | रसायन भंडारण की अनुकूलता तय करने में क्या मार्गदर्शन लेना चाहिए?",
+    "options": [
+      {
+        "text": "SDS and approved compatibility guidance / SDS और स्वीकृत अनुकूलता मार्गदर्शन",
+        "is_correct": true
+      },
+      {
+        "text": "Container size alone / केवल कंटेनर का आकार",
+        "is_correct": false
+      },
+      {
+        "text": "The oldest worker's guess / वरिष्ठ कर्मचारी का अनुमान",
+        "is_correct": false
+      },
+      {
+        "text": "Alphabetical order only / केवल वर्णानुक्रम",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 49,
+    "question_id": "C-Q049",
+    "module": 5,
+    "topic": "Chemical Storage and Segregation",
+    "difficulty": "Applied",
+    "question_text": "What is a key condition of a stored chemical container? | भंडारित रसायन के कंटेनर की मुख्य स्थिति क्या होनी चाहिए?",
+    "options": [
+      {
+        "text": "Open and unmarked / खुला और बिना पहचान",
+        "is_correct": false
+      },
+      {
+        "text": "Correctly labelled, suitable and closed / सही लेबल वाला, उपयुक्त और बंद",
+        "is_correct": true
+      },
+      {
+        "text": "Damaged but hidden / क्षतिग्रस्त पर छिपा हुआ",
+        "is_correct": false
+      },
+      {
+        "text": "Stored with lunch boxes / लंच बॉक्स के साथ रखा",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 50,
+    "question_id": "C-Q050",
+    "module": 5,
+    "topic": "Chemical Storage and Segregation",
+    "difficulty": "Applied",
+    "question_text": "During storage inspection, eyewash access is blocked. What should happen? | भंडारण निरीक्षण में आईवॉश तक पहुंच बंद है। क्या करें?",
+    "options": [
+      {
+        "text": "Hide the inspection record / निरीक्षण रिकॉर्ड छिपा दें",
+        "is_correct": false
+      },
+      {
+        "text": "Move chemicals in front of it / सामने और रसायन रख दें",
+        "is_correct": false
+      },
+      {
+        "text": "Leave it until next month / अगले महीने तक छोड़ दें",
+        "is_correct": false
+      },
+      {
+        "text": "Restore safe access and report it / सुरक्षित पहुंच बहाल करें और रिपोर्ट करें",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 51,
+    "question_id": "C-Q051",
+    "module": 6,
+    "topic": "Safe Chemical Handling and Transfer",
+    "difficulty": "Core",
+    "question_text": "What should be done after transferring a chemical? | Chemical transfer के बाद क्या करना चाहिए?",
+    "options": [
+      {
+        "text": "Label the receiving container immediately / प्राप्त करने वाले कंटेनर पर तुरंत लेबल लगाना",
+        "is_correct": true
+      },
+      {
+        "text": "Smell it / उसे सूँघना",
+        "is_correct": false
+      },
+      {
+        "text": "Store in food bottle / खाद्य पदार्थ की बोतल में रखना",
+        "is_correct": false
+      },
+      {
+        "text": "Leave it blank / उसे बिना जानकारी के छोड़ देना",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 52,
+    "question_id": "C-Q052",
+    "module": 6,
+    "topic": "Safe Chemical Handling and Transfer",
+    "difficulty": "Core",
+    "question_text": "When can chemicals be mixed? | Chemicals कब mix किए जा सकते हैं?",
+    "options": [
+      {
+        "text": "When in hurry / जल्दी होने पर",
+        "is_correct": false
+      },
+      {
+        "text": "Only when approved procedure requires it / केवल अनुमोदित प्रक्रिया की आवश्यकता होने पर",
+        "is_correct": true
+      },
+      {
+        "text": "Without PPE / PPE के बिना",
+        "is_correct": false
+      },
+      {
+        "text": "Whenever colour is same / जब रंग एक जैसा हो",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 53,
+    "question_id": "C-Q053",
+    "module": 6,
+    "topic": "Safe Chemical Handling and Transfer",
+    "difficulty": "Core",
+    "question_text": "Where should chemicals never be transferred? | Chemicals कहाँ transfer नहीं करने चाहिए?",
+    "options": [
+      {
+        "text": "Drinking water bottles / पीने के पानी की बोतलें",
+        "is_correct": true
+      },
+      {
+        "text": "Compatible container / संगत (Compatible) कंटेनर",
+        "is_correct": false
+      },
+      {
+        "text": "Labelled container / लेबल लगा कंटेनर",
+        "is_correct": false
+      },
+      {
+        "text": "Approved container / अनुमोदित कंटेनर",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 54,
+    "question_id": "C-Q054",
+    "module": 6,
+    "topic": "Safe Chemical Handling and Transfer",
+    "difficulty": "Applied",
+    "question_text": "A task requires mixing two cleaners, but no approved instructions are available. What should you do? | दो क्लीनर मिलाने हैं लेकिन स्वीकृत निर्देश नहीं मिले। क्या करें?",
+    "options": [
+      {
+        "text": "Do not mix until the approved procedure is confirmed / स्वीकृत प्रक्रिया पुष्टि होने तक न मिलाएं",
+        "is_correct": true
+      },
+      {
+        "text": "Use a food bottle for the mixture / मिश्रण के लिए खाने की बोतल लें",
+        "is_correct": false
+      },
+      {
+        "text": "Ask an untrained visitor to try / अप्रशिक्षित आगंतुक से आजमाने कहें",
+        "is_correct": false
+      },
+      {
+        "text": "Mix them and judge by the smell / मिलाकर गंध से निर्णय लें",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 55,
+    "question_id": "C-Q055",
+    "module": 6,
+    "topic": "Safe Chemical Handling and Transfer",
+    "difficulty": "Applied",
+    "question_text": "Which container should be used for transferring a chemical? | रसायन ट्रांसफर करने के लिए कौन सा कंटेनर उपयोग करें?",
+    "options": [
+      {
+        "text": "An unlabelled food jar / बिना लेबल का खाने का जार",
+        "is_correct": false
+      },
+      {
+        "text": "A leaking container / रिसता हुआ कंटेनर",
+        "is_correct": false
+      },
+      {
+        "text": "A clean compatible approved container / साफ, अनुकूल और स्वीकृत कंटेनर",
+        "is_correct": true
+      },
+      {
+        "text": "Any used drinking bottle / कोई भी इस्तेमाल की पेय बोतल",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 56,
+    "question_id": "C-Q056",
+    "module": 6,
+    "topic": "Safe Chemical Handling and Transfer",
+    "difficulty": "Applied",
+    "question_text": "How much chemical should be prepared for a routine task? | नियमित कार्य के लिए कितना रसायन तैयार करना चाहिए?",
+    "options": [
+      {
+        "text": "As much as possible regardless of need / जरूरत से अधिक जितना संभव हो",
+        "is_correct": false
+      },
+      {
+        "text": "All the chemical in the store / स्टोर का सारा रसायन",
+        "is_correct": false
+      },
+      {
+        "text": "Enough to leave containers open / इतना कि कंटेनर खुले रहें",
+        "is_correct": false
+      },
+      {
+        "text": "Only the quantity required by the procedure / प्रक्रिया के अनुसार जरूरी मात्रा",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 57,
+    "question_id": "C-Q057",
+    "module": 6,
+    "topic": "Safe Chemical Handling and Transfer",
+    "difficulty": "Applied",
+    "question_text": "How should a worker identify a newly filled receiving container? | अभी भरे गए कंटेनर की पहचान कैसे करनी चाहिए?",
+    "options": [
+      {
+        "text": "Leave it unmarked overnight / रात भर बिना लेबल छोड़ दें",
+        "is_correct": false
+      },
+      {
+        "text": "Rely on memory / याददाश्त पर निर्भर रहें",
+        "is_correct": false
+      },
+      {
+        "text": "Apply the required label immediately / आवश्यक लेबल तुरंत लगाएं",
+        "is_correct": true
+      },
+      {
+        "text": "Use a food label / खाद्य पदार्थ का लेबल लगाएं",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 58,
+    "question_id": "C-Q058",
+    "module": 6,
+    "topic": "Safe Chemical Handling and Transfer",
+    "difficulty": "Applied",
+    "question_text": "When is it acceptable to smell a chemical directly to identify it? | पहचानने के लिए रसायन को सीधे कब सूंघना ठीक है?",
+    "options": [
+      {
+        "text": "After lunch / दोपहर के भोजन के बाद",
+        "is_correct": false
+      },
+      {
+        "text": "Whenever the bottle is small / जब बोतल छोटी हो",
+        "is_correct": false
+      },
+      {
+        "text": "When wearing ordinary clothes / सामान्य कपड़े पहनकर",
+        "is_correct": false
+      },
+      {
+        "text": "Never as an identification method / पहचान के तरीके के रूप में कभी नहीं",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 59,
+    "question_id": "C-Q059",
+    "module": 6,
+    "topic": "Safe Chemical Handling and Transfer",
+    "difficulty": "Applied",
+    "question_text": "You find a cracked transfer hose before use. What is the correct action? | उपयोग से पहले ट्रांसफर होज़ फटा मिला। क्या करें?",
+    "options": [
+      {
+        "text": "Increase transfer pressure / ट्रांसफर दबाव बढ़ाएं",
+        "is_correct": false
+      },
+      {
+        "text": "Wrap it with paper and proceed / कागज लपेटकर काम करें",
+        "is_correct": false
+      },
+      {
+        "text": "Stop and report the defect / रुकें और दोष की सूचना दें",
+        "is_correct": true
+      },
+      {
+        "text": "Ignore the crack / दरार अनदेखी करें",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 60,
+    "question_id": "C-Q060",
+    "module": 6,
+    "topic": "Safe Chemical Handling and Transfer",
+    "difficulty": "Applied",
+    "question_text": "Why should chemicals never be poured into food containers? | रसायन खाद्य कंटेनर में क्यों नहीं डालने चाहिए?",
+    "options": [
+      {
+        "text": "Labels are automatically added / लेबल स्वतः लग जाते हैं",
+        "is_correct": false
+      },
+      {
+        "text": "They are always stronger / वे हमेशा अधिक मजबूत होते हैं",
+        "is_correct": false
+      },
+      {
+        "text": "They can be mistaken for food or drink / उन्हें भोजन या पेय समझा जा सकता है",
+        "is_correct": true
+      },
+      {
+        "text": "They eliminate exposure / उनसे संपर्क खत्म हो जाता है",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 61,
+    "question_id": "C-Q061",
+    "module": 7,
+    "topic": "Chemical Spills, Exposure Response and First Aid",
+    "difficulty": "Core",
+    "question_text": "What is the first priority during a chemical emergency? | Chemical emergency में first priority क्या है?",
+    "options": [
+      {
+        "text": "Hide the spill / रिसाव छिपाना",
+        "is_correct": false
+      },
+      {
+        "text": "Continue work / काम जारी रखें",
+        "is_correct": false
+      },
+      {
+        "text": "Protect yourself first / पहले स्वयं को सुरक्षित करें",
+        "is_correct": true
+      },
+      {
+        "text": "Save documents / दस्तावेज़ बचाएँ",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 62,
+    "question_id": "C-Q062",
+    "module": 7,
+    "topic": "Chemical Spills, Exposure Response and First Aid",
+    "difficulty": "Core",
+    "question_text": "What should be used for chemical in eyes? | Chemical eyes में जाए तो क्या use करना चाहिए?",
+    "options": [
+      {
+        "text": "Cloth only / केवल कपड़ा",
+        "is_correct": false
+      },
+      {
+        "text": "Eyewash station / आँख धोने का स्टेशन (Eyewash)",
+        "is_correct": true
+      },
+      {
+        "text": "Fire extinguisher / अग्निशामक यंत्र",
+        "is_correct": false
+      },
+      {
+        "text": "Oil / तेल",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 63,
+    "question_id": "C-Q063",
+    "module": 7,
+    "topic": "Chemical Spills, Exposure Response and First Aid",
+    "difficulty": "Core",
+    "question_text": "What is the first action during a spill? | Spill के दौरान first action क्या है?",
+    "options": [
+      {
+        "text": "Stop and assess / रुकें और स्थिति का आकलन करें",
+        "is_correct": true
+      },
+      {
+        "text": "Panic / घबराना",
+        "is_correct": false
+      },
+      {
+        "text": "Touch chemical / रसायन को छूना",
+        "is_correct": false
+      },
+      {
+        "text": "Continue work / काम जारी रखें",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 64,
+    "question_id": "C-Q064",
+    "module": 7,
+    "topic": "Chemical Spills, Exposure Response and First Aid",
+    "difficulty": "Core",
+    "question_text": "Who should clean major chemical spills? | Major chemical spills कौन clean करे?",
+    "options": [
+      {
+        "text": "New worker / नया कर्मचारी",
+        "is_correct": false
+      },
+      {
+        "text": "Office staff / कार्यालय कर्मचारी",
+        "is_correct": false
+      },
+      {
+        "text": "Any visitor / कोई भी आगंतुक",
+        "is_correct": false
+      },
+      {
+        "text": "Trained emergency responders / प्रशिक्षित आपातकालीन प्रतिक्रिया कर्मी",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 65,
+    "question_id": "C-Q065",
+    "module": 7,
+    "topic": "Chemical Spills, Exposure Response and First Aid",
+    "difficulty": "Core",
+    "question_text": "What should be used for eye exposure? | Eye exposure में क्या use करना चाहिए?",
+    "options": [
+      {
+        "text": "Fire extinguisher / अग्निशामक यंत्र",
+        "is_correct": false
+      },
+      {
+        "text": "Oil / तेल",
+        "is_correct": false
+      },
+      {
+        "text": "Cloth only / केवल कपड़ा",
+        "is_correct": false
+      },
+      {
+        "text": "Eyewash station / आँख धोने का स्टेशन (Eyewash)",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 66,
+    "question_id": "C-Q066",
+    "module": 7,
+    "topic": "Chemical Spills, Exposure Response and First Aid",
+    "difficulty": "Core",
+    "question_text": "What should be done for skin exposure? | Skin exposure में क्या करना चाहिए?",
+    "options": [
+      {
+        "text": "Flush with water as per SDS / SDS के अनुसार पानी से धोना",
+        "is_correct": true
+      },
+      {
+        "text": "Apply unknown chemical / अज्ञात रसायन लगाना",
+        "is_correct": false
+      },
+      {
+        "text": "Ignore / अनदेखा करना",
+        "is_correct": false
+      },
+      {
+        "text": "Rub strongly / जोर से रगड़ना",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 67,
+    "question_id": "C-Q067",
+    "module": 7,
+    "topic": "Chemical Spills, Exposure Response and First Aid",
+    "difficulty": "Core",
+    "question_text": "If chemical is swallowed, what should be done? | Chemical निगलने पर क्या करना चाहिए?",
+    "options": [
+      {
+        "text": "Seek medical help and follow SDS / चिकित्सा सहायता लें और SDS का पालन करें",
+        "is_correct": true
+      },
+      {
+        "text": "Always induce vomiting / हमेशा उल्टी करवाना",
+        "is_correct": false
+      },
+      {
+        "text": "Hide it / उसे छिपाना",
+        "is_correct": false
+      },
+      {
+        "text": "Drink alcohol / शराब पीना",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 68,
+    "question_id": "C-Q068",
+    "module": 7,
+    "topic": "Chemical Spills, Exposure Response and First Aid",
+    "difficulty": "Applied",
+    "question_text": "Who may clean a minor, known chemical spill under the course procedure? | कोर्स प्रक्रिया के अनुसार छोटा और ज्ञात रासायनिक स्पिल कौन साफ कर सकता है?",
+    "options": [
+      {
+        "text": "Anyone without PPE / बिना PPE कोई भी",
+        "is_correct": false
+      },
+      {
+        "text": "Trained and authorised personnel using proper controls / उचित नियंत्रणों सहित प्रशिक्षित और अधिकृत व्यक्ति",
+        "is_correct": true
+      },
+      {
+        "text": "An untrained new worker alone / अकेला अप्रशिक्षित नया कर्मचारी",
+        "is_correct": false
+      },
+      {
+        "text": "Any visitor / कोई भी आगंतुक",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 69,
+    "question_id": "C-Q069",
+    "module": 7,
+    "topic": "Chemical Spills, Exposure Response and First Aid",
+    "difficulty": "Applied",
+    "question_text": "What is the appropriate response to an unknown, potentially dangerous spill? | अज्ञात और संभावित खतरनाक स्पिल पर क्या करना चाहिए?",
+    "options": [
+      {
+        "text": "Walk through the spill / स्पिल के बीच से जाएं",
+        "is_correct": false
+      },
+      {
+        "text": "Warn others, report and seek emergency response / दूसरों को सावधान करें, रिपोर्ट करें और आपात प्रतिक्रिया लें",
+        "is_correct": true
+      },
+      {
+        "text": "Taste the liquid / तरल चखें",
+        "is_correct": false
+      },
+      {
+        "text": "Use bare hands to collect it / नंगे हाथों से इकट्ठा करें",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 70,
+    "question_id": "C-Q070",
+    "module": 7,
+    "topic": "Chemical Spills, Exposure Response and First Aid",
+    "difficulty": "Applied",
+    "question_text": "If a worker inhales chemical vapour, what is an initial safe response? | कर्मचारी रासायनिक वाष्प सांस से ले ले तो प्रारंभिक सुरक्षित कदम क्या है?",
+    "options": [
+      {
+        "text": "Give an unknown chemical to drink / अज्ञात रसायन पीने को दें",
+        "is_correct": false
+      },
+      {
+        "text": "Move to fresh air if it is safe and seek help / सुरक्षित हो तो ताजी हवा में ले जाएं और सहायता लें",
+        "is_correct": true
+      },
+      {
+        "text": "Run back into the vapour cloud / वाष्प के बादल में वापस जाएं",
+        "is_correct": false
+      },
+      {
+        "text": "Ignore breathing symptoms / सांस के लक्षण अनदेखे करें",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 71,
+    "question_id": "C-Q071",
+    "module": 8,
+    "topic": "Chemical Waste Management and Environmental Protection",
+    "difficulty": "Core",
+    "question_text": "Chemical waste should never be disposed into what? | Chemical waste को कहाँ dispose नहीं करना चाहिए?",
+    "options": [
+      {
+        "text": "Licensed disposal system / लाइसेंस प्राप्त निपटान प्रणाली",
+        "is_correct": false
+      },
+      {
+        "text": "Approved containers / अनुमोदित कंटेनर",
+        "is_correct": false
+      },
+      {
+        "text": "Storm water drains / वर्षा जल की नालियाँ",
+        "is_correct": true
+      },
+      {
+        "text": "Authorised drums / अधिकृत ड्रम",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 72,
+    "question_id": "C-Q072",
+    "module": 8,
+    "topic": "Chemical Waste Management and Environmental Protection",
+    "difficulty": "Core",
+    "question_text": "Who is responsible for environmental protection? | Environmental protection की responsibility किसकी है?",
+    "options": [
+      {
+        "text": "Every worker / प्रत्येक कर्मचारी",
+        "is_correct": true
+      },
+      {
+        "text": "Only management / केवल प्रबंधन",
+        "is_correct": false
+      },
+      {
+        "text": "Only environment department / केवल पर्यावरण विभाग",
+        "is_correct": false
+      },
+      {
+        "text": "Only visitors / केवल आगंतुक",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 73,
+    "question_id": "C-Q073",
+    "module": 8,
+    "topic": "Chemical Waste Management and Environmental Protection",
+    "difficulty": "Core",
+    "question_text": "Chemical waste should be stored in what? | Chemical waste किसमें store करना चाहिए?",
+    "options": [
+      {
+        "text": "Approved compatible containers / अनुमोदित और संगत कंटेनर",
+        "is_correct": true
+      },
+      {
+        "text": "Food containers / खाद्य पदार्थ के कंटेनर",
+        "is_correct": false
+      },
+      {
+        "text": "Drinking bottles / पीने की बोतलें",
+        "is_correct": false
+      },
+      {
+        "text": "Open buckets / खुली बाल्टियाँ",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 74,
+    "question_id": "C-Q074",
+    "module": 8,
+    "topic": "Chemical Waste Management and Environmental Protection",
+    "difficulty": "Applied",
+    "question_text": "Why should containers of chemical waste be clearly labelled? | रासायनिक अपशिष्ट के कंटेनर पर स्पष्ट लेबल क्यों होना चाहिए?",
+    "options": [
+      {
+        "text": "To permit disposal in drains / नालियों में निपटान की अनुमति के लिए",
+        "is_correct": false
+      },
+      {
+        "text": "To make mixing safe without approval / बिना अनुमति मिश्रण सुरक्षित बनाने के लिए",
+        "is_correct": false
+      },
+      {
+        "text": "To identify contents and hazards for safe management / सुरक्षित प्रबंधन हेतु सामग्री और खतरे पहचानने के लिए",
+        "is_correct": true
+      },
+      {
+        "text": "To replace proper containment / उचित कंटेनमेंट हटाने के लिए",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 75,
+    "question_id": "C-Q075",
+    "module": 8,
+    "topic": "Chemical Waste Management and Environmental Protection",
+    "difficulty": "Core",
+    "question_text": "What is the first step of waste hierarchy? | Waste hierarchy का first step क्या है?",
+    "options": [
+      {
+        "text": "Dispose / निपटाना",
+        "is_correct": false
+      },
+      {
+        "text": "Burn / जलाना",
+        "is_correct": false
+      },
+      {
+        "text": "Bury / दफनाना",
+        "is_correct": false
+      },
+      {
+        "text": "Reduce / कम करना (Reduce)",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 76,
+    "question_id": "C-Q076",
+    "module": 8,
+    "topic": "Chemical Waste Management and Environmental Protection",
+    "difficulty": "Applied",
+    "question_text": "A small chemical leak threatens a stormwater drain. What is the safe response? | छोटा रासायनिक रिसाव वर्षा-जल नाली तक पहुंच सकता है। सुरक्षित प्रतिक्रिया क्या है?",
+    "options": [
+      {
+        "text": "Mix with another chemical / दूसरे रसायन से मिला दें",
+        "is_correct": false
+      },
+      {
+        "text": "Warn and report; prevent release only if trained and safe / सावधान करें व रिपोर्ट करें; प्रशिक्षित और सुरक्षित हों तो ही रिसाव रोकें",
+        "is_correct": true
+      },
+      {
+        "text": "Ignore it because the leak is small / छोटा रिसाव होने से अनदेखा करें",
+        "is_correct": false
+      },
+      {
+        "text": "Wash it into the drain / उसे नाली में बहा दें",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 77,
+    "question_id": "C-Q077",
+    "module": 8,
+    "topic": "Chemical Waste Management and Environmental Protection",
+    "difficulty": "Applied",
+    "question_text": "Which item should be managed as chemical waste? | किस वस्तु को रासायनिक अपशिष्ट की तरह संभालना चाहिए?",
+    "options": [
+      {
+        "text": "An unused paper clip / बिना इस्तेमाल की पेपर क्लिप",
+        "is_correct": false
+      },
+      {
+        "text": "Used solvent containing residues / अवशेष वाला इस्तेमाल किया सॉल्वेंट",
+        "is_correct": true
+      },
+      {
+        "text": "An empty clean lunch tray / साफ खाली भोजन ट्रे",
+        "is_correct": false
+      },
+      {
+        "text": "A clean office memo / साफ कार्यालय ज्ञापन",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 78,
+    "question_id": "C-Q078",
+    "module": 8,
+    "topic": "Chemical Waste Management and Environmental Protection",
+    "difficulty": "Applied",
+    "question_text": "Why are incompatible chemical wastes collected separately? | असंगत रासायनिक अपशिष्ट अलग क्यों इकट्ठा करते हैं?",
+    "options": [
+      {
+        "text": "To eliminate inspections / निरीक्षण हटाने के लिए",
+        "is_correct": false
+      },
+      {
+        "text": "To make labels optional / लेबल वैकल्पिक करने के लिए",
+        "is_correct": false
+      },
+      {
+        "text": "To fill bins faster / डिब्बे जल्दी भरने के लिए",
+        "is_correct": false
+      },
+      {
+        "text": "To prevent hazardous reactions / खतरनाक प्रतिक्रियाओं से बचने के लिए",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 79,
+    "question_id": "C-Q079",
+    "module": 8,
+    "topic": "Chemical Waste Management and Environmental Protection",
+    "difficulty": "Applied",
+    "question_text": "How should an expired chemical be treated? | समय-सीमा समाप्त रसायन के साथ क्या करना चाहिए?",
+    "options": [
+      {
+        "text": "Give it to any passer-by / किसी भी राहगीर को दे दें",
+        "is_correct": false
+      },
+      {
+        "text": "Pour it into a drain / नाली में डाल दें",
+        "is_correct": false
+      },
+      {
+        "text": "Mix it with food waste / खाद्य अपशिष्ट से मिला दें",
+        "is_correct": false
+      },
+      {
+        "text": "Manage it through the approved chemical-waste process / स्वीकृत रासायनिक अपशिष्ट प्रक्रिया अपनाएं",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 80,
+    "question_id": "C-Q080",
+    "module": 8,
+    "topic": "Chemical Waste Management and Environmental Protection",
+    "difficulty": "Applied",
+    "question_text": "Which practice prevents pollution at its source? | कौन सा उपाय स्रोत पर प्रदूषण रोकता है?",
+    "options": [
+      {
+        "text": "Prevent leaks and minimise waste / रिसाव रोकें और अपशिष्ट कम करें",
+        "is_correct": true
+      },
+      {
+        "text": "Wash waste into storm drains / अपशिष्ट वर्षा नालियों में बहाएं",
+        "is_correct": false
+      },
+      {
+        "text": "Leave waste drums open / अपशिष्ट ड्रम खुले रखें",
+        "is_correct": false
+      },
+      {
+        "text": "Ignore small spills / छोटे स्पिल अनदेखे करें",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 81,
+    "question_id": "C-Q081",
+    "module": 9,
+    "topic": "Chemical Safety Inspections, Audits and Continuous Improvement",
+    "difficulty": "Core",
+    "question_text": "What is the purpose of a safety inspection? | Safety inspection का purpose क्या है?",
+    "options": [
+      {
+        "text": "Blame workers / कर्मचारियों को दोष देना",
+        "is_correct": false
+      },
+      {
+        "text": "Increase paperwork / कागजी काम बढ़ाना",
+        "is_correct": false
+      },
+      {
+        "text": "Identify hazards before incidents / घटना से पहले खतरों की पहचान करना",
+        "is_correct": true
+      },
+      {
+        "text": "Stop training / प्रशिक्षण बंद करना",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 82,
+    "question_id": "C-Q082",
+    "module": 9,
+    "topic": "Chemical Safety Inspections, Audits and Continuous Improvement",
+    "difficulty": "Core",
+    "question_text": "What should corrective actions address? | Corrective actions किसे address करने चाहिए?",
+    "options": [
+      {
+        "text": "Only visible symptom / केवल दिखाई देने वाला लक्षण",
+        "is_correct": false
+      },
+      {
+        "text": "Attendance / उपस्थिति",
+        "is_correct": false
+      },
+      {
+        "text": "Root cause / मूल कारण",
+        "is_correct": true
+      },
+      {
+        "text": "Colour / रंग",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 83,
+    "question_id": "C-Q083",
+    "module": 9,
+    "topic": "Chemical Safety Inspections, Audits and Continuous Improvement",
+    "difficulty": "Core",
+    "question_text": "What do inspections help identify? | Inspections क्या identify करती हैं?",
+    "options": [
+      {
+        "text": "Company profit / कंपनी का मुनाफा",
+        "is_correct": false
+      },
+      {
+        "text": "Lunch menu / दोपहर के भोजन का मेनू",
+        "is_correct": false
+      },
+      {
+        "text": "Hazards and unsafe conditions / खतरे और असुरक्षित स्थितियाँ",
+        "is_correct": true
+      },
+      {
+        "text": "Attendance only / केवल उपस्थिति",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 84,
+    "question_id": "C-Q084",
+    "module": 9,
+    "topic": "Chemical Safety Inspections, Audits and Continuous Improvement",
+    "difficulty": "Core",
+    "question_text": "What does an audit evaluate? | Audit क्या evaluate करता है?",
+    "options": [
+      {
+        "text": "Canteen food / कैंटीन का खाना",
+        "is_correct": false
+      },
+      {
+        "text": "Worker salary / कर्मचारी का वेतन",
+        "is_correct": false
+      },
+      {
+        "text": "Safety management system effectiveness / सुरक्षा प्रबंधन प्रणाली की प्रभावशीलता",
+        "is_correct": true
+      },
+      {
+        "text": "Only one label / केवल एक लेबल",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 85,
+    "question_id": "C-Q085",
+    "module": 9,
+    "topic": "Chemical Safety Inspections, Audits and Continuous Improvement",
+    "difficulty": "Core",
+    "question_text": "What is a near miss? | Near miss क्या है?",
+    "options": [
+      {
+        "text": "Event that could have caused harm but did not / ऐसी घटना जिससे नुकसान हो सकता था, पर हुआ नहीं",
+        "is_correct": true
+      },
+      {
+        "text": "Clean storage / साफ भंडारण",
+        "is_correct": false
+      },
+      {
+        "text": "Normal meeting / सामान्य बैठक",
+        "is_correct": false
+      },
+      {
+        "text": "Training plan / प्रशिक्षण योजना",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 86,
+    "question_id": "C-Q086",
+    "module": 9,
+    "topic": "Chemical Safety Inspections, Audits and Continuous Improvement",
+    "difficulty": "Core",
+    "question_text": "Corrective action should remove what? | Corrective action क्या remove करे?",
+    "options": [
+      {
+        "text": "Evidence / साक्ष्य",
+        "is_correct": false
+      },
+      {
+        "text": "Root cause / मूल कारण",
+        "is_correct": true
+      },
+      {
+        "text": "Labels / लेबल",
+        "is_correct": false
+      },
+      {
+        "text": "PPE / PPE",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 87,
+    "question_id": "C-Q087",
+    "module": 9,
+    "topic": "Chemical Safety Inspections, Audits and Continuous Improvement",
+    "difficulty": "Core",
+    "question_text": "What is the purpose of incident investigation? | Incident investigation का purpose क्या है?",
+    "options": [
+      {
+        "text": "Blame people / लोगों को दोष देना",
+        "is_correct": false
+      },
+      {
+        "text": "Learn and prevent recurrence / सीखना और दोबारा घटना रोकना",
+        "is_correct": true
+      },
+      {
+        "text": "Hide facts / तथ्य छिपाना",
+        "is_correct": false
+      },
+      {
+        "text": "Increase risk / जोखिम बढ़ाना",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 88,
+    "question_id": "C-Q088",
+    "module": 9,
+    "topic": "Chemical Safety Inspections, Audits and Continuous Improvement",
+    "difficulty": "Core",
+    "question_text": "What does PDCA stand for? | PDCA का अर्थ क्या है?",
+    "options": [
+      {
+        "text": "Plan-Delay-Cancel-Approve / Plan-Delay-Cancel-Approve",
+        "is_correct": false
+      },
+      {
+        "text": "Push-Drive-Cut-Act / Push-Drive-Cut-Act",
+        "is_correct": false
+      },
+      {
+        "text": "PPE-Dust-Control-Audit / PPE-Dust-Control-Audit",
+        "is_correct": false
+      },
+      {
+        "text": "Plan-Do-Check-Act / Plan-Do-Check-Act (योजना-कार्य-जाँच-सुधार)",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 89,
+    "question_id": "C-Q089",
+    "module": 9,
+    "topic": "Chemical Safety Inspections, Audits and Continuous Improvement",
+    "difficulty": "Applied",
+    "question_text": "How does a chemical safety audit differ from a routine inspection? | रसायन सुरक्षा ऑडिट नियमित निरीक्षण से कैसे अलग है?",
+    "options": [
+      {
+        "text": "It replaces all worker training / यह सारा प्रशिक्षण बदल देता है",
+        "is_correct": false
+      },
+      {
+        "text": "It is used only after fires / यह केवल आग के बाद होता है",
+        "is_correct": false
+      },
+      {
+        "text": "It only counts storage shelves / यह केवल शेल्फ गिनता है",
+        "is_correct": false
+      },
+      {
+        "text": "It reviews how effectively the safety system works / यह सुरक्षा प्रणाली की प्रभावशीलता की समीक्षा करता है",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 90,
+    "question_id": "C-Q090",
+    "module": 9,
+    "topic": "Chemical Safety Inspections, Audits and Continuous Improvement",
+    "difficulty": "Applied",
+    "question_text": "What does the Check stage of PDCA involve? | PDCA का Check चरण किससे जुड़ा है?",
+    "options": [
+      {
+        "text": "Ignoring inspection findings / निरीक्षण निष्कर्ष अनदेखे करना",
+        "is_correct": false
+      },
+      {
+        "text": "Reviewing whether controls and actions are effective / नियंत्रणों और कार्रवाइयों की प्रभावशीलता जांचना",
+        "is_correct": true
+      },
+      {
+        "text": "Closing all reports without review / बिना समीक्षा सभी रिपोर्ट बंद करना",
+        "is_correct": false
+      },
+      {
+        "text": "Mixing incompatible wastes / असंगत अपशिष्ट मिलाना",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 91,
+    "question_id": "C-Q091",
+    "module": 10,
+    "topic": "Course Summary, Final Assessment and Safety Commitment",
+    "difficulty": "Core",
+    "question_text": "What is the most important course message? | Course का सबसे important message क्या है?",
+    "options": [
+      {
+        "text": "Most incidents are preventable through safe behaviour / अधिकांश घटनाएँ सुरक्षित व्यवहार से रोकी जा सकती हैं",
+        "is_correct": true
+      },
+      {
+        "text": "Labels are unnecessary / लेबल की जरूरत नहीं है",
+        "is_correct": false
+      },
+      {
+        "text": "PPE is not required / PPE आवश्यक नहीं है",
+        "is_correct": false
+      },
+      {
+        "text": "Safety is optional / सुरक्षा वैकल्पिक है",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 92,
+    "question_id": "C-Q092",
+    "module": 10,
+    "topic": "Course Summary, Final Assessment and Safety Commitment",
+    "difficulty": "Core",
+    "question_text": "Who must continue learning about safety? | Safety के बारे में continuously कौन सीखता रहे?",
+    "options": [
+      {
+        "text": "Only visitor / केवल आगंतुक",
+        "is_correct": false
+      },
+      {
+        "text": "Every worker / प्रत्येक कर्मचारी",
+        "is_correct": true
+      },
+      {
+        "text": "Nobody / कोई नहीं",
+        "is_correct": false
+      },
+      {
+        "text": "Only trainer / केवल प्रशिक्षक",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 93,
+    "question_id": "C-Q093",
+    "module": 10,
+    "topic": "Course Summary, Final Assessment and Safety Commitment",
+    "difficulty": "Core",
+    "question_text": "What is a strong safety culture? | Strong safety culture क्या है?",
+    "options": [
+      {
+        "text": "PPE ignored / PPE को अनदेखा किया जाता है",
+        "is_correct": false
+      },
+      {
+        "text": "No training / प्रशिक्षण नहीं होता",
+        "is_correct": false
+      },
+      {
+        "text": "Hazards are hidden / खतरे छिपाए जाते हैं",
+        "is_correct": false
+      },
+      {
+        "text": "Everyone follows procedures and reports hazards / सभी प्रक्रियाओं का पालन करें और खतरों की रिपोर्ट करें",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 94,
+    "question_id": "C-Q094",
+    "module": 10,
+    "topic": "Course Summary, Final Assessment and Safety Commitment",
+    "difficulty": "Core",
+    "question_text": "What is the final safety message? | Final safety message क्या है?",
+    "options": [
+      {
+        "text": "Ignore labels / लेबल अनदेखा करना",
+        "is_correct": false
+      },
+      {
+        "text": "Rush work / जल्दबाजी में काम करना",
+        "is_correct": false
+      },
+      {
+        "text": "Bypass procedures / प्रक्रियाओं को बायपास करना",
+        "is_correct": false
+      },
+      {
+        "text": "Stay safe, work safely and return home safely / सुरक्षित रहें, सुरक्षित काम करें और सुरक्षित घर लौटें",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 95,
+    "question_id": "C-Q095",
+    "module": 10,
+    "topic": "Course Summary, Final Assessment and Safety Commitment",
+    "difficulty": "Applied",
+    "question_text": "A near miss occurs during chemical transfer. What supports long-term prevention? | रसायन ट्रांसफर में निकट-दुर्घटना हुई। दीर्घकालीन रोकथाम क्या है?",
+    "options": [
+      {
+        "text": "Blame without investigating / जांच बिना दोषारोपण करें",
+        "is_correct": false
+      },
+      {
+        "text": "Repeat the same method unchanged / वही तरीका बिना बदलाव दोहराएं",
+        "is_correct": false
+      },
+      {
+        "text": "Report, investigate causes and implement improvements / रिपोर्ट, कारण जांच और सुधार लागू करें",
+        "is_correct": true
+      },
+      {
+        "text": "Keep it secret because nobody was hurt / चोट नहीं आई इसलिए छिपाएं",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 96,
+    "question_id": "C-Q096",
+    "module": 10,
+    "topic": "Course Summary, Final Assessment and Safety Commitment",
+    "difficulty": "Applied",
+    "question_text": "Before responding to a chemical release, what is the safest first principle? | रसायन रिसाव पर प्रतिक्रिया देने से पहले पहला सिद्धांत क्या है?",
+    "options": [
+      {
+        "text": "Protect yourself and assess the situation / खुद की सुरक्षा करें और स्थिति का आकलन करें",
+        "is_correct": true
+      },
+      {
+        "text": "Touch the chemical to identify it / पहचान के लिए रसायन छुएं",
+        "is_correct": false
+      },
+      {
+        "text": "Remove all PPE / सारा PPE उतारें",
+        "is_correct": false
+      },
+      {
+        "text": "Rush into the affected zone / प्रभावित क्षेत्र में दौड़ें",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 97,
+    "question_id": "C-Q097",
+    "module": 10,
+    "topic": "Course Summary, Final Assessment and Safety Commitment",
+    "difficulty": "Applied",
+    "question_text": "Which actions demonstrate safe chemical handling from start to finish? | शुरू से अंत तक सुरक्षित रसायन हैंडलिंग क्या दिखाता है?",
+    "options": [
+      {
+        "text": "Skip labels and reporting / लेबल और रिपोर्ट छोड़ दें",
+        "is_correct": false
+      },
+      {
+        "text": "Guess, transfer and hide residue / अनुमान लगाएं, ट्रांसफर करें और अवशेष छिपाएं",
+        "is_correct": false
+      },
+      {
+        "text": "Open, sniff, mix and drain / खोलें, सूंघें, मिलाएं और नाली में डालें",
+        "is_correct": false
+      },
+      {
+        "text": "Identify, control exposure, handle safely and dispose correctly / पहचान, संपर्क नियंत्रण, सुरक्षित हैंडलिंग और सही निपटान",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 98,
+    "question_id": "C-Q098",
+    "module": 10,
+    "topic": "Course Summary, Final Assessment and Safety Commitment",
+    "difficulty": "Applied",
+    "question_text": "A worker is unsure whether two chemicals are compatible. What should happen? | कर्मचारी को दो रसायनों की अनुकूलता पर संदेह है। क्या करें?",
+    "options": [
+      {
+        "text": "Mix a small sample without authorisation / बिना अनुमति थोड़ा मिलाकर देखें",
+        "is_correct": false
+      },
+      {
+        "text": "Trust container colour only / केवल कंटेनर के रंग पर भरोसा करें",
+        "is_correct": false
+      },
+      {
+        "text": "Ignore the warning label / चेतावनी लेबल अनदेखा करें",
+        "is_correct": false
+      },
+      {
+        "text": "Stop and consult the SDS and approved procedure / रुकें और SDS तथा स्वीकृत प्रक्रिया देखें",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 99,
+    "question_id": "C-Q099",
+    "module": 10,
+    "topic": "Course Summary, Final Assessment and Safety Commitment",
+    "difficulty": "Applied",
+    "question_text": "Which routine best reflects a positive chemical safety commitment? | कौन सी दिनचर्या सकारात्मक रासायनिक सुरक्षा प्रतिबद्धता दिखाती है?",
+    "options": [
+      {
+        "text": "Hide near misses / निकट-दुर्घटनाएं छिपाएं",
+        "is_correct": false
+      },
+      {
+        "text": "Follow procedures and report hazards promptly / प्रक्रियाएं पालन करें और खतरों की तुरंत रिपोर्ट करें",
+        "is_correct": true
+      },
+      {
+        "text": "Reuse unknown containers / अज्ञात कंटेनर दोबारा उपयोग करें",
+        "is_correct": false
+      },
+      {
+        "text": "Skip PPE when hurried / जल्दी में PPE छोड़ दें",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 100,
+    "question_id": "C-Q100",
+    "module": 10,
+    "topic": "Course Summary, Final Assessment and Safety Commitment",
+    "difficulty": "Applied",
+    "question_text": "How should lessons from a chemical incident be used? | रासायनिक घटना से मिली सीख का उपयोग कैसे करें?",
+    "options": [
+      {
+        "text": "Update controls and communicate learning / नियंत्रण सुधारें और सीख साझा करें",
+        "is_correct": true
+      },
+      {
+        "text": "File the report and change nothing / रिपोर्ट जमा करके कुछ न बदलें",
+        "is_correct": false
+      },
+      {
+        "text": "Avoid future inspections / आगे निरीक्षण बंद कर दें",
+        "is_correct": false
+      },
+      {
+        "text": "Punish everyone without investigation / जांच के बिना सभी को दंड दें",
         "is_correct": false
       }
     ]

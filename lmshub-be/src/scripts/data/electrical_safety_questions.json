@@ -1,0 +1,2702 @@
+[
+  {
+    "q_num": 1,
+    "question_id": "ES-001",
+    "module": "1",
+    "lesson": "1.1",
+    "difficulty": "Foundation",
+    "question_text": "What is the primary aim of electrical safety awareness at work?",
+    "explanation": "Awareness supports early hazard recognition and safe decisions before harm occurs.",
+    "options": [
+      {
+        "text": "To increase equipment output regardless of conditions",
+        "is_correct": false
+      },
+      {
+        "text": "To eliminate the need for maintenance",
+        "is_correct": false
+      },
+      {
+        "text": "To let any worker repair electrical equipment",
+        "is_correct": false
+      },
+      {
+        "text": "To recognise electrical hazards and prevent injury, fire and damage",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 2,
+    "question_id": "ES-002",
+    "module": "1",
+    "lesson": "1.1",
+    "difficulty": "Foundation",
+    "question_text": "Why is it unsafe to judge electrical risk only by how equipment looks?",
+    "explanation": "Live parts and internal faults can be present without an obvious warning.",
+    "options": [
+      {
+        "text": "Dangerous voltage or a developing fault may not be visible",
+        "is_correct": true
+      },
+      {
+        "text": "All electrical hazards are clearly marked",
+        "is_correct": false
+      },
+      {
+        "text": "A cable is safe whenever its outer colour is intact",
+        "is_correct": false
+      },
+      {
+        "text": "A warm plug is always part of normal operation",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 3,
+    "question_id": "ES-003",
+    "module": "1",
+    "lesson": "1.2",
+    "difficulty": "Applied",
+    "question_text": "A worker is asked to use unfamiliar electrical equipment. What should happen first?",
+    "explanation": "Only suitable, understood and authorised equipment use should proceed.",
+    "options": [
+      {
+        "text": "Check instructions and obtain the required guidance or authorisation",
+        "is_correct": true
+      },
+      {
+        "text": "Operate it briefly to find out how it works",
+        "is_correct": false
+      },
+      {
+        "text": "Assume familiar-looking controls work identically",
+        "is_correct": false
+      },
+      {
+        "text": "Remove its protective covers to inspect inside",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 4,
+    "question_id": "ES-004",
+    "module": "1",
+    "lesson": "1.2",
+    "difficulty": "Foundation",
+    "question_text": "Which statement best describes the scope of electrical safety?",
+    "explanation": "Electrical safety covers routine use and specialist work, with different authorisation requirements.",
+    "options": [
+      {
+        "text": "Safe use, installation, inspection and maintenance within assigned responsibilities",
+        "is_correct": true
+      },
+      {
+        "text": "Only responding after an electrical fire",
+        "is_correct": false
+      },
+      {
+        "text": "Only choosing electrical cable colours",
+        "is_correct": false
+      },
+      {
+        "text": "Only work performed inside electrical substations",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 5,
+    "question_id": "ES-005",
+    "module": "1",
+    "lesson": "1.3",
+    "difficulty": "Applied",
+    "question_text": "A socket is wet after cleaning. What is the safest action?",
+    "explanation": "Moisture can increase shock and fault risks; use must stop until assessed.",
+    "options": [
+      {
+        "text": "Ignore it if the socket is indoors",
+        "is_correct": false
+      },
+      {
+        "text": "Plug in a small appliance to test it",
+        "is_correct": false
+      },
+      {
+        "text": "Dry it by inserting a metal object",
+        "is_correct": false
+      },
+      {
+        "text": "Keep it out of use and report it for safe assessment",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 6,
+    "question_id": "ES-006",
+    "module": "1",
+    "lesson": "1.3",
+    "difficulty": "Applied",
+    "question_text": "Which observation is an electrical warning sign requiring action?",
+    "explanation": "Scorch marks and abnormal heat suggest faulty or overloaded connections.",
+    "options": [
+      {
+        "text": "A labelled isolator with clear access",
+        "is_correct": false
+      },
+      {
+        "text": "A plug that is scorched and unusually hot",
+        "is_correct": true
+      },
+      {
+        "text": "A tool stored unplugged in a dry cabinet",
+        "is_correct": false
+      },
+      {
+        "text": "A cable routed through an approved protector",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 7,
+    "question_id": "ES-007",
+    "module": "1",
+    "lesson": "1.4",
+    "difficulty": "Applied",
+    "question_text": "Who should repair an exposed conductor found on a workplace extension lead?",
+    "explanation": "Workers report and remove defective equipment; electrical repair requires competence and authorisation.",
+    "options": [
+      {
+        "text": "A competent, authorised person using the approved process",
+        "is_correct": true
+      },
+      {
+        "text": "The cleaner after the shift",
+        "is_correct": false
+      },
+      {
+        "text": "Any employee who has used the lead before",
+        "is_correct": false
+      },
+      {
+        "text": "The nearest worker with adhesive tape",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 8,
+    "question_id": "ES-008",
+    "module": "1",
+    "lesson": "1.4",
+    "difficulty": "Applied",
+    "question_text": "A worker reports a sparking socket but no one is hurt. What should the supervisor do?",
+    "explanation": "Prompt response to near misses helps prevent later incidents.",
+    "options": [
+      {
+        "text": "Remove the report from the incident register",
+        "is_correct": false
+      },
+      {
+        "text": "Ask the worker to keep using it carefully",
+        "is_correct": false
+      },
+      {
+        "text": "Wait until an injury proves the problem is serious",
+        "is_correct": false
+      },
+      {
+        "text": "Arrange controls and follow up the reported hazard",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 9,
+    "question_id": "ES-009",
+    "module": "2",
+    "lesson": "2.1",
+    "difficulty": "Foundation",
+    "question_text": "In basic electrical terms, voltage is best described as what?",
+    "explanation": "Voltage is potential difference, not current, resistance or temperature.",
+    "options": [
+      {
+        "text": "The electrical potential difference that can drive current",
+        "is_correct": true
+      },
+      {
+        "text": "The total operating hours of a machine",
+        "is_correct": false
+      },
+      {
+        "text": "The physical thickness of a conductor",
+        "is_correct": false
+      },
+      {
+        "text": "The temperature of a fuse",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 10,
+    "question_id": "ES-010",
+    "module": "2",
+    "lesson": "2.1",
+    "difficulty": "Foundation",
+    "question_text": "What does electrical current describe?",
+    "explanation": "Current is the movement of electric charge.",
+    "options": [
+      {
+        "text": "The flow of electric charge through a circuit",
+        "is_correct": true
+      },
+      {
+        "text": "The distance between two sockets",
+        "is_correct": false
+      },
+      {
+        "text": "The amount of plastic around a wire",
+        "is_correct": false
+      },
+      {
+        "text": "The rated life of a power tool",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 11,
+    "question_id": "ES-011",
+    "module": "2",
+    "lesson": "2.1",
+    "difficulty": "Foundation",
+    "question_text": "What does resistance describe in an electrical circuit?",
+    "explanation": "Resistance opposes current flow; safe design considers the overall circuit.",
+    "options": [
+      {
+        "text": "The amount of energy stored in a battery only",
+        "is_correct": false
+      },
+      {
+        "text": "Opposition to the flow of electric current",
+        "is_correct": true
+      },
+      {
+        "text": "The number of plugs connected to one socket",
+        "is_correct": false
+      },
+      {
+        "text": "The ability of any cable to withstand crushing",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 12,
+    "question_id": "ES-012",
+    "module": "2",
+    "lesson": "2.2",
+    "difficulty": "Foundation",
+    "question_text": "Which material normally conducts electrical current well?",
+    "explanation": "Copper is a conductor; common insulating materials resist current flow.",
+    "options": [
+      {
+        "text": "Dry, intact rubber insulation",
+        "is_correct": false
+      },
+      {
+        "text": "Copper used in an electrical conductor",
+        "is_correct": true
+      },
+      {
+        "text": "A correctly fitted insulating cover",
+        "is_correct": false
+      },
+      {
+        "text": "A dry plastic cable clip",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 13,
+    "question_id": "ES-013",
+    "module": "2",
+    "lesson": "2.2",
+    "difficulty": "Foundation",
+    "question_text": "What is the main purpose of insulation around a conductor?",
+    "explanation": "Sound insulation provides a barrier against unintended contact.",
+    "options": [
+      {
+        "text": "To increase the number of appliances on a circuit",
+        "is_correct": false
+      },
+      {
+        "text": "To replace the need for circuit protection",
+        "is_correct": false
+      },
+      {
+        "text": "To make damaged cables safe for temporary use",
+        "is_correct": false
+      },
+      {
+        "text": "To reduce accidental contact between people or objects and live parts",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 14,
+    "question_id": "ES-014",
+    "module": "2",
+    "lesson": "2.2",
+    "difficulty": "Applied",
+    "question_text": "A metal-bodied appliance requires protective earthing. Why?",
+    "explanation": "Earthing works with the protective system; it is not a guarantee against all shock risks.",
+    "options": [
+      {
+        "text": "It removes the need for a suitable fuse",
+        "is_correct": false
+      },
+      {
+        "text": "It guarantees that the metal case can never become live",
+        "is_correct": false
+      },
+      {
+        "text": "It permits use with a broken supply cable",
+        "is_correct": false
+      },
+      {
+        "text": "It helps fault current take an intended path so protection can operate",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 15,
+    "question_id": "ES-015",
+    "module": "2",
+    "lesson": "2.3",
+    "difficulty": "Applied",
+    "question_text": "What is an example of direct contact with an electrical hazard?",
+    "explanation": "Direct contact involves touching a live part.",
+    "options": [
+      {
+        "text": "Walking beside a correctly enclosed panel",
+        "is_correct": false
+      },
+      {
+        "text": "Touching an exposed live conductor",
+        "is_correct": true
+      },
+      {
+        "text": "Reading the voltage rating on a nameplate",
+        "is_correct": false
+      },
+      {
+        "text": "Touching the intact casing of an unplugged tool",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 16,
+    "question_id": "ES-016",
+    "module": "2",
+    "lesson": "2.3",
+    "difficulty": "Applied",
+    "question_text": "What is an example of indirect electrical contact?",
+    "explanation": "An internal insulation fault can energise parts not intended to be live.",
+    "options": [
+      {
+        "text": "Wearing a dielectric glove while it is stored",
+        "is_correct": false
+      },
+      {
+        "text": "Touching an exposed metal casing made live by an internal fault",
+        "is_correct": true
+      },
+      {
+        "text": "Standing beside an isolated cable tray",
+        "is_correct": false
+      },
+      {
+        "text": "Touching a bare live terminal deliberately",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 17,
+    "question_id": "ES-017",
+    "module": "2",
+    "lesson": "2.4",
+    "difficulty": "Applied",
+    "question_text": "Why can wet conditions increase the danger of an electrical task?",
+    "explanation": "Moisture can undermine protective barriers and worsen exposure.",
+    "options": [
+      {
+        "text": "They automatically disconnect all circuits",
+        "is_correct": false
+      },
+      {
+        "text": "They can reduce insulation effectiveness and increase shock exposure",
+        "is_correct": true
+      },
+      {
+        "text": "They make exposed conductors easier to see",
+        "is_correct": false
+      },
+      {
+        "text": "They reduce the need for protective devices",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 18,
+    "question_id": "ES-018",
+    "module": "2",
+    "lesson": "2.4",
+    "difficulty": "Applied",
+    "question_text": "Two people use identical tools, but one works in a cramped wet area. What has changed?",
+    "explanation": "Risk depends on the environment and task as well as the electrical source.",
+    "options": [
+      {
+        "text": "The tool manufacturer’s original model number",
+        "is_correct": false
+      },
+      {
+        "text": "The conditions affecting the likelihood and severity of harm",
+        "is_correct": true
+      },
+      {
+        "text": "The general meaning of electrical current",
+        "is_correct": false
+      },
+      {
+        "text": "The need to follow any procedure",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 19,
+    "question_id": "ES-019",
+    "module": "3",
+    "lesson": "3.1",
+    "difficulty": "Foundation",
+    "question_text": "What is the main danger when electrical current passes through a person?",
+    "explanation": "Electric shock can cause life-threatening effects without an external fire.",
+    "options": [
+      {
+        "text": "It merely produces a harmless tingling sensation",
+        "is_correct": false
+      },
+      {
+        "text": "It cannot cause injury unless a fire starts",
+        "is_correct": false
+      },
+      {
+        "text": "It may interfere with vital body functions and cause severe injury",
+        "is_correct": true
+      },
+      {
+        "text": "It always causes a visible spark before harm",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 20,
+    "question_id": "ES-020",
+    "module": "3",
+    "lesson": "3.1",
+    "difficulty": "Applied",
+    "question_text": "Which factor can influence how serious an electric shock becomes?",
+    "explanation": "Current path, magnitude, duration and conditions influence shock consequences.",
+    "options": [
+      {
+        "text": "Only the brand of the connected appliance",
+        "is_correct": false
+      },
+      {
+        "text": "The day of the week on which work occurs",
+        "is_correct": false
+      },
+      {
+        "text": "Only the colour of the electrical cable",
+        "is_correct": false
+      },
+      {
+        "text": "The path of current through the body and duration of contact",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 21,
+    "question_id": "ES-021",
+    "module": "3",
+    "lesson": "3.1",
+    "difficulty": "Applied",
+    "question_text": "A worker notices exposed conductors on equipment still in use. What is safest?",
+    "explanation": "Do not approach exposed live parts; defects require authorised control.",
+    "options": [
+      {
+        "text": "Wrap the exposed section while the equipment runs",
+        "is_correct": false
+      },
+      {
+        "text": "Ask others to step over the cable and continue",
+        "is_correct": false
+      },
+      {
+        "text": "Stop use, avoid contact and arrange safe isolation and reporting",
+        "is_correct": true
+      },
+      {
+        "text": "Touch the wire briefly to check if it is live",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 22,
+    "question_id": "ES-022",
+    "module": "3",
+    "lesson": "3.2",
+    "difficulty": "Applied",
+    "question_text": "What may be true of an electrical burn even when the skin injury appears small?",
+    "explanation": "The visible injury may not reflect the full extent of electrical damage.",
+    "options": [
+      {
+        "text": "The injury can always be treated with hand cream",
+        "is_correct": false
+      },
+      {
+        "text": "A small mark proves the current was harmless",
+        "is_correct": false
+      },
+      {
+        "text": "No further action is needed if pain is absent",
+        "is_correct": false
+      },
+      {
+        "text": "There may be deeper tissue damage requiring medical assessment",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 23,
+    "question_id": "ES-023",
+    "module": "3",
+    "lesson": "3.2",
+    "difficulty": "Applied",
+    "question_text": "A co-worker has received an electrical shock and has a burn. What is the priority?",
+    "explanation": "Rescuers must not become additional casualties; urgent help and safe isolation come first.",
+    "options": [
+      {
+        "text": "Apply ointment before checking the power source",
+        "is_correct": false
+      },
+      {
+        "text": "Touch the person immediately to pull them away",
+        "is_correct": false
+      },
+      {
+        "text": "Make the electrical scene safe and summon emergency and trained first-aid help",
+        "is_correct": true
+      },
+      {
+        "text": "Restart the equipment to see whether the fault remains",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 24,
+    "question_id": "ES-024",
+    "module": "3",
+    "lesson": "3.2",
+    "difficulty": "Applied",
+    "question_text": "Which incident requires prompt medical evaluation even if the person seems to recover?",
+    "explanation": "Electrical injury can have effects not apparent at first observation.",
+    "options": [
+      {
+        "text": "A suspected electric shock with possible internal effects",
+        "is_correct": true
+      },
+      {
+        "text": "Reading a safety sign near a distribution board",
+        "is_correct": false
+      },
+      {
+        "text": "Finding a damaged plug before it is energised",
+        "is_correct": false
+      },
+      {
+        "text": "Using an approved cable protector correctly",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 25,
+    "question_id": "ES-025",
+    "module": "3",
+    "lesson": "3.3",
+    "difficulty": "Foundation",
+    "question_text": "What is an arc flash?",
+    "explanation": "An electrical arc can release intense thermal and radiant energy.",
+    "options": [
+      {
+        "text": "A rapid release of energy from an electrical arc producing intense heat and light",
+        "is_correct": true
+      },
+      {
+        "text": "A planned change of lighting brightness",
+        "is_correct": false
+      },
+      {
+        "text": "A normal indication that a fuse is correctly sized",
+        "is_correct": false
+      },
+      {
+        "text": "An automatic low-voltage battery charging cycle",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 26,
+    "question_id": "ES-026",
+    "module": "3",
+    "lesson": "3.3",
+    "difficulty": "Foundation",
+    "question_text": "How does an arc blast differ from an arc flash?",
+    "explanation": "Arc incidents can produce both heat and significant pressure effects.",
+    "options": [
+      {
+        "text": "An arc blast involves pressure and physical force from the arc event",
+        "is_correct": true
+      },
+      {
+        "text": "An arc blast is always a harmless flash of light",
+        "is_correct": false
+      },
+      {
+        "text": "An arc blast occurs only in non-electrical fires",
+        "is_correct": false
+      },
+      {
+        "text": "An arc blast is the same as protective earthing",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 27,
+    "question_id": "ES-027",
+    "module": "3",
+    "lesson": "3.3",
+    "difficulty": "Applied",
+    "question_text": "A panel is suspected of arcing internally. Who should investigate it?",
+    "explanation": "Electrical fault investigation may expose workers to arc hazards and requires controlled authorisation.",
+    "options": [
+      {
+        "text": "Competent, authorised electrical personnel under controlled conditions",
+        "is_correct": true
+      },
+      {
+        "text": "An untrained worker during normal production",
+        "is_correct": false
+      },
+      {
+        "text": "Whoever can open the panel fastest",
+        "is_correct": false
+      },
+      {
+        "text": "Any employee wearing ordinary work gloves",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 28,
+    "question_id": "ES-028",
+    "module": "3",
+    "lesson": "3.4",
+    "difficulty": "Applied",
+    "question_text": "A person is in contact with a suspected live source. What must you avoid?",
+    "explanation": "Direct contact can transfer the electrical hazard to a rescuer.",
+    "options": [
+      {
+        "text": "Touching them or the source before electrical danger is controlled",
+        "is_correct": true
+      },
+      {
+        "text": "Keeping other people away from the hazard",
+        "is_correct": false
+      },
+      {
+        "text": "Following the approved emergency response procedure",
+        "is_correct": false
+      },
+      {
+        "text": "Raising the alarm and calling emergency services",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 29,
+    "question_id": "ES-029",
+    "module": "3",
+    "lesson": "3.4",
+    "difficulty": "Applied",
+    "question_text": "After an electrical injury, who should give first aid?",
+    "explanation": "First aid must follow emergency arrangements and be carried out without exposing rescuers.",
+    "options": [
+      {
+        "text": "Any bystander without checking electrical danger",
+        "is_correct": false
+      },
+      {
+        "text": "A trained first aider operating once the scene is safe",
+        "is_correct": true
+      },
+      {
+        "text": "The person who last used the faulty tool, regardless of training",
+        "is_correct": false
+      },
+      {
+        "text": "Only the equipment manufacturer",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 30,
+    "question_id": "ES-030",
+    "module": "3",
+    "lesson": "3.4",
+    "difficulty": "Applied",
+    "question_text": "Why should an electrical incident be reported after the casualty receives help?",
+    "explanation": "Incident reporting helps identify faults and improve controls.",
+    "options": [
+      {
+        "text": "To avoid recording the damaged equipment",
+        "is_correct": false
+      },
+      {
+        "text": "To replace the need for medical attention",
+        "is_correct": false
+      },
+      {
+        "text": "To permit immediate reuse of the faulty equipment",
+        "is_correct": false
+      },
+      {
+        "text": "To support investigation, controls and prevention of recurrence",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 31,
+    "question_id": "ES-031",
+    "module": "4",
+    "lesson": "4.1",
+    "difficulty": "Applied",
+    "question_text": "Who should design, connect or alter a temporary electrical distribution system?",
+    "explanation": "Temporary installations still require proper design, installation and inspection.",
+    "options": [
+      {
+        "text": "Competent, authorised electrical personnel",
+        "is_correct": true
+      },
+      {
+        "text": "The equipment operator without any checks",
+        "is_correct": false
+      },
+      {
+        "text": "Any worker who can reach the distribution board",
+        "is_correct": false
+      },
+      {
+        "text": "A visitor supervised by another visitor",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 32,
+    "question_id": "ES-032",
+    "module": "4",
+    "lesson": "4.1",
+    "difficulty": "Applied",
+    "question_text": "Which is a useful check before using a temporary electrical supply?",
+    "explanation": "Safe temporary supplies need appropriate protection, enclosure and condition.",
+    "options": [
+      {
+        "text": "That the cover can be left open for ventilation",
+        "is_correct": false
+      },
+      {
+        "text": "That circuit protection has been bypassed",
+        "is_correct": false
+      },
+      {
+        "text": "That the board is suitable, protected, labelled and visibly undamaged",
+        "is_correct": true
+      },
+      {
+        "text": "That spare cables are stored in standing water",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 33,
+    "question_id": "ES-033",
+    "module": "4",
+    "lesson": "4.1",
+    "difficulty": "Applied",
+    "question_text": "A temporary supply is moved to a new work area. What should occur?",
+    "explanation": "Changing site conditions may create new exposure and loading risks.",
+    "options": [
+      {
+        "text": "Use of any available domestic adaptor",
+        "is_correct": false
+      },
+      {
+        "text": "Removal of labels so the board looks tidy",
+        "is_correct": false
+      },
+      {
+        "text": "Authorised reassessment of location, routing and protection",
+        "is_correct": true
+      },
+      {
+        "text": "Continued use without regard to changed conditions",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 34,
+    "question_id": "ES-034",
+    "module": "4",
+    "lesson": "4.2",
+    "difficulty": "Applied",
+    "question_text": "How should a cable crossing a pedestrian route be managed?",
+    "explanation": "Good cable management prevents crushing, abrasion and trips.",
+    "options": [
+      {
+        "text": "Leave it loose where people can step on it",
+        "is_correct": false
+      },
+      {
+        "text": "Cover it with cardboard regardless of load",
+        "is_correct": false
+      },
+      {
+        "text": "Tie it tightly around a sharp metal edge",
+        "is_correct": false
+      },
+      {
+        "text": "Reroute it or use an approved protective crossing arrangement",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 35,
+    "question_id": "ES-035",
+    "module": "4",
+    "lesson": "4.2",
+    "difficulty": "Applied",
+    "question_text": "Why should electrical leads be protected from vehicle movement?",
+    "explanation": "Mechanical damage can expose live parts or produce faults.",
+    "options": [
+      {
+        "text": "Cables become more flexible when driven over",
+        "is_correct": false
+      },
+      {
+        "text": "Moving vehicles reduce the electrical load",
+        "is_correct": false
+      },
+      {
+        "text": "Vehicle tyres improve the earthing connection",
+        "is_correct": false
+      },
+      {
+        "text": "Tyres and moving loads can crush insulation and conductors",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 36,
+    "question_id": "ES-036",
+    "module": "4",
+    "lesson": "4.2",
+    "difficulty": "Applied",
+    "question_text": "A cable’s sheath has been cut by a sharp edge. What should happen?",
+    "explanation": "Damaged insulation can compromise electrical safety and requires action.",
+    "options": [
+      {
+        "text": "Continue until the circuit trips",
+        "is_correct": false
+      },
+      {
+        "text": "Remove it from use and refer it for authorised repair or replacement",
+        "is_correct": true
+      },
+      {
+        "text": "Twist the cable so the damaged side faces away",
+        "is_correct": false
+      },
+      {
+        "text": "Hide the damage beneath a floor mat",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 37,
+    "question_id": "ES-037",
+    "module": "4",
+    "lesson": "4.3",
+    "difficulty": "Applied",
+    "question_text": "Why must distribution board covers and barriers remain secured?",
+    "explanation": "Enclosures and barriers are important protection against contact.",
+    "options": [
+      {
+        "text": "They eliminate the need for signs and labels",
+        "is_correct": false
+      },
+      {
+        "text": "They help prevent unauthorised access to hazardous live parts",
+        "is_correct": true
+      },
+      {
+        "text": "They allow users to omit inspections",
+        "is_correct": false
+      },
+      {
+        "text": "They make fuses operate at higher current",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 38,
+    "question_id": "ES-038",
+    "module": "4",
+    "lesson": "4.3",
+    "difficulty": "Applied",
+    "question_text": "Boxes are stacked in front of a distribution board. What is the concern?",
+    "explanation": "Electrical boards need clear, controlled access.",
+    "options": [
+      {
+        "text": "The boxes function as suitable insulation barriers",
+        "is_correct": false
+      },
+      {
+        "text": "Stored boxes improve circuit cooling",
+        "is_correct": false
+      },
+      {
+        "text": "Access for safe operation, inspection and emergency isolation is obstructed",
+        "is_correct": true
+      },
+      {
+        "text": "The board will automatically become de-energised",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 39,
+    "question_id": "ES-039",
+    "module": "4",
+    "lesson": "4.4",
+    "difficulty": "Applied",
+    "question_text": "Before an outdoor generator is put into service, what is essential?",
+    "explanation": "Generator supplies require correct installation and protective arrangements.",
+    "options": [
+      {
+        "text": "Running output cables through standing water",
+        "is_correct": false
+      },
+      {
+        "text": "Removing the specified protective device",
+        "is_correct": false
+      },
+      {
+        "text": "Authorised checks of connections, suitable protection and earthing arrangements",
+        "is_correct": true
+      },
+      {
+        "text": "Connecting it to any convenient socket without assessment",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 40,
+    "question_id": "ES-040",
+    "module": "4",
+    "lesson": "4.4",
+    "difficulty": "Applied",
+    "question_text": "What is an appropriate precaution for outdoor temporary lighting?",
+    "explanation": "Outdoor electrical equipment must suit moisture and physical exposure.",
+    "options": [
+      {
+        "text": "Place cables where traffic can crush them",
+        "is_correct": false
+      },
+      {
+        "text": "Let unprotected joints rest on wet ground",
+        "is_correct": false
+      },
+      {
+        "text": "Use equipment suitable for the conditions and protect its cables",
+        "is_correct": true
+      },
+      {
+        "text": "Use damaged indoor fittings if they are covered by paper",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 41,
+    "question_id": "ES-041",
+    "module": "5",
+    "lesson": "5.1",
+    "difficulty": "Applied",
+    "question_text": "What should be inspected before using a portable electrical tool?",
+    "explanation": "Visible pre-use checks can identify damaged or incomplete tools.",
+    "options": [
+      {
+        "text": "Only the worker’s toolbox colour",
+        "is_correct": false
+      },
+      {
+        "text": "Only the work order number",
+        "is_correct": false
+      },
+      {
+        "text": "Only the manufacturer’s logo",
+        "is_correct": false
+      },
+      {
+        "text": "Cable, plug, housing, controls and required guards",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 42,
+    "question_id": "ES-042",
+    "module": "5",
+    "lesson": "5.1",
+    "difficulty": "Applied",
+    "question_text": "A portable drill has a cracked casing near its switch. What should the user do?",
+    "explanation": "Cracked housings can expose hazards; use should stop.",
+    "options": [
+      {
+        "text": "Hold the cracked section with bare hands",
+        "is_correct": false
+      },
+      {
+        "text": "Continue if it operates normally",
+        "is_correct": false
+      },
+      {
+        "text": "Stop and remove the drill from service for assessment",
+        "is_correct": true
+      },
+      {
+        "text": "Apply temporary tape and keep drilling",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 43,
+    "question_id": "ES-043",
+    "module": "5",
+    "lesson": "5.1",
+    "difficulty": "Applied",
+    "question_text": "A grinder’s specified guard is missing. What is the safest decision?",
+    "explanation": "Required guards are part of the safe tool arrangement.",
+    "options": [
+      {
+        "text": "Do not use it until the appropriate guard is fitted",
+        "is_correct": true
+      },
+      {
+        "text": "Use it only for the shortest cuts",
+        "is_correct": false
+      },
+      {
+        "text": "Increase the speed so the job finishes faster",
+        "is_correct": false
+      },
+      {
+        "text": "Ask another worker to stand nearby",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 44,
+    "question_id": "ES-044",
+    "module": "5",
+    "lesson": "5.2",
+    "difficulty": "Applied",
+    "question_text": "Why should the total load on an extension board be checked?",
+    "explanation": "Supply accessories must not exceed their specified ratings.",
+    "options": [
+      {
+        "text": "Every extension board has unlimited capacity",
+        "is_correct": false
+      },
+      {
+        "text": "Overloading can cause overheating and electrical fire",
+        "is_correct": true
+      },
+      {
+        "text": "Overload affects only the printed label",
+        "is_correct": false
+      },
+      {
+        "text": "Higher load automatically improves insulation",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 45,
+    "question_id": "ES-045",
+    "module": "5",
+    "lesson": "5.2",
+    "difficulty": "Applied",
+    "question_text": "Why is linking extension boards one after another unsafe?",
+    "explanation": "Daisy-chaining increases opportunities for heat and wiring faults.",
+    "options": [
+      {
+        "text": "It ensures that all equipment receives less current",
+        "is_correct": false
+      },
+      {
+        "text": "It can increase overloading, poor contacts and cable management risks",
+        "is_correct": true
+      },
+      {
+        "text": "It converts a temporary supply into a permanent installation",
+        "is_correct": false
+      },
+      {
+        "text": "It improves the accuracy of protective devices",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 46,
+    "question_id": "ES-046",
+    "module": "5",
+    "lesson": "5.2",
+    "difficulty": "Applied",
+    "question_text": "How should a plug normally be removed from a socket?",
+    "explanation": "Pulling the cable can damage internal connections and insulation.",
+    "options": [
+      {
+        "text": "Remove it by gripping any exposed conductors",
+        "is_correct": false
+      },
+      {
+        "text": "Twist the cable around the pins",
+        "is_correct": false
+      },
+      {
+        "text": "Hold the plug body rather than pull on its cable",
+        "is_correct": true
+      },
+      {
+        "text": "Pull firmly on the cable from several metres away",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 47,
+    "question_id": "ES-047",
+    "module": "5",
+    "lesson": "5.3",
+    "difficulty": "Applied",
+    "question_text": "A worker needs a powered tool in a damp confined area. What should happen first?",
+    "explanation": "Wet and confined spaces need task-specific precautions and authorisation.",
+    "options": [
+      {
+        "text": "Assume an RCD alone removes every risk",
+        "is_correct": false
+      },
+      {
+        "text": "Use the nearest standard tool without checking",
+        "is_correct": false
+      },
+      {
+        "text": "Keep the cable joint on the wet floor",
+        "is_correct": false
+      },
+      {
+        "text": "Assess the special conditions and confirm approved equipment and controls",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 48,
+    "question_id": "ES-048",
+    "module": "5",
+    "lesson": "5.3",
+    "difficulty": "Applied",
+    "question_text": "Which change increases the risk of using electrical tools in a confined space?",
+    "explanation": "Limited escape and wet conditions may compound the electrical hazard.",
+    "options": [
+      {
+        "text": "A documented safe system of work",
+        "is_correct": false
+      },
+      {
+        "text": "Restricted movement combined with moisture and trailing leads",
+        "is_correct": true
+      },
+      {
+        "text": "Clear access and suitable lighting",
+        "is_correct": false
+      },
+      {
+        "text": "Proper cable protection and inspection",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 49,
+    "question_id": "ES-049",
+    "module": "5",
+    "lesson": "5.4",
+    "difficulty": "Applied",
+    "question_text": "What charger should be used with a rechargeable workplace battery?",
+    "explanation": "Battery charging equipment must match the specified battery and arrangements.",
+    "options": [
+      {
+        "text": "One with a deliberately bypassed safety cut-out",
+        "is_correct": false
+      },
+      {
+        "text": "A compatible, approved charger suited to that battery",
+        "is_correct": true
+      },
+      {
+        "text": "A damaged charger if charging is supervised",
+        "is_correct": false
+      },
+      {
+        "text": "Any charger with a plug that can be forced to fit",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 50,
+    "question_id": "ES-050",
+    "module": "5",
+    "lesson": "5.4",
+    "difficulty": "Applied",
+    "question_text": "A battery becomes abnormally hot and begins to swell during charging. What is safest?",
+    "explanation": "Abnormal heating and swelling are warning signs requiring a controlled response.",
+    "options": [
+      {
+        "text": "Puncture the battery to release pressure",
+        "is_correct": false
+      },
+      {
+        "text": "Cover it with combustible packing material",
+        "is_correct": false
+      },
+      {
+        "text": "Continue until the scheduled charging time ends",
+        "is_correct": false
+      },
+      {
+        "text": "Stop charging if safe, keep clear and report the condition",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 51,
+    "question_id": "ES-051",
+    "module": "6",
+    "lesson": "6.1",
+    "difficulty": "Foundation",
+    "question_text": "What is the purpose of protective earthing on suitable equipment?",
+    "explanation": "The protective earth provides part of the fault-protection arrangement.",
+    "options": [
+      {
+        "text": "To help protective devices operate when exposed metal becomes live due to a fault",
+        "is_correct": true
+      },
+      {
+        "text": "To prevent every possible electrical accident",
+        "is_correct": false
+      },
+      {
+        "text": "To replace all inspections and maintenance",
+        "is_correct": false
+      },
+      {
+        "text": "To make an exposed live wire safe to touch",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 52,
+    "question_id": "ES-052",
+    "module": "6",
+    "lesson": "6.1",
+    "difficulty": "Applied",
+    "question_text": "A machine has a loose protective-earth connection. What is the correct response?",
+    "explanation": "A missing or ineffective earth can defeat a critical protective measure.",
+    "options": [
+      {
+        "text": "Stop use and refer the defect for competent assessment",
+        "is_correct": true
+      },
+      {
+        "text": "Continue because the machine still starts",
+        "is_correct": false
+      },
+      {
+        "text": "Replace the earth connection with a plastic tie",
+        "is_correct": false
+      },
+      {
+        "text": "Disconnect the earth conductor permanently",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 53,
+    "question_id": "ES-053",
+    "module": "6",
+    "lesson": "6.1",
+    "difficulty": "Applied",
+    "question_text": "Why is a good earth connection not a substitute for safe isolation?",
+    "explanation": "Earthing and isolation serve different safety functions.",
+    "options": [
+      {
+        "text": "Earthing switches off every electrical source automatically",
+        "is_correct": false
+      },
+      {
+        "text": "Earthing provides permission for live repairs",
+        "is_correct": false
+      },
+      {
+        "text": "Earthing removes stored capacitor energy instantly",
+        "is_correct": false
+      },
+      {
+        "text": "Equipment may still contain live parts or other hazardous energy",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 54,
+    "question_id": "ES-054",
+    "module": "6",
+    "lesson": "6.2",
+    "difficulty": "Foundation",
+    "question_text": "What is the main job of a correctly rated fuse?",
+    "explanation": "Fuses provide overcurrent protection; other hazards need additional controls.",
+    "options": [
+      {
+        "text": "To detect every possible electric shock immediately",
+        "is_correct": false
+      },
+      {
+        "text": "To protect workers from all arc radiation",
+        "is_correct": false
+      },
+      {
+        "text": "To interrupt excessive current according to its specified characteristics",
+        "is_correct": true
+      },
+      {
+        "text": "To act as a lockout device during maintenance",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 55,
+    "question_id": "ES-055",
+    "module": "6",
+    "lesson": "6.2",
+    "difficulty": "Foundation",
+    "question_text": "What is a miniature circuit breaker (MCB) primarily intended to protect against?",
+    "explanation": "An MCB is an overcurrent device; it does not replace all other protection.",
+    "options": [
+      {
+        "text": "All contact with live conductors under every condition",
+        "is_correct": false
+      },
+      {
+        "text": "Overload and short-circuit current within its design and rating",
+        "is_correct": true
+      },
+      {
+        "text": "Unauthorised entry to an electrical room",
+        "is_correct": false
+      },
+      {
+        "text": "All battery charging faults automatically",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 56,
+    "question_id": "ES-056",
+    "module": "6",
+    "lesson": "6.2",
+    "difficulty": "Applied",
+    "question_text": "A circuit breaker trips repeatedly. What is the right response?",
+    "explanation": "Repeated tripping can indicate an unsafe condition that must be investigated.",
+    "options": [
+      {
+        "text": "Replace it with an arbitrary higher-rated unit",
+        "is_correct": false
+      },
+      {
+        "text": "Ignore the trips if the equipment restarts",
+        "is_correct": false
+      },
+      {
+        "text": "Hold its operating lever in the ON position",
+        "is_correct": false
+      },
+      {
+        "text": "Stop repeatedly resetting it and arrange authorised fault investigation",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 57,
+    "question_id": "ES-057",
+    "module": "6",
+    "lesson": "6.3",
+    "difficulty": "Applied",
+    "question_text": "What does an RCD generally monitor to help detect earth-leakage faults?",
+    "explanation": "Residual-current devices respond to current imbalance, subject to their design.",
+    "options": [
+      {
+        "text": "The number of labels on the distribution board",
+        "is_correct": false
+      },
+      {
+        "text": "The equipment’s maintenance expiry date",
+        "is_correct": false
+      },
+      {
+        "text": "An imbalance between outgoing and returning current",
+        "is_correct": true
+      },
+      {
+        "text": "The colour of each cable insulation",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 58,
+    "question_id": "ES-058",
+    "module": "6",
+    "lesson": "6.3",
+    "difficulty": "Applied",
+    "question_text": "Why may an RCCB need to be used alongside an overcurrent protective device?",
+    "explanation": "Residual-current and overcurrent protection perform different functions.",
+    "options": [
+      {
+        "text": "An RCCB is designed to increase current under faults",
+        "is_correct": false
+      },
+      {
+        "text": "An RCCB generally does not provide overload or short-circuit protection",
+        "is_correct": true
+      },
+      {
+        "text": "An RCCB automatically replaces all earthing conductors",
+        "is_correct": false
+      },
+      {
+        "text": "An RCCB is used only to switch lighting",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 59,
+    "question_id": "ES-059",
+    "module": "6",
+    "lesson": "6.3",
+    "difficulty": "Applied",
+    "question_text": "Which statement about ELCBs, RCCBs and RCDs is most appropriate?",
+    "explanation": "Protective devices may differ in principle, capability and application.",
+    "options": [
+      {
+        "text": "They make insulation condition irrelevant",
+        "is_correct": false
+      },
+      {
+        "text": "All are mechanical locks for maintenance",
+        "is_correct": false
+      },
+      {
+        "text": "Every device with these initials has exactly the same internal design",
+        "is_correct": false
+      },
+      {
+        "text": "Their types and functions must be identified rather than assumed identical",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 60,
+    "question_id": "ES-060",
+    "module": "6",
+    "lesson": "6.4",
+    "difficulty": "Applied",
+    "question_text": "Why should a worker not assume an installed RCD makes live work safe?",
+    "explanation": "RCD limitations require isolation, barriers and other necessary controls.",
+    "options": [
+      {
+        "text": "An RCD permanently removes voltage from all nearby circuits",
+        "is_correct": false
+      },
+      {
+        "text": "An RCD is an additional measure and cannot prevent every hazardous contact",
+        "is_correct": true
+      },
+      {
+        "text": "An RCD is guaranteed to operate before any current flows",
+        "is_correct": false
+      },
+      {
+        "text": "An RCD replaces competence and an approved procedure",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 61,
+    "question_id": "ES-061",
+    "module": "6",
+    "lesson": "6.4",
+    "difficulty": "Applied",
+    "question_text": "Who should carry out formal electrical testing and maintenance of protective devices?",
+    "explanation": "Formal testing and maintenance require competent personnel; routine user checks follow site instructions.",
+    "options": [
+      {
+        "text": "A worker who has seen the device in a catalogue",
+        "is_correct": false
+      },
+      {
+        "text": "Only visitors to the workplace",
+        "is_correct": false
+      },
+      {
+        "text": "Any person without referring to instructions",
+        "is_correct": false
+      },
+      {
+        "text": "Competent personnel following the approved inspection and test arrangements",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 62,
+    "question_id": "ES-062",
+    "module": "6",
+    "lesson": "6.4",
+    "difficulty": "Applied",
+    "question_text": "An operator discovers a protective device has been bypassed. What is safest?",
+    "explanation": "Bypassing protection removes a critical safety control.",
+    "options": [
+      {
+        "text": "Label it as bypassed and continue production",
+        "is_correct": false
+      },
+      {
+        "text": "Stop using the affected equipment and report it for reinstatement and investigation",
+        "is_correct": true
+      },
+      {
+        "text": "Replace the warning sign with a green sticker",
+        "is_correct": false
+      },
+      {
+        "text": "Continue while wearing ordinary gloves",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 63,
+    "question_id": "ES-063",
+    "module": "7",
+    "lesson": "7.1",
+    "difficulty": "Applied",
+    "question_text": "Before electrical isolation, what must an authorised worker identify?",
+    "explanation": "All sources must be accounted for before work can be made safe.",
+    "options": [
+      {
+        "text": "Only the person who last used the machine",
+        "is_correct": false
+      },
+      {
+        "text": "Only the nearest start button",
+        "is_correct": false
+      },
+      {
+        "text": "Every relevant supply and possible stored or backfed energy source",
+        "is_correct": true
+      },
+      {
+        "text": "Only the equipment’s paint colour",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 64,
+    "question_id": "ES-064",
+    "module": "7",
+    "lesson": "7.1",
+    "difficulty": "Applied",
+    "question_text": "Why is pressing a motor STOP button not proof of safe isolation?",
+    "explanation": "Stopping operation is different from securing an energy-isolated state.",
+    "options": [
+      {
+        "text": "The STOP button is always an earthing point",
+        "is_correct": false
+      },
+      {
+        "text": "It automatically removes all stored energy",
+        "is_correct": false
+      },
+      {
+        "text": "The equipment may remain connected to a live electrical supply",
+        "is_correct": true
+      },
+      {
+        "text": "It transfers the circuit to a permit holder",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 65,
+    "question_id": "ES-065",
+    "module": "7",
+    "lesson": "7.1",
+    "difficulty": "Applied",
+    "question_text": "Which energy source can remain hazardous after a circuit is disconnected?",
+    "explanation": "Stored energy must be identified and controlled during isolation.",
+    "options": [
+      {
+        "text": "The machine’s serial number",
+        "is_correct": false
+      },
+      {
+        "text": "The colour of the isolation tag",
+        "is_correct": false
+      },
+      {
+        "text": "A completed work order form",
+        "is_correct": false
+      },
+      {
+        "text": "Stored electrical energy in a capacitor",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 66,
+    "question_id": "ES-066",
+    "module": "7",
+    "lesson": "7.2",
+    "difficulty": "Applied",
+    "question_text": "What is the main purpose of a personal lock in a LOTO system?",
+    "explanation": "Personal lock protection helps control hazardous energy during work.",
+    "options": [
+      {
+        "text": "To mark which worker owns the machine permanently",
+        "is_correct": false
+      },
+      {
+        "text": "To allow anyone to restart once the tag is read",
+        "is_correct": false
+      },
+      {
+        "text": "To replace verification of isolation",
+        "is_correct": false
+      },
+      {
+        "text": "To help prevent unintended re-energisation while that person is exposed",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 67,
+    "question_id": "ES-067",
+    "module": "7",
+    "lesson": "7.2",
+    "difficulty": "Applied",
+    "question_text": "What additional role does an isolation tag provide?",
+    "explanation": "A tag communicates danger; it is not a substitute for a lock or isolation.",
+    "options": [
+      {
+        "text": "It physically disconnects a live conductor on its own",
+        "is_correct": false
+      },
+      {
+        "text": "It tests whether the circuit is dead",
+        "is_correct": false
+      },
+      {
+        "text": "It communicates the isolation status and relevant warning information",
+        "is_correct": true
+      },
+      {
+        "text": "It automatically prevents all backfeed",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 68,
+    "question_id": "ES-068",
+    "module": "7",
+    "lesson": "7.2",
+    "difficulty": "Applied",
+    "question_text": "Someone wants to remove another worker’s LOTO lock to finish a job. What is correct?",
+    "explanation": "Personal protection must not be defeated by informal lock removal.",
+    "options": [
+      {
+        "text": "Ask any visitor to approve removal",
+        "is_correct": false
+      },
+      {
+        "text": "Cut it off whenever the shift ends",
+        "is_correct": false
+      },
+      {
+        "text": "Remove it once the equipment appears idle",
+        "is_correct": false
+      },
+      {
+        "text": "Do not remove it except through a formal authorised site procedure",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 69,
+    "question_id": "ES-069",
+    "module": "7",
+    "lesson": "7.3",
+    "difficulty": "Applied",
+    "question_text": "What is the primary function of an electrical permit to work?",
+    "explanation": "A permit controls designated work; it does not itself isolate energy.",
+    "options": [
+      {
+        "text": "To document the authorised scope, hazards and required precautions",
+        "is_correct": true
+      },
+      {
+        "text": "To make all electrical equipment automatically dead",
+        "is_correct": false
+      },
+      {
+        "text": "To eliminate the need for site communication",
+        "is_correct": false
+      },
+      {
+        "text": "To permit work regardless of competence",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 70,
+    "question_id": "ES-070",
+    "module": "7",
+    "lesson": "7.3",
+    "difficulty": "Applied",
+    "question_text": "Work conditions change after an electrical permit is issued. What should happen?",
+    "explanation": "Permits and risk controls must remain appropriate to actual conditions.",
+    "options": [
+      {
+        "text": "Expand the task without informing anyone",
+        "is_correct": false
+      },
+      {
+        "text": "Discard the permit but keep working",
+        "is_correct": false
+      },
+      {
+        "text": "Pause and have the permit and controls formally reviewed",
+        "is_correct": true
+      },
+      {
+        "text": "Continue because the original permit never changes",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 71,
+    "question_id": "ES-071",
+    "module": "7",
+    "lesson": "7.3",
+    "difficulty": "Applied",
+    "question_text": "What is required before a permit-controlled electrical task begins?",
+    "explanation": "Permission and practical protections must both be in place.",
+    "options": [
+      {
+        "text": "Only an informal verbal promise that the supply is off",
+        "is_correct": false
+      },
+      {
+        "text": "The specified approvals, boundaries and isolation controls must be confirmed",
+        "is_correct": true
+      },
+      {
+        "text": "A decision to skip isolation to save time",
+        "is_correct": false
+      },
+      {
+        "text": "The removal of warning notices for easier access",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 72,
+    "question_id": "ES-072",
+    "module": "7",
+    "lesson": "7.4",
+    "difficulty": "Applied",
+    "question_text": "Before re-energising maintained equipment, what should be confirmed?",
+    "explanation": "Restart requires coordinated verification that the area and equipment are safe.",
+    "options": [
+      {
+        "text": "An authorised worker’s lock remains in place",
+        "is_correct": false
+      },
+      {
+        "text": "Work is complete, guards are restored and personnel are clear",
+        "is_correct": true
+      },
+      {
+        "text": "The maintenance area is still occupied by repair workers",
+        "is_correct": false
+      },
+      {
+        "text": "Every warning barrier has been moved to hide faults",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 73,
+    "question_id": "ES-073",
+    "module": "7",
+    "lesson": "7.4",
+    "difficulty": "Applied",
+    "question_text": "Who should authorise the removal of isolation controls and restart?",
+    "explanation": "Controlled handover and authorisation prevent premature energisation.",
+    "options": [
+      {
+        "text": "The first person who needs the machine",
+        "is_correct": false
+      },
+      {
+        "text": "Any employee passing the panel",
+        "is_correct": false
+      },
+      {
+        "text": "The worker who has the fastest access to a switch",
+        "is_correct": false
+      },
+      {
+        "text": "The designated authorised people under the site LOTO and restart procedure",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 74,
+    "question_id": "ES-074",
+    "module": "7",
+    "lesson": "7.4",
+    "difficulty": "Applied",
+    "question_text": "Maintenance is finished but one technician is unaccounted for. What should occur?",
+    "explanation": "All workers must be clear and the release process completed before restart.",
+    "options": [
+      {
+        "text": "Restart and assume the technician has left",
+        "is_correct": false
+      },
+      {
+        "text": "Remove all locks immediately",
+        "is_correct": false
+      },
+      {
+        "text": "Do not re-energise until all people and controls are accounted for",
+        "is_correct": true
+      },
+      {
+        "text": "Operate the machine briefly as a warning",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 75,
+    "question_id": "ES-075",
+    "module": "8",
+    "lesson": "8.1",
+    "difficulty": "Applied",
+    "question_text": "What is a common electrical cause of fire?",
+    "explanation": "Overload and high-resistance connections can produce dangerous heat.",
+    "options": [
+      {
+        "text": "Overheating caused by excessive current or a poor connection",
+        "is_correct": true
+      },
+      {
+        "text": "Maintaining clear access to switchboards",
+        "is_correct": false
+      },
+      {
+        "text": "Using a correctly rated fuse",
+        "is_correct": false
+      },
+      {
+        "text": "Replacing a damaged cable before use",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 76,
+    "question_id": "ES-076",
+    "module": "8",
+    "lesson": "8.1",
+    "difficulty": "Applied",
+    "question_text": "A socket repeatedly becomes hot under normal use. What might this indicate?",
+    "explanation": "Abnormal heat is an electrical warning sign.",
+    "options": [
+      {
+        "text": "A reason to add more appliances to the circuit",
+        "is_correct": false
+      },
+      {
+        "text": "A guarantee that the socket is correctly protected",
+        "is_correct": false
+      },
+      {
+        "text": "A faulty or loose connection requiring investigation",
+        "is_correct": true
+      },
+      {
+        "text": "A normal indicator that the earth is continuous",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 77,
+    "question_id": "ES-077",
+    "module": "8",
+    "lesson": "8.1",
+    "difficulty": "Applied",
+    "question_text": "How can damaged cable insulation contribute to a fire?",
+    "explanation": "Insulation damage can lead to fault energy and ignition.",
+    "options": [
+      {
+        "text": "It may permit faults, arcing or localised overheating",
+        "is_correct": true
+      },
+      {
+        "text": "It automatically improves circuit ventilation",
+        "is_correct": false
+      },
+      {
+        "text": "It ensures the fuse will never operate",
+        "is_correct": false
+      },
+      {
+        "text": "It increases the reliability of earthing",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 78,
+    "question_id": "ES-078",
+    "module": "8",
+    "lesson": "8.2",
+    "difficulty": "Applied",
+    "question_text": "Why should combustible materials be kept away from distribution boards?",
+    "explanation": "Housekeeping reduces fire loading and preserves access.",
+    "options": [
+      {
+        "text": "Paper storage increases a board’s rated current",
+        "is_correct": false
+      },
+      {
+        "text": "Cardboard is suitable protective insulation for panels",
+        "is_correct": false
+      },
+      {
+        "text": "Electrical faults or heat may ignite nearby materials",
+        "is_correct": true
+      },
+      {
+        "text": "Boxes help workers reach elevated isolators",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 79,
+    "question_id": "ES-079",
+    "module": "8",
+    "lesson": "8.2",
+    "difficulty": "Applied",
+    "question_text": "What is a sensible preventive response to frequent circuit trips?",
+    "explanation": "Fault symptoms should be corrected, not hidden.",
+    "options": [
+      {
+        "text": "Tape the breaker in the ON position",
+        "is_correct": false
+      },
+      {
+        "text": "Fit a larger fuse without assessment",
+        "is_correct": false
+      },
+      {
+        "text": "Move the warning label to a less visible place",
+        "is_correct": false
+      },
+      {
+        "text": "Report and arrange competent investigation of the cause",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 80,
+    "question_id": "ES-080",
+    "module": "8",
+    "lesson": "8.2",
+    "difficulty": "Applied",
+    "question_text": "What is a useful electrical fire prevention measure?",
+    "explanation": "Fire prevention depends on equipment condition, protection and housekeeping.",
+    "options": [
+      {
+        "text": "Using damaged cables until they fail",
+        "is_correct": false
+      },
+      {
+        "text": "Planned inspection, sound connections and suitable circuit protection",
+        "is_correct": true
+      },
+      {
+        "text": "Storing liquids directly above live panels",
+        "is_correct": false
+      },
+      {
+        "text": "Blocking ventilation openings to keep dust out",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 81,
+    "question_id": "ES-081",
+    "module": "8",
+    "lesson": "8.3",
+    "difficulty": "Applied",
+    "question_text": "A machine starts smoking from its electrical panel. What should a worker do first?",
+    "explanation": "An electrical fire threat requires prompt warning and safe emergency action.",
+    "options": [
+      {
+        "text": "Raise the alarm, keep clear and follow the emergency procedure",
+        "is_correct": true
+      },
+      {
+        "text": "Continue operating until the smoke becomes visible to others",
+        "is_correct": false
+      },
+      {
+        "text": "Open the live panel to see where the smoke starts",
+        "is_correct": false
+      },
+      {
+        "text": "Throw water directly at the energised panel",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 82,
+    "question_id": "ES-082",
+    "module": "8",
+    "lesson": "8.3",
+    "difficulty": "Applied",
+    "question_text": "Which statement is correct about fighting a suspected live electrical fire?",
+    "explanation": "Life safety and safe evacuation take priority over attempted fire-fighting.",
+    "options": [
+      {
+        "text": "Extinguishers remove the need for evacuation",
+        "is_correct": false
+      },
+      {
+        "text": "The panel should be opened while flames are developing",
+        "is_correct": false
+      },
+      {
+        "text": "Only trained people should use suitable equipment when it is safe and escape is assured",
+        "is_correct": true
+      },
+      {
+        "text": "Anyone should use a water hose immediately",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 83,
+    "question_id": "ES-083",
+    "module": "8",
+    "lesson": "8.4",
+    "difficulty": "Applied",
+    "question_text": "A cable overheats but no fire starts. Why should the event still be recorded?",
+    "explanation": "Learning from early warning signs can prevent future fires.",
+    "options": [
+      {
+        "text": "A normal restart proves the condition was safe",
+        "is_correct": false
+      },
+      {
+        "text": "Near misses can never reveal an electrical hazard",
+        "is_correct": false
+      },
+      {
+        "text": "It is a warning or near miss that can support preventive action",
+        "is_correct": true
+      },
+      {
+        "text": "Reporting is required only after property is destroyed",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 84,
+    "question_id": "ES-084",
+    "module": "8",
+    "lesson": "8.4",
+    "difficulty": "Applied",
+    "question_text": "What should a report of an electrical fire or near miss help identify?",
+    "explanation": "Investigation should lead to corrective and preventive measures.",
+    "options": [
+      {
+        "text": "The cause, failed controls and actions to prevent recurrence",
+        "is_correct": true
+      },
+      {
+        "text": "How to restore unsafe equipment without checking",
+        "is_correct": false
+      },
+      {
+        "text": "Whether warning signs can be removed",
+        "is_correct": false
+      },
+      {
+        "text": "Only which person noticed the event first",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 85,
+    "question_id": "ES-085",
+    "module": "9",
+    "lesson": "9.1",
+    "difficulty": "Applied",
+    "question_text": "Which is a valid part of a pre-use electrical inspection?",
+    "explanation": "Pre-use inspection is a visual check conducted within a worker’s competence.",
+    "options": [
+      {
+        "text": "Looking for damaged leads, cracked plugs and loose parts without opening covers",
+        "is_correct": true
+      },
+      {
+        "text": "Touching exposed terminals to check for voltage",
+        "is_correct": false
+      },
+      {
+        "text": "Resetting a repeatedly tripping breaker until it stays on",
+        "is_correct": false
+      },
+      {
+        "text": "Removing the machine guard to inspect live connections",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 86,
+    "question_id": "ES-086",
+    "module": "9",
+    "lesson": "9.1",
+    "difficulty": "Applied",
+    "question_text": "A power-tool cable has an exposed inner conductor. What should happen?",
+    "explanation": "Equipment with exposed conductors must not be used.",
+    "options": [
+      {
+        "text": "Reposition the lead where nobody can see it",
+        "is_correct": false
+      },
+      {
+        "text": "Apply ordinary adhesive tape and carry on",
+        "is_correct": false
+      },
+      {
+        "text": "Use the tool only for light duties",
+        "is_correct": false
+      },
+      {
+        "text": "Remove the tool from use and arrange competent assessment",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 87,
+    "question_id": "ES-087",
+    "module": "9",
+    "lesson": "9.1",
+    "difficulty": "Applied",
+    "question_text": "An electrical inspection identifies a burnt plug. What is the next safe step?",
+    "explanation": "Defective equipment needs controlled removal and follow-up.",
+    "options": [
+      {
+        "text": "Use it until a replacement has been ordered",
+        "is_correct": false
+      },
+      {
+        "text": "Ignore the defect if the plug fits firmly",
+        "is_correct": false
+      },
+      {
+        "text": "Label or segregate the equipment as defective and report it",
+        "is_correct": true
+      },
+      {
+        "text": "Test the plug by touching its pins",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 88,
+    "question_id": "ES-088",
+    "module": "9",
+    "lesson": "9.2",
+    "difficulty": "Foundation",
+    "question_text": "What is the purpose of preventive electrical maintenance?",
+    "explanation": "Planned maintenance helps find defects and maintain protection.",
+    "options": [
+      {
+        "text": "To permit unauthorised repairs during shifts",
+        "is_correct": false
+      },
+      {
+        "text": "To keep equipment running without any inspection",
+        "is_correct": false
+      },
+      {
+        "text": "To detect deterioration and correct issues before failure",
+        "is_correct": true
+      },
+      {
+        "text": "To replace all user pre-use checks permanently",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 89,
+    "question_id": "ES-089",
+    "module": "9",
+    "lesson": "9.2",
+    "difficulty": "Applied",
+    "question_text": "Who should open an electrical distribution board for internal testing?",
+    "explanation": "Internal testing creates electrical exposure and requires competence and controls.",
+    "options": [
+      {
+        "text": "Competent, authorised electrical personnel using the required controls",
+        "is_correct": true
+      },
+      {
+        "text": "A visitor accompanied by a colleague",
+        "is_correct": false
+      },
+      {
+        "text": "Any employee wearing a hard hat",
+        "is_correct": false
+      },
+      {
+        "text": "A machine operator who has spare time",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 90,
+    "question_id": "ES-090",
+    "module": "9",
+    "lesson": "9.2",
+    "difficulty": "Applied",
+    "question_text": "Why should electrical maintenance findings be documented?",
+    "explanation": "Records support follow-up, accountability and learning.",
+    "options": [
+      {
+        "text": "To avoid responsibility for unresolved faults",
+        "is_correct": false
+      },
+      {
+        "text": "To track defects, actions and inspection history",
+        "is_correct": true
+      },
+      {
+        "text": "To replace protective equipment with paperwork",
+        "is_correct": false
+      },
+      {
+        "text": "To authorise use of damaged parts automatically",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 91,
+    "question_id": "ES-091",
+    "module": "9",
+    "lesson": "9.3",
+    "difficulty": "Applied",
+    "question_text": "A stack of materials blocks access to an electrical isolator. What is safest?",
+    "explanation": "Emergency and routine access to isolation points must remain clear.",
+    "options": [
+      {
+        "text": "Leave it until the next planned shutdown",
+        "is_correct": false
+      },
+      {
+        "text": "Clear the obstruction safely and maintain access",
+        "is_correct": true
+      },
+      {
+        "text": "Rely on someone knowing where the isolator is",
+        "is_correct": false
+      },
+      {
+        "text": "Move the isolator label rather than the materials",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 92,
+    "question_id": "ES-092",
+    "module": "9",
+    "lesson": "9.3",
+    "difficulty": "Applied",
+    "question_text": "What is a good housekeeping practice around electrical equipment?",
+    "explanation": "Good housekeeping limits wet exposure, obstruction and damage.",
+    "options": [
+      {
+        "text": "Keep the area dry and clear of unnecessary storage and trailing cables",
+        "is_correct": true
+      },
+      {
+        "text": "Place containers of water above live equipment",
+        "is_correct": false
+      },
+      {
+        "text": "Store wet cleaning cloths on panel tops",
+        "is_correct": false
+      },
+      {
+        "text": "Allow loose leads to lie in busy pedestrian routes",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 93,
+    "question_id": "ES-093",
+    "module": "9",
+    "lesson": "9.4",
+    "difficulty": "Applied",
+    "question_text": "A worker is told to bypass a protection device to meet a deadline. What is the right action?",
+    "explanation": "Workers must not defeat controls and should raise unsafe instructions.",
+    "options": [
+      {
+        "text": "Work faster so exposure lasts less time",
+        "is_correct": false
+      },
+      {
+        "text": "Bypass it only while the supervisor is present",
+        "is_correct": false
+      },
+      {
+        "text": "Refuse the unsafe shortcut and escalate through the site procedure",
+        "is_correct": true
+      },
+      {
+        "text": "Comply because production targets take precedence",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 94,
+    "question_id": "ES-094",
+    "module": "9",
+    "lesson": "9.4",
+    "difficulty": "Applied",
+    "question_text": "What demonstrates safe electrical behaviour after a defect is reported?",
+    "explanation": "Reported defects need closure before equipment returns to service.",
+    "options": [
+      {
+        "text": "Keeping equipment out of use until approved checks and release are complete",
+        "is_correct": true
+      },
+      {
+        "text": "Removing defect tags before the problem is assessed",
+        "is_correct": false
+      },
+      {
+        "text": "Assuming the defect disappears after a power cycle",
+        "is_correct": false
+      },
+      {
+        "text": "Using the equipment whenever the supervisor is away",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 95,
+    "question_id": "ES-095",
+    "module": "10",
+    "lesson": "10.1",
+    "difficulty": "Foundation",
+    "question_text": "Which set best summarises the main electrical hazards reviewed in this course?",
+    "explanation": "The course repeatedly addresses electric shock, burns, arcs and fire.",
+    "options": [
+      {
+        "text": "Only noise, dust and manual handling",
+        "is_correct": false
+      },
+      {
+        "text": "Shock, burns, arc flash and electrical fire",
+        "is_correct": true
+      },
+      {
+        "text": "Only unauthorised parking and poor lighting",
+        "is_correct": false
+      },
+      {
+        "text": "Only routine wear of non-electrical tools",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 96,
+    "question_id": "ES-096",
+    "module": "10",
+    "lesson": "10.1",
+    "difficulty": "Applied",
+    "question_text": "Which sequence best represents a basic safe electrical decision?",
+    "explanation": "Hazard identification and suitable controls come before work.",
+    "options": [
+      {
+        "text": "Recognise the hazard, control the risk and follow the authorised procedure",
+        "is_correct": true
+      },
+      {
+        "text": "Remove warning barriers before checking the supply",
+        "is_correct": false
+      },
+      {
+        "text": "Assume equipment is safe because it worked yesterday",
+        "is_correct": false
+      },
+      {
+        "text": "Start the task, discover the hazard and repair it yourself",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 97,
+    "question_id": "ES-097",
+    "module": "10",
+    "lesson": "10.2",
+    "difficulty": "Applied",
+    "question_text": "What is an appropriate worker safety commitment?",
+    "explanation": "Safe practice requires checks, reporting and respect for authorisation.",
+    "options": [
+      {
+        "text": "Use an overloaded supply whenever the task is urgent",
+        "is_correct": false
+      },
+      {
+        "text": "Inspect equipment, respect limits of authority and report unsafe conditions",
+        "is_correct": true
+      },
+      {
+        "text": "Remove a co-worker’s LOTO lock to restore production",
+        "is_correct": false
+      },
+      {
+        "text": "Repair electrical wiring whenever it is inconvenient to wait",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "q_num": 98,
+    "question_id": "ES-098",
+    "module": "10",
+    "lesson": "10.3",
+    "difficulty": "Foundation",
+    "question_text": "Under the HSEdx assessment plan, how many questions are drawn for one final test?",
+    "explanation": "The agreed course plan is one final test with 50 questions drawn from 100.",
+    "options": [
+      {
+        "text": "Five questions with no coverage requirement",
+        "is_correct": false
+      },
+      {
+        "text": "10 separate scored module examinations",
+        "is_correct": false
+      },
+      {
+        "text": "All 100 questions in every attempt",
+        "is_correct": false
+      },
+      {
+        "text": "50 questions selected from a 100-question bank",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 99,
+    "question_id": "ES-099",
+    "module": "10",
+    "lesson": "10.3",
+    "difficulty": "Applied",
+    "question_text": "How should the final 50 questions be selected to represent the course?",
+    "explanation": "A blueprint preserves coverage across all ten modules.",
+    "options": [
+      {
+        "text": "Only from whichever module has the shortest title",
+        "is_correct": false
+      },
+      {
+        "text": "Only from the first questions written in the bank",
+        "is_correct": false
+      },
+      {
+        "text": "Only from the last module",
+        "is_correct": false
+      },
+      {
+        "text": "Randomly within a defined module-balanced blueprint",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "q_num": 100,
+    "question_id": "ES-100",
+    "module": "10",
+    "lesson": "10.4",
+    "difficulty": "Applied",
+    "question_text": "How does continuous improvement strengthen electrical safety?",
+    "explanation": "Reporting, learning and follow-up strengthen future prevention.",
+    "options": [
+      {
+        "text": "By reducing checks after a successful shift",
+        "is_correct": false
+      },
+      {
+        "text": "By treating repeated defects as normal",
+        "is_correct": false
+      },
+      {
+        "text": "By learning from inspections, near misses and corrective actions",
+        "is_correct": true
+      },
+      {
+        "text": "By avoiding reports when nobody is hurt",
+        "is_correct": false
+      }
+    ]
+  }
+]

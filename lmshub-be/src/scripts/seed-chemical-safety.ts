@@ -41,6 +41,11 @@ interface QuestionOption {
 
 interface QuestionItem {
   q_num: number;
+  question_id?: string;
+  module?: string | number;
+  topic?: string;
+  difficulty?: string;
+  explanation?: string;
   question_text: string;
   options: QuestionOption[];
 }
@@ -251,7 +256,7 @@ export async function seedChemicalSafetyCourse() {
         [
           bankName,
           courseId,
-          'Comprehensive 30-question bank for Chemical Safety Awareness training covering hazards, exposure routes, GHS, SDS, storage, spill response, and waste management.',
+          'Comprehensive 100-question bank for Chemical Safety Awareness training covering hazards, exposure routes, GHS, SDS, storage, spill response, and waste management.',
           instructorUserId,
         ],
       );
@@ -259,14 +264,20 @@ export async function seedChemicalSafetyCourse() {
       logger.info(`Created question bank: ${bankId}`);
     }
 
-    // 7. Insert all 30 Questions and Options
+    // 7. Insert all Questions and Options
     const insertedQuestionIds: string[] = [];
     for (const qItem of questionsData) {
+      const meta = {
+        question_id: qItem.question_id,
+        module: qItem.module,
+        topic: qItem.topic,
+        difficulty: qItem.difficulty,
+      };
       const qRes = await client.query(
-        `INSERT INTO questions (question_bank_id, type, question_text, points)
-         VALUES ($1, 'single_choice', $2, 1)
+        `INSERT INTO questions (question_bank_id, type, question_text, points, answer_explanation, meta)
+         VALUES ($1, 'single_choice', $2, 1, $3, $4)
          RETURNING id`,
-        [bankId, qItem.question_text],
+        [bankId, qItem.question_text, qItem.explanation || null, JSON.stringify(meta)],
       );
       const questionId = qRes.rows[0].id;
       insertedQuestionIds.push(questionId);
@@ -302,7 +313,7 @@ export async function seedChemicalSafetyCourse() {
         WHERE id = $5`,
         [
           quizTitle,
-          'Comprehensive 30-question final assessment covering all 10 modules of Chemical Safety Awareness. Minimum 80% passing score is required.',
+          'Comprehensive 100-question final assessment covering all 10 modules of Chemical Safety Awareness. Minimum 80% passing score is required.',
           insertedQuestionIds.length,
           lastSectionId,
           quizId,
@@ -323,7 +334,7 @@ export async function seedChemicalSafetyCourse() {
           courseId,
           lastSectionId,
           quizTitle,
-          'Comprehensive 30-question final assessment covering all 10 modules of Chemical Safety Awareness. Minimum 80% passing score is required.',
+          'Comprehensive 100-question final assessment covering all 10 modules of Chemical Safety Awareness. Minimum 80% passing score is required.',
           insertedQuestionIds.length,
         ],
       );

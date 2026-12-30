@@ -281,7 +281,7 @@ export async function publicDetail(slug: string, isAuthenticated = false) {
 
   const summary = await repo.publicCurriculumSummary(c.id);
 
-  // Without login, hide full syllabus / lesson list — return only counts & the single preview lesson.
+  // Without login, show only module (section) titles — hide all lessons inside them.
   if (!isAuthenticated) {
     return {
       ...c,
@@ -291,7 +291,7 @@ export async function publicDetail(slug: string, isAuthenticated = false) {
       section_count: summary.section_count,
       lesson_count: summary.lesson_count,
       preview_lesson: signedPromo ? null : summary.preview_lesson,
-      kurikulum: [],
+      kurikulum: summary.modules,
     };
   }
 

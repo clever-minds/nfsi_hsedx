@@ -374,18 +374,27 @@ export interface PublicCurriculumSection {
   lessons: PublicCurriculumLesson[];
 }
 
-/** Summary counts + the single allowed preview lesson (for logged-out visitors). */
+/** Summary counts, module titles (without lessons), and the single allowed preview lesson (for logged-out visitors). */
 export async function publicCurriculumSummary(courseId: string): Promise<{
   section_count: number;
   lesson_count: number;
+  modules: Array<{ id: string; title: string; sort_order: number; lesson_count: number; lessons: [] }>;
   preview_lesson: PublicCurriculumLesson | null;
 }> {
-  const [counts, preview] = await Promise.all([
+  const [counts, modules, preview] = await Promise.all([
     queryOne<{ section_count: number; lesson_count: number }>(
       `SELECT
          (SELECT COUNT(*)::int FROM sections WHERE course_id = $1 AND deleted_at IS NULL) AS section_count,
          (SELECT COUNT(*)::int FROM lessons l JOIN sections s ON s.id = l.section_id
            WHERE s.course_id = $1 AND l.deleted_at IS NULL AND s.deleted_at IS NULL) AS lesson_count`,
+      [courseId],
+    ),
+    query<{ id: string; title: string; sort_order: number; lesson_count: number }>(
+      `SELECT s.id, s.title, s.sort_order,
+              (SELECT COUNT(*)::int FROM lessons l WHERE l.section_id = s.id AND l.deleted_at IS NULL) AS lesson_count
+         FROM sections s
+        WHERE s.course_id = $1 AND s.deleted_at IS NULL
+        ORDER BY s.sort_order ASC`,
       [courseId],
     ),
     queryOne<PublicCurriculumLesson>(
@@ -401,6 +410,7 @@ export async function publicCurriculumSummary(courseId: string): Promise<{
   return {
     section_count: Number(counts?.section_count ?? 0),
     lesson_count: Number(counts?.lesson_count ?? 0),
+    modules: modules.map((m) => ({ ...m, lesson_count: Number(m.lesson_count ?? 0), lessons: [] })),
     preview_lesson: preview ?? null,
   };
 }

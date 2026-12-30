@@ -14,7 +14,7 @@ import { sanitizeHtml } from '@/lib/sanitize';
 import Icon from '@/components/ui/Icon.vue';
 
 interface Lesson { id: string; title: string; type: string; duration_minutes?: number | null; gratis_preview?: boolean }
-interface Section { id: string; title: string; lessons?: Lesson[] }
+interface Section { id: string; title: string; lesson_count?: number; lessons?: Lesson[] }
 interface CourseDetail {
   id: string;
   title: string;
@@ -733,29 +733,38 @@ const TERMASUK = computed(() => [
                   <span class="font-semibold text-brand-500">{{ totalJam }}</span>
                 </span>
               </div>
-              <div v-if="course.curriculum_locked || !auth.isAuthenticated" class="mt-4 rounded-xl border border-dashed border-slate-300 bg-slate-50 p-6 text-center">
-                <div class="mx-auto mb-3 grid h-12 w-12 place-items-center rounded-full bg-brand-50 text-brand-500">
-                  <Icon name="lock" :size="22" />
+              <div v-if="course.curriculum_locked || !auth.isAuthenticated" class="mt-4 space-y-2.5">
+                <div
+                  v-for="s in course.kurikulum || []"
+                  :key="s.id"
+                  class="flex items-center justify-between gap-3 rounded-xl border border-slate-200 bg-slate-50 px-4 py-3.5 text-sm font-semibold text-slate-800"
+                >
+                  <span class="flex min-w-0 items-center gap-2.5">
+                    <Icon name="lock" :size="15" class="shrink-0 text-slate-400" />
+                    <span class="truncate">{{ getLocalizedText(s.title) }}</span>
+                  </span>
+                  <span v-if="s.lesson_count" class="shrink-0 text-xs font-normal text-slate-500">
+                    {{ fmtAngka(s.lesson_count) }} {{ t('catalog.detail.lessonsShort', 'lessons') }}
+                  </span>
                 </div>
-                <p class="text-sm font-semibold text-slate-800">
-                  {{ currentLocale() === 'hi' ? 'कोर्स की सामग्री देखने के लिए लॉगिन करें' : 'Please login to view course contents' }}
-                </p>
-                <p class="mt-1 text-xs text-slate-500">
-                  {{ fmtAngka(totalSections) }} modules · {{ fmtAngka(totalLesson) }} lessons · {{ totalJam }}
-                </p>
-                <div class="mt-4 flex flex-wrap items-center justify-center gap-2">
-                  <RouterLink :to="{ path: '/login', query: { redirect: route.fullPath } }" class="btn-primary rounded-full px-5 py-2 text-xs">
-                    {{ currentLocale() === 'hi' ? 'लॉगिन करें' : 'Login' }}
-                  </RouterLink>
-                  <button
-                    v-if="hasPromoVideo || singlePreviewLesson"
-                    type="button"
-                    class="btn-outline rounded-full px-5 py-2 text-xs"
-                    @click="openHeroPreview"
-                  >
-                    <Icon name="play-circle" :size="14" />
-                    {{ t('catalog.detail.preview', 'Preview') }}
-                  </button>
+                <div class="mt-3 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-dashed border-slate-300 bg-slate-50/70 px-4 py-3.5">
+                  <span class="text-xs text-slate-600">
+                    {{ currentLocale() === 'hi' ? 'मॉड्यूल के अंदर के लेसन देखने के लिए लॉगिन करें' : 'Login to view lessons inside each module' }}
+                  </span>
+                  <div class="flex items-center gap-2">
+                    <button
+                      v-if="hasPromoVideo || singlePreviewLesson"
+                      type="button"
+                      class="btn-outline rounded-full px-4 py-1.5 text-xs"
+                      @click="openHeroPreview"
+                    >
+                      <Icon name="play-circle" :size="13" />
+                      {{ t('catalog.detail.preview', 'Preview') }}
+                    </button>
+                    <RouterLink :to="{ path: '/login', query: { redirect: route.fullPath } }" class="btn-primary rounded-full px-4 py-1.5 text-xs">
+                      {{ currentLocale() === 'hi' ? 'लॉगिन करें' : 'Login' }}
+                    </RouterLink>
+                  </div>
                 </div>
               </div>
               <div v-else class="mt-4 space-y-3">

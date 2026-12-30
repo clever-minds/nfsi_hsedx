@@ -2,7 +2,7 @@
 import { computed, onMounted, ref, watch } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
 import { useI18n } from 'vue-i18n';
-import { apiDelete, apiGetFull, apiPost, apiPut, errorMessage } from '@/lib/api';
+import { apiDelete, apiGetFull, apiPost, apiPut, assetUrl, errorMessage } from '@/lib/api';
 import { fmtAngka } from '@/lib/format';
 import PageHeader from '@/components/ui/PageHeader.vue';
 import MediaUploadButton from '@/modules/content/components/MediaUploadButton.vue';
@@ -22,6 +22,7 @@ interface Section {
   title: string;
   sort_order: number;
   description: string | null;
+  lessons?: Lesson[];
 }
 interface Lesson {
   id: string;
@@ -528,30 +529,46 @@ async function loadCourses() {
   }
 }
 
+let loadCurriculumSeq = 0;
 async function loadCurriculum() {
-  if (!selectedCourseId.value) {
+  const courseId = selectedCourseId.value;
+  if (!courseId) {
     sections.value = [];
     lessonsBySection.value = {};
     return;
   }
+  const seq = ++loadCurriculumSeq;
   loadingCurriculum.value = true;
   error.value = '';
   try {
-    const res = await apiGetFull<Section[]>(`/courses/${selectedCourseId.value}/sections`);
-    sections.value = (res.data ?? []).slice().sort((a, b) => a.sort_order - b.sort_order);
-    const entries = await Promise.all(
-      sections.value.map(async (s) => {
-        const lr = await apiGetFull<Lesson[]>(`/sections/${s.id}/lessons`);
-        return [s.id, (lr.data ?? []).slice().sort((a, b) => a.sort_order - b.sort_order)] as const;
-      }),
-    );
-    lessonsBySection.value = Object.fromEntries(entries);
+    const res = await apiGetFull<Section[]>(`/courses/${courseId}/sections`);
+    if (seq !== loadCurriculumSeq) return;
+    const rawSections = (res.data ?? []).slice().sort((a, b) => a.sort_order - b.sort_order);
+    sections.value = rawSections;
+    const hasEmbeddedLessons = rawSections.every((s) => Array.isArray(s.lessons));
+    if (hasEmbeddedLessons) {
+      const entries = rawSections.map((s) => [
+        s.id,
+        (s.lessons ?? []).slice().sort((a, b) => a.sort_order - b.sort_order),
+      ] as const);
+      lessonsBySection.value = Object.fromEntries(entries);
+    } else {
+      const entries = await Promise.all(
+        rawSections.map(async (s) => {
+          const lr = await apiGetFull<Lesson[]>(`/sections/${s.id}/lessons`);
+          return [s.id, (lr.data ?? []).slice().sort((a, b) => a.sort_order - b.sort_order)] as const;
+        }),
+      );
+      if (seq !== loadCurriculumSeq) return;
+      lessonsBySection.value = Object.fromEntries(entries);
+    }
   } catch (e) {
+    if (seq !== loadCurriculumSeq) return;
     error.value = errorMessage(e, t('content.builder.loadFailed'));
     sections.value = [];
     lessonsBySection.value = {};
   } finally {
-    loadingCurriculum.value = false;
+    if (seq === loadCurriculumSeq) loadingCurriculum.value = false;
   }
 }
 
@@ -825,6 +842,15 @@ onMounted(async () => {
                   <span class="truncate text-slate-600">{{ contentSummary(c) }}</span>
                 </div>
                 <div class="flex shrink-0 items-center gap-1">
+                  <a
+                    v-if="c.url"
+                    :href="assetUrl(c.url)"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn-outline btn-sm text-brand-600"
+                  >
+                    Open
+                  </a>
                   <button class="btn-outline btn-sm" :disabled="busy || ci === 0" @click="moveContent(l.id, c.id, -1)">↑</button>
                   <button
                     class="btn-outline btn-sm"

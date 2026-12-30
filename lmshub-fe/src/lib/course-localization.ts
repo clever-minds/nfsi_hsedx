@@ -138,6 +138,25 @@ export function filterLessonHtml(html: string | null | undefined, lang: 'en' | '
       const parser = new DOMParser();
       const doc = parser.parseFromString(html, 'text/html');
 
+      const collapseToSingleColumn = (el: Element | null | undefined) => {
+        let cur: HTMLElement | null = (el?.parentElement as HTMLElement | null) ?? null;
+        while (cur && cur.tagName !== 'BODY') {
+          if (cur.className && typeof cur.className === 'string') {
+            cur.className = cur.className.replace(/\b(?:sm:|md:|lg:|xl:|2xl:)?grid-cols-(?:2|3)\b/g, 'grid-cols-1');
+          }
+          if (cur.style && cur.style.gridTemplateColumns) {
+            cur.style.gridTemplateColumns = '1fr';
+          }
+          cur = cur.parentElement;
+        }
+        // Also ensure the remaining card itself takes full width
+        if (el instanceof HTMLElement) {
+          el.classList.add('w-full', 'col-span-full');
+          el.style.maxWidth = '100%';
+          el.style.width = '100%';
+        }
+      };
+
       // Look for cards marked with data-lang
       const enElements = doc.querySelectorAll('[data-lang="en"], .card-lang-en');
       const hiElements = doc.querySelectorAll('[data-lang="hi"], .card-lang-hi');
@@ -145,35 +164,23 @@ export function filterLessonHtml(html: string | null | undefined, lang: 'en' | '
       if (lang === 'hi') {
         if (hiElements.length > 0) {
           enElements.forEach((el) => el.remove());
-          const grid = hiElements[0]?.parentElement;
-          if (grid) {
-            grid.className = grid.className.replace(/md:grid-cols-2/g, 'grid-cols-1');
-          }
+          collapseToSingleColumn(hiElements[0]);
           return doc.body.innerHTML;
         }
         // Fallback: If no Hindi elements exist, show English elements
         if (enElements.length > 0) {
-          const grid = enElements[0]?.parentElement;
-          if (grid) {
-            grid.className = grid.className.replace(/md:grid-cols-2/g, 'grid-cols-1');
-          }
+          collapseToSingleColumn(enElements[0]);
           return doc.body.innerHTML;
         }
       } else if (lang === 'en') {
         if (enElements.length > 0) {
           hiElements.forEach((el) => el.remove());
-          const grid = enElements[0]?.parentElement;
-          if (grid) {
-            grid.className = grid.className.replace(/md:grid-cols-2/g, 'grid-cols-1');
-          }
+          collapseToSingleColumn(enElements[0]);
           return doc.body.innerHTML;
         }
         // Fallback: If no English elements exist, show Hindi elements
         if (hiElements.length > 0) {
-          const grid = hiElements[0]?.parentElement;
-          if (grid) {
-            grid.className = grid.className.replace(/md:grid-cols-2/g, 'grid-cols-1');
-          }
+          collapseToSingleColumn(hiElements[0]);
           return doc.body.innerHTML;
         }
       }
@@ -185,10 +192,18 @@ export function filterLessonHtml(html: string | null | undefined, lang: 'en' | '
 
       allDivs.forEach((div) => {
         const text = div.textContent || '';
-        if (text.includes('English Video Script') || (text.includes('EN') && text.includes('English'))) {
+        if (
+          text.includes('English Video Script') ||
+          text.includes('English Slides') ||
+          (text.includes('EN') && text.includes('English'))
+        ) {
           if (!foundEnCard && div.children.length > 0) foundEnCard = div as HTMLElement;
         }
-        if (text.includes('हिन्दी व्याख्या') || (text.includes('हिन्दी') && text.includes('स्क्रिप्ट'))) {
+        if (
+          text.includes('हिन्दी व्याख्या') ||
+          text.includes('हिन्दी स्लाइड') ||
+          (text.includes('हिन्दी') && text.includes('स्क्रिप्ट'))
+        ) {
           if (!foundHiCard && div.children.length > 0) foundHiCard = div as HTMLElement;
         }
       });
@@ -196,27 +211,23 @@ export function filterLessonHtml(html: string | null | undefined, lang: 'en' | '
       if (lang === 'hi') {
         if (foundHiCard) {
           if (foundEnCard) (foundEnCard as HTMLElement).remove();
-          const grid = (foundHiCard as HTMLElement).parentElement;
-          if (grid) grid.className = grid.className.replace(/md:grid-cols-2/g, 'grid-cols-1');
+          collapseToSingleColumn(foundHiCard);
           return doc.body.innerHTML;
         }
         // If foundHiCard does not exist, keep English card as fallback!
         if (foundEnCard) {
-          const grid = (foundEnCard as HTMLElement).parentElement;
-          if (grid) grid.className = grid.className.replace(/md:grid-cols-2/g, 'grid-cols-1');
+          collapseToSingleColumn(foundEnCard);
           return doc.body.innerHTML;
         }
       } else if (lang === 'en') {
         if (foundEnCard) {
           if (foundHiCard) (foundHiCard as HTMLElement).remove();
-          const grid = (foundEnCard as HTMLElement).parentElement;
-          if (grid) grid.className = grid.className.replace(/md:grid-cols-2/g, 'grid-cols-1');
+          collapseToSingleColumn(foundEnCard);
           return doc.body.innerHTML;
         }
         // If foundEnCard does not exist, keep Hindi card as fallback!
         if (foundHiCard) {
-          const grid = (foundHiCard as HTMLElement).parentElement;
-          if (grid) grid.className = grid.className.replace(/md:grid-cols-2/g, 'grid-cols-1');
+          collapseToSingleColumn(foundHiCard);
           return doc.body.innerHTML;
         }
       }

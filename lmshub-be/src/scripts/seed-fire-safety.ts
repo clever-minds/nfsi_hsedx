@@ -104,8 +104,8 @@ async function main() {
         cat.id,
         instructorProfile.id,
         c.level,
-        c.price,
-        c.price === 0 ? 0 : c.price + 20,
+        540,
+        1200,
         c.learn.length * 15,
         JSON.stringify({
           thumbnail_url: courseThumbnailUrl(c.slug),
@@ -135,7 +135,7 @@ async function main() {
       const lesson = await one<{ id: string }>(
         `INSERT INTO lessons (section_id, title, type, sort_order, duration_minutes, gratis_preview, must_complete)
          VALUES ($1,$2,'video',$3,$4,$5,true) RETURNING id`,
-        [sec.id, lessonTitle, lOrder, 15, c.price === 0 || lOrder === 1]
+        [sec.id, lessonTitle, lOrder, 15, lOrder === 1]
       );
 
       if (lesson) {

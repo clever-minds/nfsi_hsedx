@@ -121,6 +121,9 @@ export async function createLesson(actor: AuthContext, sectionId: string, input:
   await assertOwnsCourse(actor, section.course_id);
 
   const sort_order = input.sort_order ?? (await repo.nextLessonUrutan(sectionId));
+  if (input.gratis_preview === true) {
+    await repo.clearOtherPreviews(section.course_id);
+  }
   const { id } = await repo.insertLesson({
     section_id: sectionId,
     title: input.title,
@@ -166,6 +169,9 @@ export async function updateLesson(actor: AuthContext, id: string, input: Update
   if (input.must_complete !== undefined) fields.must_complete = input.must_complete;
   if (input.section_id !== undefined) fields.section_id = input.section_id;
 
+  if (input.gratis_preview === true) {
+    await repo.clearOtherPreviews(courseId, id);
+  }
   await repo.updateLesson(id, fields);
   await recordAudit({
     userId: actor.userId,

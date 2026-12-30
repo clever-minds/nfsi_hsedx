@@ -126,6 +126,24 @@ function getLocalizedVideoUrl(url?: string): string | null {
   return text;
 }
 
+function pdfViewerUrl(url?: string | null): string {
+  if (!url) return '';
+  const resolved = assetUrl(getLocalizedVideoUrl(url) || url);
+  return resolved.includes('#') ? resolved : `${resolved}#toolbar=0&navpanes=0&scrollbar=0`;
+}
+
+function isPptUrl(url?: string | null): boolean {
+  if (!url) return false;
+  return /\.(ppt|pptx|pps|ppsx|odp)(\?|#|$)/i.test(url);
+}
+
+function pptEmbedUrl(url?: string | null): string {
+  if (!url) return '';
+  const resolved = assetUrl(getLocalizedVideoUrl(url) || url);
+  const abs = /^https?:\/\//i.test(resolved) ? resolved : `${window.location.origin}${resolved}`;
+  return `https://view.officeapps.live.com/op/embed.aspx?src=${encodeURIComponent(abs)}`;
+}
+
 const allLessons = computed<Lesson[]>(() => (course.value?.sections ?? []).flatMap((s) => s.lessons ?? []));
 const currentLesson = computed<Lesson | null>(() => allLessons.value.find((l) => l.id === currentLessonId.value) ?? null);
 const currentIndex = computed(() => allLessons.value.findIndex((l) => l.id === currentLessonId.value));
@@ -493,27 +511,41 @@ onMounted(load);
                 ></iframe>
                 <video
                   v-else-if="c.type === 'video' || (!c.type && currentLesson.type === 'video')"
-                  class="aspect-video w-full"
+                  class="aspect-video w-full select-none"
                   controls
+                  controlsList="nodownload noplaybackrate"
+                  disablePictureInPicture
                   :src="assetUrl(c.url)"
+                  @contextmenu.prevent
                   @timeupdate="handleTimeUpdate"
                   @ended="handleEnded"
                 >
                   {{ t('learn.player.noVideoSupport') }}
                 </video>
                 <iframe
+                  v-else-if="isPptUrl(c.url)"
+                  :src="pptEmbedUrl(c.url)"
+                  class="w-full h-[600px] rounded border border-slate-200 bg-white"
+                  frameborder="0"
+                  sandbox="allow-scripts allow-same-origin"
+                  @contextmenu.prevent
+                ></iframe>
+                <iframe
                   v-else
                   :src="assetUrl(c.url)"
                   class="w-full h-[600px] rounded border border-slate-200"
                   frameborder="0"
+                  @contextmenu.prevent
                 ></iframe>
               </div>
-              <div v-else-if="c.type === 'text'" class="prose-page max-w-none text-sm text-slate-700">
+              <div v-else-if="c.type === 'text'" class="prose-page max-w-none text-sm text-slate-700 select-none" @contextmenu.prevent>
                 <div v-if="c.body" v-html="sanitizeHtml(filterLessonHtml(c.body, playerLang))"></div>
               </div>
-              <div v-else-if="c.type === 'pdf'" class="mt-3 flex flex-col items-center">
-                <iframe v-if="c.url" :src="assetUrl(getLocalizedVideoUrl(c.url) || c.url)" class="w-full h-[600px] rounded border border-slate-200 mb-2" frameborder="0"></iframe>
-                <a v-if="c.url" :href="assetUrl(getLocalizedVideoUrl(c.url) || c.url)" target="_blank" class="text-sm text-brand-600 hover:underline font-medium">Open PDF in new tab</a>
+              <div v-else-if="c.type === 'pdf'" class="mt-3 flex flex-col items-center select-none" @contextmenu.prevent>
+                <iframe v-if="c.url" :src="pdfViewerUrl(c.url)" class="w-full h-[600px] rounded border border-slate-200 mb-2" frameborder="0" @contextmenu.prevent></iframe>
+              </div>
+              <div v-else-if="(c.type === 'ppt' || c.type === 'presentation') && c.url" class="mt-3 flex flex-col items-center select-none" @contextmenu.prevent>
+                <iframe :src="pptEmbedUrl(c.url)" class="w-full h-[600px] rounded border border-slate-200 bg-white" frameborder="0" sandbox="allow-scripts allow-same-origin" @contextmenu.prevent></iframe>
               </div>
               <div v-else class="rounded-lg bg-slate-50 p-6 text-center text-sm text-slate-500">
                 {{ t('learn.player.otherType', { type: c.type }) }}
@@ -536,9 +568,12 @@ onMounted(load);
               <video
                 v-else
                 ref="videoEl"
-                class="aspect-video w-full"
+                class="aspect-video w-full select-none"
                 controls
+                controlsList="nodownload noplaybackrate"
+                disablePictureInPicture
                 :src="assetUrl(getLocalizedVideoUrl(currentLesson.video_url) || currentLesson.video_url)"
+                @contextmenu.prevent
                 @timeupdate="handleTimeUpdate"
                 @ended="handleEnded"
               >
@@ -546,13 +581,15 @@ onMounted(load);
               </video>
             </div>
             <!-- eslint-disable-next-line vue/no-v-html -- content dilewatkan sanitizeHtml() lebih dulu; view src/lib/sanitize.ts -->
-            <div v-else-if="currentLesson.type === 'text'" class="prose-page mt-3 max-w-none text-sm text-slate-700">
+            <div v-else-if="currentLesson.type === 'text'" class="prose-page mt-3 max-w-none text-sm text-slate-700 select-none" @contextmenu.prevent>
               <div v-if="currentLesson.content" v-html="sanitizeHtml(filterLessonHtml(currentLesson.content, playerLang))"></div>
-              <iframe v-else-if="currentLesson.video_url" :src="assetUrl(currentLesson.video_url)" class="w-full h-[600px] rounded border border-slate-200" frameborder="0"></iframe>
+              <iframe v-else-if="currentLesson.video_url" :src="pdfViewerUrl(currentLesson.video_url)" class="w-full h-[600px] rounded border border-slate-200" frameborder="0" @contextmenu.prevent></iframe>
             </div>
-            <div v-else-if="currentLesson.type === 'pdf' && currentLesson.video_url" class="mt-3 flex flex-col items-center">
-              <iframe :src="assetUrl(currentLesson.video_url)" class="w-full h-[600px] rounded border border-slate-200 mb-2" frameborder="0"></iframe>
-              <a :href="assetUrl(currentLesson.video_url)" target="_blank" class="text-sm text-brand-600 hover:underline font-medium">Open PDF in new tab</a>
+            <div v-else-if="currentLesson.type === 'pdf' && currentLesson.video_url" class="mt-3 flex flex-col items-center select-none" @contextmenu.prevent>
+              <iframe :src="pdfViewerUrl(currentLesson.video_url)" class="w-full h-[600px] rounded border border-slate-200 mb-2" frameborder="0" @contextmenu.prevent></iframe>
+            </div>
+            <div v-else-if="(currentLesson.type === 'ppt' || currentLesson.type === 'presentation') && currentLesson.video_url" class="mt-3 flex flex-col items-center select-none" @contextmenu.prevent>
+              <iframe :src="pptEmbedUrl(currentLesson.video_url)" class="w-full h-[600px] rounded border border-slate-200 bg-white" frameborder="0" sandbox="allow-scripts allow-same-origin" @contextmenu.prevent></iframe>
             </div>
             <div v-else-if="currentLesson.type === 'quiz'" class="mt-3 rounded-lg bg-slate-50 p-6 flex flex-col items-center text-center">
               <RouterLink
@@ -588,9 +625,6 @@ onMounted(load);
                     : t('learn.player.markDone')
               }}
             </button>
-            <a v-if="currentLesson.allow_download" :href="`/api/v1/lessons/${currentLesson.id}/materials`" class="btn-outline" target="_blank" rel="noopener">
-              {{ t('learn.player.downloadMaterial') }}
-            </a>
           </div>
 
           <div class="mt-4">

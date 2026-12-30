@@ -374,7 +374,38 @@ export interface PublicCurriculumSection {
   lessons: PublicCurriculumLesson[];
 }
 
-/** Kurikulum ringkas (title seksi/pelajaran saja, tanpa content terproteksi) untuk halaman detail publik. */
+/** Summary counts + the single allowed preview lesson (for logged-out visitors). */
+export async function publicCurriculumSummary(courseId: string): Promise<{
+  section_count: number;
+  lesson_count: number;
+  preview_lesson: PublicCurriculumLesson | null;
+}> {
+  const [counts, preview] = await Promise.all([
+    queryOne<{ section_count: number; lesson_count: number }>(
+      `SELECT
+         (SELECT COUNT(*)::int FROM sections WHERE course_id = $1 AND deleted_at IS NULL) AS section_count,
+         (SELECT COUNT(*)::int FROM lessons l JOIN sections s ON s.id = l.section_id
+           WHERE s.course_id = $1 AND l.deleted_at IS NULL AND s.deleted_at IS NULL) AS lesson_count`,
+      [courseId],
+    ),
+    queryOne<PublicCurriculumLesson>(
+      `SELECT l.id, l.title, l.type, l.sort_order, l.duration_minutes, l.gratis_preview
+         FROM lessons l
+         JOIN sections s ON s.id = l.section_id
+        WHERE s.course_id = $1 AND l.deleted_at IS NULL AND s.deleted_at IS NULL AND l.gratis_preview = true
+        ORDER BY s.sort_order ASC, l.sort_order ASC
+        LIMIT 1`,
+      [courseId],
+    ),
+  ]);
+  return {
+    section_count: Number(counts?.section_count ?? 0),
+    lesson_count: Number(counts?.lesson_count ?? 0),
+    preview_lesson: preview ?? null,
+  };
+}
+
+/** Kurikulum ringkas (title seksi/pelajaran saja, tanpa content terproteksi) untuk halaman detail. */
 export async function publicCurriculum(courseId: string): Promise<PublicCurriculumSection[]> {
   const sections = await query<{ id: string; title: string; sort_order: number }>(
     `SELECT id, title, sort_order FROM sections WHERE course_id = $1 AND deleted_at IS NULL ORDER BY sort_order ASC`,
@@ -388,15 +419,38 @@ export async function publicCurriculum(courseId: string): Promise<PublicCurricul
       ORDER BY l.sort_order ASC`,
     [courseId],
   );
+  // Enforce at most 1 preview lesson per course in the API response.
+  let previewAssigned = false;
   return sections.map((s) => ({
     ...s,
     lessons: lessons
       .filter((l) => l.section_id === s.id)
-      .map(({ section_id: _sectionId, ...rest }) => rest),
+      .map(({ section_id: _sectionId, ...rest }) => {
+        if (rest.gratis_preview && !previewAssigned) {
+          previewAssigned = true;
+          return rest;
+        }
+        return { ...rest, gratis_preview: false };
+      }),
   }));
 }
 
 export async function publicLessonPreview(courseId: string, lessonId: string): Promise<any[]> {
+  // Verify lessonId is the single allowed preview lesson for this course.
+  const allowed = await queryOne<{ id: string }>(
+    `SELECT l.id
+       FROM lessons l
+       JOIN sections s ON s.id = l.section_id
+      WHERE s.course_id = $1
+        AND l.gratis_preview = true
+        AND l.deleted_at IS NULL
+        AND s.deleted_at IS NULL
+      ORDER BY s.sort_order ASC, l.sort_order ASC
+      LIMIT 1`,
+    [courseId],
+  );
+  if (!allowed || allowed.id !== lessonId) return [];
+
   return query(
     `SELECT c.id, c.type, c.sort_order, c.body,
             COALESCE(NULLIF(c.url, ''), ma.hls_manifest_url, ma.path_object_storage) AS url,

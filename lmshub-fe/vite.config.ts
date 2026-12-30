@@ -8,6 +8,7 @@ export default defineConfig({
     alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) },
   },
   build: {
+    sourcemap: false,
     rollupOptions: {
       output: {
         // Vendor dipisah from kode aplikasi supaya pembaruan aplikasi no

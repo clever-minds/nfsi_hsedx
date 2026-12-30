@@ -8,6 +8,8 @@ import { env } from './core/config/env';
 import { logger } from './core/logger/logger';
 import { apiRouter } from './routes';
 import { errorHandler, notFoundHandler } from './core/http/errorHandler';
+import { verifyAccessToken } from './core/auth/jwt';
+import { isProtectedMediaPath, verifyMediaSignature } from './core/media/signedUrl';
 
 export function createApp() {
   const app = express();
@@ -77,6 +79,32 @@ export function createApp() {
   );
 
   // File statis unggahan (photo profile dll). CORP di-relax agar bisa dimuat FE beda origin.
+  // Protected lesson media (video/PDF/PPT/audio) under /uploads/media/* requires either
+  // a valid short-lived HMAC signature (?exp=&sig=) or a valid Bearer access token.
+  app.use('/uploads', (req, res, next) => {
+    const cleanPath = req.path || '';
+    if (!isProtectedMediaPath(`/uploads${cleanPath.startsWith('/') ? cleanPath : `/${cleanPath}`}`)) {
+      return next();
+    }
+    const authHeader = req.headers.authorization;
+    if (authHeader?.startsWith('Bearer ')) {
+      try {
+        verifyAccessToken(authHeader.slice(7));
+        return next();
+      } catch {
+        // Fall through to signature check
+      }
+    }
+    if (verifyMediaSignature(cleanPath, req.query.exp, req.query.sig)) {
+      return next();
+    }
+    return res.status(403).json({
+      data: null,
+      meta: null,
+      error: { code: 'FORBIDDEN', message: 'Direct access to course media is not allowed', key: 'media.forbidden' },
+    });
+  });
+
   app.use(
     '/uploads',
     express.static(path.resolve(process.cwd(), 'uploads'), {
@@ -84,8 +112,25 @@ export function createApp() {
       setHeaders: (res, filePath) => {
         res.setHeader('Cross-Origin-Resource-Policy', 'cross-origin');
         res.setHeader('X-Content-Type-Options', 'nosniff');
-        const isMedia = /\.(mp4|webm|ogv|mp3|m4a|wav|pdf|jpe?g|png|webp|gif|svg)$/i.test(filePath);
-        if (!isMedia) {
+        const isProtectedDoc = /\.(mp4|webm|ogv|mp3|m4a|wav|ogg|pdf|ppt|pptx|pps|ppsx|odp)$/i.test(filePath);
+        const isImage = /\.(jpe?g|png|webp|gif|svg)$/i.test(filePath);
+        if (isProtectedDoc) {
+          res.setHeader('Content-Disposition', 'inline');
+          res.setHeader('Cache-Control', 'no-store, no-cache, must-revalidate, private');
+          res.removeHeader('X-Frame-Options');
+          const origins = env.CORS_ORIGIN.split(',')
+            .map((s) => s.trim())
+            .filter(Boolean)
+            .join(' ');
+          res.setHeader('Content-Security-Policy', `frame-ancestors 'self' ${origins}`);
+        } else if (isImage) {
+          res.removeHeader('X-Frame-Options');
+          const origins = env.CORS_ORIGIN.split(',')
+            .map((s) => s.trim())
+            .filter(Boolean)
+            .join(' ');
+          res.setHeader('Content-Security-Policy', `frame-ancestors 'self' ${origins}`);
+        } else {
           res.setHeader('Content-Security-Policy', "default-src 'none'; sandbox");
         }
       },

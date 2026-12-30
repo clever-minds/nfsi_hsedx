@@ -11,8 +11,8 @@ export const createCourseSchema = z.object({
   // Hanya admin/super yang boleh mengisi ini untuk menugaskan course to instructor lain.
   instructor_id: z.string().uuid().nullable().optional(),
   level: courseLevelEnum.default('beginner'),
-  price: z.number().min(0).default(0),
-  strike_price: z.number().min(0).nullable().optional(),
+  price: z.number().min(0).default(540),
+  strike_price: z.number().min(0).nullable().optional().default(1200),
   thumbnail_media_id: z.string().uuid().nullable().optional(),
   promo_video_media_id: z.string().uuid().nullable().optional(),
   language: z.string().min(2).max(10).default('id'),

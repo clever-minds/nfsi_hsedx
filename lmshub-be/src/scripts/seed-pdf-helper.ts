@@ -108,7 +108,7 @@ export async function attachModulePdfs(config: ModulePdfSeedConfig) {
 
           const newLesson = await client.query(
             `INSERT INTO lessons (section_id, title, type, sort_order, duration_minutes, gratis_preview, must_complete)
-             VALUES ($1, $2, 'pdf', $3, 10, true, true)
+             VALUES ($1, $2, 'pdf', $3, 10, false, true)
              RETURNING id`,
             [sec.id, lessonTitle, nextSort],
           );

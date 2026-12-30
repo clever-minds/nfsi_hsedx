@@ -166,6 +166,32 @@ export async function updateLesson(id: string, fields: Record<string, unknown>):
   await query(`UPDATE lessons SET ${set} WHERE id = $1`, [id, ...keys.map((k) => fields[k])]);
 }
 
+/** Ensures only a single lesson per course can have gratis_preview = true. */
+export async function clearOtherPreviews(courseId: string, keepLessonId?: string): Promise<void> {
+  if (keepLessonId) {
+    await query(
+      `UPDATE lessons l
+          SET gratis_preview = false
+         FROM sections s
+        WHERE l.section_id = s.id
+          AND s.course_id = $1
+          AND l.id <> $2
+          AND l.gratis_preview = true`,
+      [courseId, keepLessonId],
+    );
+  } else {
+    await query(
+      `UPDATE lessons l
+          SET gratis_preview = false
+         FROM sections s
+        WHERE l.section_id = s.id
+          AND s.course_id = $1
+          AND l.gratis_preview = true`,
+      [courseId],
+    );
+  }
+}
+
 export async function softDeleteLesson(id: string): Promise<void> {
   await query(`UPDATE lessons SET deleted_at = now() WHERE id = $1`, [id]);
 }

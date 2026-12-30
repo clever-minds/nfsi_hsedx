@@ -1,4 +1,5 @@
 import { AppError } from '../../core/http/AppError';
+import { signMediaUrl } from '../../core/media/signedUrl';
 import { AuthContext } from '../../core/rbac/types';
 import * as repo from './progress.repository';
 import * as enrollmentsRepo from '../enrollments/enrollments.repository';
@@ -134,7 +135,7 @@ export async function learnView(actor: AuthContext, courseId: string) {
       id: c.id,
       type: c.type,
       body: c.content_body ?? undefined,
-      url: c.content_url ?? undefined,
+      url: c.content_url ? (signMediaUrl(c.content_url, 7200) ?? c.content_url) : undefined,
       language: c.language ?? 'all',
     });
   }
@@ -164,7 +165,7 @@ export async function learnView(actor: AuthContext, courseId: string) {
           drip_info: isLocked
             ? `Available on ${new Date(l.drip_release_at!).toLocaleDateString('en-US', { dateStyle: 'medium' })}`
             : undefined,
-          video_url: l.content_url ?? undefined,
+          video_url: l.content_url ? (signMediaUrl(l.content_url, 7200) ?? l.content_url) : undefined,
           content: l.content_body ?? undefined,
           contents: contentsByLesson.get(l.id) ?? [],
         };

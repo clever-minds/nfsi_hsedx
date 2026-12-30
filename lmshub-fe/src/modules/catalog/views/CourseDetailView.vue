@@ -48,6 +48,11 @@ interface CourseDetail {
     persyaratan?: string[];
     cocok_untuk?: string[];
   } | null;
+  promo_video_url?: string | null;
+  curriculum_locked?: boolean;
+  section_count?: number;
+  lesson_count?: number;
+  preview_lesson?: Lesson | null;
   kurikulum?: Section[];
 }
 /** Satu account tujuan transfer manual (master data `bank_accounts`). */
@@ -324,8 +329,29 @@ const previewActiveItem = computed(() => {
   return previewContents.value[0];
 });
 
+const hasPromoVideo = computed(() =>
+  Boolean(course.value?.promo_video_url || (course.value?.meta as any)?.promo_video_url),
+);
+
+const singlePreviewLesson = computed<Lesson | null>(() => {
+  if (hasPromoVideo.value) return null;
+  if (course.value?.preview_lesson) return course.value.preview_lesson;
+  const allLessons = (course.value?.kurikulum ?? []).flatMap((s) => s.lessons ?? []);
+  return allLessons.find((l) => l.gratis_preview) ?? null;
+});
+
+function isSinglePreviewLesson(lesson: Lesson): boolean {
+  return Boolean(singlePreviewLesson.value && singlePreviewLesson.value.id === lesson.id);
+}
+
+function pdfViewerUrl(url?: string | null): string {
+  if (!url) return '';
+  const resolved = assetUrl(url);
+  return resolved.includes('#') ? resolved : `${resolved}#toolbar=0&navpanes=0&scrollbar=0`;
+}
+
 async function openPreview(lesson: Lesson) {
-  if (!lesson.gratis_preview) return;
+  if (!isSinglePreviewLesson(lesson)) return;
   previewLessonId.value = lesson.id;
   const { completedKey, timeKey } = getPreviewStorageKeys(lesson.id);
 
@@ -404,10 +430,9 @@ function openHeroPreview() {
     }];
     return;
   }
-  const allLessons = (course.value?.kurikulum ?? []).flatMap((s) => s.lessons ?? []);
-  const firstPreview = allLessons.find((l) => l.gratis_preview) ?? allLessons[0];
-  if (firstPreview) {
-    openPreview(firstPreview);
+  const target = singlePreviewLesson.value;
+  if (target) {
+    openPreview(target);
   }
 }
 
@@ -421,7 +446,14 @@ onUnmounted(() => {
   stopPreviewTimer();
 });
 
-const totalLesson = computed(() => (course.value?.kurikulum ?? []).reduce((a, s) => a + (s.lessons?.length ?? 0), 0));
+const totalLesson = computed(() => {
+  const fromKurikulum = (course.value?.kurikulum ?? []).reduce((a, s) => a + (s.lessons?.length ?? 0), 0);
+  return fromKurikulum > 0 ? fromKurikulum : Number(course.value?.lesson_count ?? 0);
+});
+const totalSections = computed(() => {
+  const fromKurikulum = (course.value?.kurikulum ?? []).length;
+  return fromKurikulum > 0 ? fromKurikulum : Number(course.value?.section_count ?? 0);
+});
 const totalJam = computed(() => fmtDurasiMenit(course.value?.total_duration_minutes ?? 0));
 const discount = computed(() => {
   const h = Number(course.value?.price ?? 0);
@@ -701,7 +733,32 @@ const TERMASUK = computed(() => [
                   <span class="font-semibold text-brand-500">{{ totalJam }}</span>
                 </span>
               </div>
-              <div class="mt-4 space-y-3">
+              <div v-if="course.curriculum_locked || !auth.isAuthenticated" class="mt-4 rounded-xl border border-dashed border-slate-300 bg-slate-50 p-6 text-center">
+                <div class="mx-auto mb-3 grid h-12 w-12 place-items-center rounded-full bg-brand-50 text-brand-500">
+                  <Icon name="lock" :size="22" />
+                </div>
+                <p class="text-sm font-semibold text-slate-800">
+                  {{ currentLocale() === 'hi' ? 'कोर्स की सामग्री देखने के लिए लॉगिन करें' : 'Please login to view course contents' }}
+                </p>
+                <p class="mt-1 text-xs text-slate-500">
+                  {{ fmtAngka(totalSections) }} modules · {{ fmtAngka(totalLesson) }} lessons · {{ totalJam }}
+                </p>
+                <div class="mt-4 flex flex-wrap items-center justify-center gap-2">
+                  <RouterLink :to="{ path: '/login', query: { redirect: route.fullPath } }" class="btn-primary rounded-full px-5 py-2 text-xs">
+                    {{ currentLocale() === 'hi' ? 'लॉगिन करें' : 'Login' }}
+                  </RouterLink>
+                  <button
+                    v-if="hasPromoVideo || singlePreviewLesson"
+                    type="button"
+                    class="btn-outline rounded-full px-5 py-2 text-xs"
+                    @click="openHeroPreview"
+                  >
+                    <Icon name="play-circle" :size="14" />
+                    {{ t('catalog.detail.preview', 'Preview') }}
+                  </button>
+                </div>
+              </div>
+              <div v-else class="mt-4 space-y-3">
                 <div v-for="s in course.kurikulum || []" :key="s.id" class="overflow-hidden rounded-xl border border-slate-200">
                   <button
                     class="flex w-full items-center justify-between gap-2 bg-slate-50 px-4 py-3.5 text-start text-sm font-semibold text-slate-800 transition hover:bg-slate-100"
@@ -712,16 +769,16 @@ const TERMASUK = computed(() => [
                   </button>
                   <div v-if="openSections.has(s.id)" class="divide-y divide-slate-100">
                     <component
-                      :is="l.gratis_preview ? 'button' : 'div'"
+                      :is="isSinglePreviewLesson(l) ? 'button' : 'div'"
                       v-for="l in s.lessons || []"
                       :key="l.id"
                       class="flex w-full items-center gap-3 px-4 py-3 text-sm"
-                      :class="l.gratis_preview ? 'hover:bg-slate-50 text-left transition cursor-pointer' : ''"
-                      @click="l.gratis_preview ? openPreview(l) : null"
+                      :class="isSinglePreviewLesson(l) ? 'hover:bg-slate-50 text-left transition cursor-pointer' : ''"
+                      @click="isSinglePreviewLesson(l) ? openPreview(l) : null"
                     >
-                      <Icon name="play-circle" :size="16" class="shrink-0 text-brand-400" />
+                      <Icon :name="isSinglePreviewLesson(l) ? 'play-circle' : 'lock'" :size="16" class="shrink-0" :class="isSinglePreviewLesson(l) ? 'text-brand-400' : 'text-slate-300'" />
                       <span class="min-w-0 flex-1 truncate text-slate-700">{{ getLocalizedText(l.title) }}</span>
-                      <span v-if="l.gratis_preview" class="shrink-0 rounded-full bg-emerald-50 px-2 py-0.5 text-[11px] font-medium text-emerald-600">
+                      <span v-if="isSinglePreviewLesson(l)" class="shrink-0 rounded-full bg-emerald-50 px-2 py-0.5 text-[11px] font-medium text-emerald-600">
                         {{ t('catalog.detail.preview') }}
                       </span>
                       <span v-if="l.duration_minutes" class="shrink-0 text-xs text-slate-400">
@@ -846,7 +903,7 @@ const TERMASUK = computed(() => [
                 </li>
                 <li class="flex items-center gap-2.5">
                   <Icon name="layers" :size="15" class="shrink-0 text-sky-500" />
-                  {{ t('catalog.detail.feat.chapters', { n: fmtAngka((course.kurikulum ?? []).length) }) }}
+                  {{ t('catalog.detail.feat.chapters', { n: fmtAngka(totalSections) }) }}
                 </li>
                 <li class="flex items-center gap-2.5">
                   <Icon name="play-circle" :size="15" class="shrink-0 text-brand-500" />
@@ -1069,9 +1126,12 @@ const TERMASUK = computed(() => [
               :key="'vid-' + (previewActiveItem.id || previewActiveItem.url) + '-' + previewLang"
               :src="assetUrl(previewActiveItem.url)"
               controls
+              controlsList="nodownload noplaybackrate"
+              disablePictureInPicture
               autoplay
               playsinline
-              class="h-full w-full object-contain bg-black"
+              class="h-full w-full object-contain bg-black select-none"
+              @contextmenu.prevent
               @loadedmetadata="onVideoLoadedMetadata"
               @play="onVideoPlay"
               @pause="onVideoPause"
@@ -1081,10 +1141,16 @@ const TERMASUK = computed(() => [
           </template>
           <div
             v-else-if="previewActiveItem.type === 'text'"
-            class="prose max-w-none text-slate-800 w-full"
+            class="prose max-w-none text-slate-800 w-full select-none"
+            @contextmenu.prevent
             v-html="sanitizeHtml(filterLessonHtml(previewActiveItem.body, previewLang))"
           ></div>
-          <iframe v-else-if="previewActiveItem.type === 'pdf' && previewActiveItem.url" :src="assetUrl(previewActiveItem.url)" class="h-full w-full bg-slate-100"></iframe>
+          <iframe
+            v-else-if="previewActiveItem.type === 'pdf' && previewActiveItem.url"
+            :src="pdfViewerUrl(previewActiveItem.url)"
+            class="h-full w-full bg-slate-100"
+            @contextmenu.prevent
+          ></iframe>
           <div v-else class="text-slate-400">{{ t('catalog.detail.noPreviewContent', 'Content not available for preview') }}</div>
         </template>
       </div>

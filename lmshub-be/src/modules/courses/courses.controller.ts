@@ -3,6 +3,7 @@ import { ok, created, noContent } from '../../core/http/envelope';
 import { parsePage, pageMeta } from '../../core/http/pagination';
 import { validated } from '../../core/validation/validate';
 import { AppError } from '../../core/http/AppError';
+import { verifyAccessToken } from '../../core/auth/jwt';
 import * as service from './courses.service';
 import { ArchiveCourseInput, CreateCourseInput, PublishCourseInput, UpdateCourseInput, CompletionRulesInput } from './courses.validation';
 
@@ -78,9 +79,19 @@ export async function publicList(req: Request, res: Response) {
   return ok(res, rows, meta);
 }
 
-// PUBLIC
+// PUBLIC (full curriculum only returned when a valid Bearer token is present)
 export async function publicDetail(req: Request, res: Response) {
-  return ok(res, await service.publicDetail(req.params.slug));
+  let isAuthenticated = false;
+  const authHeader = req.headers.authorization;
+  if (authHeader?.startsWith('Bearer ')) {
+    try {
+      verifyAccessToken(authHeader.slice(7));
+      isAuthenticated = true;
+    } catch {
+      isAuthenticated = false;
+    }
+  }
+  return ok(res, await service.publicDetail(req.params.slug, isAuthenticated));
 }
 
 // PUBLIC

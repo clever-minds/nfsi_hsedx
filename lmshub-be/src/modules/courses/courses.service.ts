@@ -2,6 +2,7 @@ import { AppError } from '../../core/http/AppError';
 import { recordAudit } from '../../core/audit/audit';
 import { AuthContext } from '../../core/rbac/types';
 import { PageParams } from '../../core/http/pagination';
+import { signMediaUrl } from '../../core/media/signedUrl';
 import * as repo from './courses.repository';
 import {
   ArchiveCourseInput,
@@ -263,21 +264,61 @@ export async function publicList(p: PageParams, filters: repo.PublicFilters) {
   return repo.publicList(p, filters);
 }
 
-export async function publicDetail(slug: string) {
+export async function publicDetail(slug: string, isAuthenticated = false) {
   const c = await repo.publicBySlug(slug);
   if (!c) throw AppError.notFound('Course not found', 'course.not_found');
+
+  const signedPromo = c.promo_video_url ? signMediaUrl(c.promo_video_url, 1800) : c.promo_video_url;
+  const meta =
+    c.meta && typeof c.meta === 'object'
+      ? {
+          ...(c.meta as Record<string, unknown>),
+          ...((c.meta as Record<string, unknown>).promo_video_url
+            ? { promo_video_url: signMediaUrl(String((c.meta as Record<string, unknown>).promo_video_url), 1800) }
+            : {}),
+        }
+      : c.meta;
+
+  const summary = await repo.publicCurriculumSummary(c.id);
+
+  // Without login, hide full syllabus / lesson list — return only counts & the single preview lesson.
+  if (!isAuthenticated) {
+    return {
+      ...c,
+      promo_video_url: signedPromo,
+      meta,
+      curriculum_locked: true,
+      section_count: summary.section_count,
+      lesson_count: summary.lesson_count,
+      preview_lesson: signedPromo ? null : summary.preview_lesson,
+      kurikulum: [],
+    };
+  }
+
   const kurikulum = await repo.publicCurriculum(c.id);
-  return { ...c, kurikulum };
+  return {
+    ...c,
+    promo_video_url: signedPromo,
+    meta,
+    curriculum_locked: false,
+    section_count: summary.section_count,
+    lesson_count: summary.lesson_count,
+    preview_lesson: signedPromo ? null : summary.preview_lesson,
+    kurikulum,
+  };
 }
 
 export async function publicLessonPreview(slug: string, lessonId: string) {
   const c = await repo.publicBySlug(slug);
   if (!c) throw AppError.notFound('Course not found', 'course.not_found');
-  
+
   const contents = await repo.publicLessonPreview(c.id, lessonId);
   if (!contents || contents.length === 0) {
     throw AppError.forbidden('Preview not available or empty', 'lesson.no_preview');
   }
-  
-  return contents;
+
+  return contents.map((item) => ({
+    ...item,
+    url: item.url ? signMediaUrl(item.url, 600) : item.url,
+  }));
 }

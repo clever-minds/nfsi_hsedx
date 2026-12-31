@@ -564,7 +564,7 @@ onMounted(() => {
                   </span>
                 </h3>
                 <p class="text-xs text-slate-600 mt-0.5 max-w-2xl leading-relaxed">
-                  Readers who complete this article can take the interactive quiz. Scoring the required passing mark will automatically issue an official <strong>Certificate of Participation</strong> from <em>Himaya Prevention Private Limited</em> directly to their email with their name and organization!
+                  Readers who complete this article can take the interactive quiz. Scoring the required passing mark will automatically issue an official <strong>Certificate of Participation</strong> from <em>HSEdx</em> directly to their email with their name and organization!
                 </p>
               </div>
             </div>

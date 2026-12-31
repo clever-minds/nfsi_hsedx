@@ -169,7 +169,7 @@ const formattedCustomContent = computed(() => {
     <div v-if="isParticipation" class="certificate cert-participation" id="printable-certificate">
       <div class="part-content">
         <div class="part-header-authority">
-          HIMAYA PREVENTION PRIVATE LIMITED
+          HSEDX
         </div>
         <div class="part-presented-to">
           THIS IS PROUDLY PRESENTED TO
@@ -188,7 +188,7 @@ const formattedCustomContent = computed(() => {
           {{ localizedCourseTitle || cert.course || 'Safety Awareness Assessment' }}
         </p>
         <p class="part-disclaimer">
-          This certificate is issued for awareness purposes only by Himaya Prevention Private Limited and does not constitute formal authorization, competency evidence, training certification or a qualification.
+          This certificate is issued for awareness purposes only by HSEdx and does not constitute formal authorization, competency evidence, training certification or a qualification.
         </p>
       </div>
 
@@ -218,7 +218,7 @@ const formattedCustomContent = computed(() => {
       <!-- Center Signature -->
       <div class="part-signature-section">
         <div class="part-sig-line"></div>
-        <div class="part-sig-name">Himaya Prevention Pvt. Ltd.</div>
+        <div class="part-sig-name">HSEDX</div>
         <div class="part-sig-title">Authorized Signatory</div>
       </div>
 

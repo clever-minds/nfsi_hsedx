@@ -87,7 +87,7 @@ export function generateCertificatePdf(options: CertificatePdfOptions): Buffer {
     const centerX = 600;
 
     // Header Authority
-    const orgHeader = 'HIMAYA PREVENTION PRIVATE LIMITED';
+    const orgHeader = 'HSEDX';
     const orgX = Math.round(centerX - approxWidth(orgHeader, 15, true) / 2);
     stream += `BT\n/F2 15 Tf\n0.11 0.22 0.54 rg\n${orgX} 615 Td\n(${esc(orgHeader)}) Tj\nET\n`;
 
@@ -123,7 +123,7 @@ export function generateCertificatePdf(options: CertificatePdfOptions): Buffer {
     stream += `BT\n/F2 ${titleFontSize} Tf\n0.08 0.16 0.36 rg\n${titleX} 398 Td\n(${esc(titleStr)}) Tj\nET\n`;
 
     // Awareness & Consent Disclaimer (Per user's exact participation consent)
-    const disc1 = 'This certificate is issued for awareness purposes only by Himaya Prevention Private Limited and';
+    const disc1 = 'This certificate is issued for awareness purposes only by HSEdx and';
     const disc2 = 'does not constitute formal authorization, competency evidence, training certification or a qualification.';
     const d1X = Math.round(centerX - approxWidth(disc1, 8.5, false) / 2);
     const d2X = Math.round(centerX - approxWidth(disc2, 8.5, false) / 2);
@@ -139,7 +139,7 @@ export function generateCertificatePdf(options: CertificatePdfOptions): Buffer {
     // Center Signature Section
     const sigX = 540;
     stream += `0.75 0.80 0.85 rg\n${sigX - 30} 185 180 1 re f\n`;
-    stream += `BT\n/F2 11 Tf\n0.08 0.16 0.36 rg\n${sigX - 20} 168 Td\n(Himaya Prevention Pvt. Ltd.) Tj\nET\n`;
+    stream += `BT\n/F2 11 Tf\n0.08 0.16 0.36 rg\n${sigX + 38} 168 Td\n(HSEDX) Tj\nET\n`;
     stream += `BT\n/F1 9 Tf\n0.42 0.50 0.58 rg\n${sigX + 10} 154 Td\n(Authorized Signatory) Tj\nET\n`;
 
     // Right QR Code

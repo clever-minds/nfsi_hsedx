@@ -266,7 +266,7 @@ export async function submitBlogQuiz(slug: string, input: SubmitBlogQuizInput) {
         </tr>
         <tr>
           <td style="padding: 8px 0; color: #64748b;">Issued By:</td>
-          <td style="padding: 8px 0; font-weight: 600; color: #1e40af;">Himaya Prevention Private Limited</td>
+          <td style="padding: 8px 0; font-weight: 600; color: #1e40af;">HSEdx</td>
         </tr>
       </table>
 
@@ -287,7 +287,7 @@ export async function submitBlogQuiz(slug: string, input: SubmitBlogQuizInput) {
       <hr style="border: 0; border-top: 1px solid #e2e8f0; margin: 24px 0;" />
 
       <p style="font-size: 12px; color: #94a3b8; text-align: center; margin: 0;">
-        Himaya Prevention Private Limited &amp; NFSI<br />
+        HSEdx &amp; NFSI<br />
         Vadodara, Gujarat, India
       </p>
     </div>

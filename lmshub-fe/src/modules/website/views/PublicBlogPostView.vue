@@ -692,7 +692,7 @@ onBeforeUnmount(() => {
                 <!-- Field 5: Participation Consent -->
                 <div class="rounded-xl border border-slate-200 bg-slate-50 p-4 space-y-3">
                   <div class="text-xs sm:text-[13px] font-semibold text-slate-800 leading-relaxed">
-                    <strong>5. Participation consent:</strong> I voluntarily participate and authorize Himaya Prevention Private Limited to use my name and email address to send my quiz result and Certificate of Participation. I understand this activity is for awareness only and is not authorization, competency evidence, training certification or a qualification.
+                    <strong>5. Participation consent:</strong> I voluntarily participate and authorize HSEdx to use my name and email address to send my quiz result and Certificate of Participation. I understand this activity is for awareness only and is not authorization, competency evidence, training certification or a qualification.
                   </div>
                   <label class="flex items-center gap-2.5 text-xs sm:text-sm font-bold text-slate-900 cursor-pointer select-none">
                     <input
@@ -847,7 +847,7 @@ onBeforeUnmount(() => {
                     </div>
                     <div class="flex items-center justify-between py-1">
                       <span class="text-slate-500">Issued By:</span>
-                      <span class="font-semibold text-blue-900">Himaya Prevention Private Limited</span>
+                      <span class="font-semibold text-blue-900">HSEdx</span>
                     </div>
                   </div>
 

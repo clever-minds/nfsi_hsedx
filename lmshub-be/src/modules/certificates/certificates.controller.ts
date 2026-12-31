@@ -92,7 +92,7 @@ export async function downloadPdf(req: Request, res: Response) {
     certNumber: cert.certificate_number,
     completionDate: dateFormatted,
     duration: cert.duration || 'Self-Paced Assessment',
-    instructor: cert.instructor || 'Dr. Chiragkumar Makwana',
+    instructor: 'Dr. Chiragkumar Makwana',
     verifyUrl: cert.qr_code_url || undefined,
     template: (cert.template as any) || 'participation',
     organization: cert.organization || 'Individual',

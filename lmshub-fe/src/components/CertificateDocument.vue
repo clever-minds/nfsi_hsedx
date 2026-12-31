@@ -43,9 +43,6 @@ const displayDuration = computed(() => {
 });
 
 const displayInstructor = computed(() => {
-  if (props.cert.instructor && props.cert.instructor.trim() && !/rina|wijaya/i.test(props.cert.instructor)) {
-    return props.cert.instructor;
-  }
   return 'Dr. Chiragkumar Makwana';
 });
 

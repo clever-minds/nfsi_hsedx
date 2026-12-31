@@ -238,35 +238,29 @@ const formattedCustomContent = computed(() => {
 
       <!-- 2. MAIN BODY CONTENT (LEFT SIDE) -->
       <div class="left-content">
-        <!-- If dynamic template content is configured, display it with all shortcodes parsed -->
-        <div v-if="formattedCustomContent" class="cert-dynamic-content" v-html="formattedCustomContent"></div>
+        <p class="cert-intro">This is to inform that</p>
+        
+        <p class="cert-student-name">
+          Mr. / Mrs. / Ms. <strong>{{ cert.name || 'Participant Name' }}</strong><br />
+          has successfully completed the certification course titled
+        </p>
 
-        <!-- Default structured layout matching design-4 image -->
-        <template v-else>
-          <p class="cert-intro">This is to inform that</p>
-          
-          <p class="cert-student-name">
-            Mr. / Mrs. / Ms. <strong>{{ cert.name || 'Parth Soni' }}</strong><br />
-            has successfully completed the certification course titled
-          </p>
+        <p class="cert-course-title">
+          <strong>{{ localizedCourseTitle || cert.course || 'Safety Title Course' }}</strong>
+        </p>
 
-          <p class="cert-course-title">
-            <strong>{{ localizedCourseTitle || cert.course || 'Safety Title Course' }}</strong>
-          </p>
+        <p class="cert-standards-text">
+          The participant has fulfilled all the requirements and standards of the course and is hereby awarded this certificate as a mark of achievement.
+        </p>
 
-          <p class="cert-standards-text">
-            The participant has fulfilled all the requirements and standards of the course and is hereby awarded this certificate as a mark of achievement.
-          </p>
+        <p class="cert-meta-info">
+          <strong>Course Duration:</strong> {{ displayDuration }}<br />
+          <strong>Date of Completion:</strong> {{ fmtIssueDate(cert.publish_date) }}
+        </p>
 
-          <p class="cert-meta-info">
-            <strong>Course Duration:</strong> {{ displayDuration }}<br />
-            <strong>Date of Completion:</strong> {{ fmtIssueDate(cert.publish_date) }}
-          </p>
-
-          <p class="cert-recognition-closing">
-            This certificate is issued in recognition of the successful completion of the above-mentioned course.
-          </p>
-        </template>
+        <p class="cert-recognition-closing">
+          This certificate is issued in recognition of the successful completion of the above-mentioned course.
+        </p>
       </div>
 
       <!-- 3. RIGHT SIDE: SCANNABLE QR CODE -->
@@ -534,7 +528,7 @@ const formattedCustomContent = computed(() => {
 .bottom-bar {
   position: absolute;
   bottom: 20px;
-  left: 170px;
+  left: 205px;
   right: 50px;
   display: flex;
   align-items: center;
@@ -767,7 +761,10 @@ const formattedCustomContent = computed(() => {
   color: #94a3b8;
 }
 
-/* ── PRINT STYLES FOR FLAWLESS A4 LANDSCAPE PRINTING ───────────────── */
+/* ── PRINT STYLES (GLOBAL SO DASHBOARD SIDEBAR/HEADER ARE HIDDEN) ──── */
+</style>
+
+<style>
 @page {
   size: A4 landscape;
   margin: 0;
@@ -777,37 +774,42 @@ const formattedCustomContent = computed(() => {
   html, body {
     margin: 0 !important;
     padding: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    overflow: hidden !important;
     background: #ffffff !important;
+  }
+
+  /* Hide dashboard sidebar, navbar, toolbars, buttons and everything except the certificate */
+  body * {
+    visibility: hidden !important;
+  }
+
+  #printable-certificate,
+  #printable-certificate * {
+    visibility: visible !important;
+  }
+
+  #printable-certificate {
+    position: fixed !important;
+    left: 0 !important;
+    top: 0 !important;
+    width: 297mm !important;
+    min-width: 297mm !important;
+    height: 210mm !important;
+    min-height: 210mm !important;
+    margin: 0 !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    page-break-inside: avoid !important;
+    page-break-after: avoid !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    z-index: 99999 !important;
   }
 
   .no-print {
     display: none !important;
-  }
-
-  .cert-outer-wrapper {
-    padding: 0 !important;
-    margin: 0 !important;
-    background: transparent !important;
-    box-shadow: none !important;
-    width: 100vw !important;
-    height: 100vh !important;
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    overflow: visible !important;
-  }
-
-  .certificate {
-    width: 297mm !important;
-    min-width: 297mm !important;
-    height: 198mm !important;
-    max-height: 210mm !important;
-    margin: 0 !important;
-    box-shadow: none !important;
-    border-radius: 0 !important;
-    page-break-inside: avoid;
-    -webkit-print-color-adjust: exact !important;
-    print-color-adjust: exact !important;
   }
 }
 </style>

@@ -23,13 +23,28 @@ onMounted(async () => {
 });
 
 const cetak = () => window.print();
+const downloadPdfUrl = () => {
+  if (!cert.value?.certificate_number) return '';
+  return `/api/v1/public/certificates/${encodeURIComponent(cert.value.certificate_number)}/download`;
+};
 </script>
 
 <template>
   <div>
-    <div class="mb-4 flex items-center justify-between no-print">
+    <div class="mb-4 flex items-center justify-between gap-2 no-print">
       <button class="btn-outline text-sm" @click="router.back()">{{ t('certificates.viewer.back') }}</button>
-      <button v-if="cert" class="btn-primary text-sm" @click="cetak">{{ t('certificates.viewer.print') }}</button>
+      <div v-if="cert" class="flex items-center gap-2">
+        <a
+          v-if="cert.certificate_number"
+          :href="downloadPdfUrl()"
+          target="_blank"
+          rel="noopener"
+          class="btn-outline text-sm"
+        >
+          Download PDF
+        </a>
+        <button class="btn-primary text-sm" @click="cetak">{{ t('certificates.viewer.print') }}</button>
+      </div>
     </div>
     <div v-if="loading" class="text-slate-400">{{ t('certificates.viewer.loading') }}</div>
     <div v-else-if="error" class="card p-6 text-slate-500">{{ error }}</div>

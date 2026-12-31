@@ -182,8 +182,8 @@ export function generateCertificatePdf(options: CertificatePdfOptions): Buffer {
     stream += `BT\n/F1 9.5 Tf\n0.2 0.2 0.2 rg\n850 86 Td\n(Authorised Signature) Tj\nET\n`;
 
     // Bottom metadata
-    stream += `BT\n/F2 8 Tf\n0.33 0.33 0.33 rg\n170 24 Td\n(VERIFIED CERTIFICATE) Tj\nET\n`;
-    stream += `BT\n/F2 8 Tf\n0.33 0.33 0.33 rg\n330 24 Td\n(VALID CERTIFICATE ID: ) Tj\n/F2 8.5 Tf\n0 0 0 rg\n(${esc(certNumber)}) Tj\nET\n`;
+    stream += `BT\n/F2 8 Tf\n0.33 0.33 0.33 rg\n205 24 Td\n(VERIFIED CERTIFICATE) Tj\nET\n`;
+    stream += `BT\n/F2 8 Tf\n0.33 0.33 0.33 rg\n355 24 Td\n(VALID CERTIFICATE ID: ) Tj\n/F2 8.5 Tf\n0 0 0 rg\n(${esc(certNumber)}) Tj\nET\n`;
     stream += `BT\n/F2 7.5 Tf\n0.27 0.27 0.27 rg\n720 28 Td\n(Recognized by Directorate of Industrial, Safety &) Tj\nET\n`;
     stream += `BT\n/F2 7.5 Tf\n0.27 0.27 0.27 rg\n740 18 Td\n(Health \\(DISH\\), Govt. Of Gujarat) Tj\nET\n`;
   }

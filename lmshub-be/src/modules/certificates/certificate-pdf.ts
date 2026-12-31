@@ -43,8 +43,9 @@ export function generateCertificatePdf(options: CertificatePdfOptions): Buffer {
   const imgWidth = isParticipation ? 1024 : 1600;
   const imgHeight = isParticipation ? 723 : 1067;
 
-  // Vector QR code generation
-  const qrTarget = verifyUrl || `https://hsedx.nfsi.in/certificates/${encodeURIComponent(certNumber)}`;
+  // Vector QR code generation (ignore data: URIs or invalid URLs so QRCode.create never throws)
+  const cleanVerifyUrl = verifyUrl && /^https?:\/\//i.test(verifyUrl.trim()) ? verifyUrl.trim() : '';
+  const qrTarget = cleanVerifyUrl || `https://hsedx.nfsi.in/certificates/${encodeURIComponent(certNumber)}`;
   const qr = QRCode.create(qrTarget, { errorCorrectionLevel: 'M' });
   const qrSize = qr.modules.size;
   const qrDisplaySize = isParticipation ? 96 : 110;

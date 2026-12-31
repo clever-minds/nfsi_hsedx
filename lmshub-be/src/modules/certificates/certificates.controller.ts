@@ -86,15 +86,20 @@ export async function downloadPdf(req: Request, res: Response) {
     year: 'numeric',
   });
 
+  const safeVerifyUrl =
+    cert.qr_code_url && /^https?:\/\//i.test(cert.qr_code_url.trim())
+      ? cert.qr_code_url.trim()
+      : undefined;
+
   const pdfBuffer = generateCertificatePdf({
     studentName: cert.name,
     courseTitle: cert.course,
     certNumber: cert.certificate_number,
     completionDate: dateFormatted,
-    duration: cert.duration || 'Self-Paced Assessment',
+    duration: cert.duration || '12 hours',
     instructor: 'Dr. Chiragkumar Makwana',
-    verifyUrl: cert.qr_code_url || undefined,
-    template: (cert.template as any) || 'participation',
+    verifyUrl: safeVerifyUrl,
+    template: cert.template === 'participation' ? 'participation' : 'default',
     organization: cert.organization || 'Individual',
   });
 
